@@ -1,0 +1,41 @@
+# 小亿公开指南与费用工具
+
+[English](README.en.md) · [小亿量化官网](https://xiaoyi.app/) · [返佣办理入口](https://xiaoyi.app/rebate/) · [关于小亿](https://xiaoyi.app/about/)
+
+这里维护小亿量化的公开使用指南、交易所返佣资料和可复算的费用工具。官网提供最新阅读与办理入口；本仓库提供可下载、可核对和可复用的资料。小亿量化交易引擎源码不在此仓库。
+
+## 先找到要做的事
+
+| 需求 | 中文 | English |
+| --- | --- | --- |
+| 了解返佣办理和到账核对 | [返佣指南](docs/zh-CN/rebates.md) | [Rebate guide](docs/en/rebates.md) |
+| Binance 新账户与已有账户 | [币安说明](docs/zh-CN/binance.md) | [Binance guide](docs/en/binance.md) |
+| OKX 新账户与已有账户 | [OKX 说明](docs/zh-CN/okx.md) | [OKX guide](docs/en/okx.md) |
+| Bybit 新账户与补码条件 | [Bybit 说明](docs/zh-CN/bybit.md) | [Bybit guide](docs/en/bybit.md) |
+| 部署后如何开始使用 | [量化使用路径](docs/zh-CN/quant-start.md) | [Getting started](docs/en/quant-start.md) |
+| 计算手续费与单轮网格成本 | [工具说明](tools/README.md) | [Tool instructions](tools/README.en.md) |
+| 读取 11 家交易所公开资料 | [JSON 数据](data/public-exchanges.json) | [字段与来源说明](data/README.md) |
+
+## 运行一个可复算的例子
+
+需要 Python 3.9 或更新版本，无第三方依赖。在仓库根目录运行：
+
+```sh
+python3 tools/costs.py rebate --paid-fees 100 --eligible-fees 100 --rebate-percent 20 --currency USDT
+python3 tools/costs.py grid --quantity 1 --buy-price 100 --sell-price 102 --buy-fee-percent 0.1 --sell-fee-percent 0.1 --currency USDT
+python3 -m unittest discover -s tests -v
+```
+
+第一条输出估算返还 `20`、净手续费 `80`；第二条输出扣除买卖手续费后的单轮结果 `1.798`，并明确未计入资金费、滑点和其他额外成本。金额按十进制字符串计算；工具不会读取账户、请求行情、连接交易 API 或下单。
+
+## 资料如何更新
+
+- 每条交易所资料记录官方来源、核对日期、方案说明和未确认范围。
+- 注册链接可能带有小亿邀请码。办理前核对交易所地区、产品和账户资格，绑定与到账以实际账户记录为准。
+- 百分比保留官网现有方案的原始含义；空值表示没有公开确定值，不能解释成 `0%`。JSON 中的 `rateMeaning` 解释该字段。
+- 发现规则变化或链接失效时，按 [更正说明](CONTRIBUTING.md) 提交公开资料。不要在 Issue 上传账户凭据或个人账户资料。
+- [更新记录](CHANGELOG.md) 记录有实质内容的改动。本文档与工具不提供策略收益保证。
+
+## 许可
+
+本仓库原创代码与文档采用 [MIT License](LICENSE)。交易所商标、页面和条款仍属于各自权利人；此处仅提供短摘要和原始来源链接。

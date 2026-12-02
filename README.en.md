@@ -1,0 +1,37 @@
+# XiaoYi public guides and fee tools
+
+[简体中文](README.md) · [XiaoYi website](https://xiaoyi.app/) · [Rebate services (Chinese)](https://xiaoyi.app/rebate/) · [About XiaoYi (Chinese)](https://xiaoyi.app/about/)
+
+Public usage guides, exchange rebate references and reproducible cost tools for XiaoYi Quant. The website is the primary reading and application destination. This repository provides reusable documentation and data. It does not contain the XiaoYi trading engine source code.
+
+## Find the relevant guide
+
+| Topic | English | 中文 |
+| --- | --- | --- |
+| Account eligibility and rebate checks | [Rebate guide](docs/en/rebates.md) | [返佣指南](docs/zh-CN/rebates.md) |
+| Binance new and existing accounts | [Binance](docs/en/binance.md) | [币安](docs/zh-CN/binance.md) |
+| OKX new and existing accounts | [OKX](docs/en/okx.md) | [OKX](docs/zh-CN/okx.md) |
+| Bybit registration and adding a code | [Bybit](docs/en/bybit.md) | [Bybit](docs/zh-CN/bybit.md) |
+| Using the self-hosted workbench | [Getting started](docs/en/quant-start.md) | [量化使用路径](docs/zh-CN/quant-start.md) |
+| Fee and single-cycle grid calculations | [Tools](tools/README.en.md) | [工具](tools/README.md) |
+| Public information for 11 exchanges | [JSON data](data/public-exchanges.json) | [Schema and source notes](data/README.md) |
+
+## Run a reproducible example
+
+Python 3.9+ is required. No third-party packages are needed. From the repository root:
+
+```sh
+python3 tools/costs.py rebate --paid-fees 100 --eligible-fees 100 --rebate-percent 20 --currency USDT
+python3 tools/costs.py grid --quantity 1 --buy-price 100 --sell-price 102 --buy-fee-percent 0.1 --sell-fee-percent 0.1 --currency USDT
+python3 -m unittest discover -s tests -v
+```
+
+The first command returns an estimated rebate of `20` and net fees of `80`. The second returns `1.798` after the two trading fees, explicitly excluding unspecified funding, slippage and other costs. Calculations use decimal strings. The tools do not access accounts, fetch prices, connect to trading APIs or place orders.
+
+## Maintenance
+
+Exchange references include source links, review dates and limits. Registration links may carry a XiaoYi referral code. Check the eligible region, product and account before applying; account records determine attribution and payment. A blank displayed rate means no fixed public value, not zero. The `rateMeaning` data field preserves the offer's meaning.
+
+Use [the correction process](CONTRIBUTING.md) for changed rules or broken links, and see [the changelog](CHANGELOG.md) for substantive updates. Do not post credentials or personal account details in public issues. No strategy return is promised.
+
+Original code and documentation use the [MIT License](LICENSE). Third-party trademarks, webpages and terms remain with their owners; this repository uses short summaries and source links.

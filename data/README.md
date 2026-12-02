@@ -1,0 +1,30 @@
+# 公开数据字段 / Public data fields
+
+[public-exchanges.json](public-exchanges.json) 是 2026-12-02 的 11 家交易所资料快照。官网为主要办理入口，JSON 供复用与核对；不含账户实际归属或到账数据。
+
+| 字段 | 含义 / Meaning |
+| --- | --- |
+| `referralCode`, `registrationURL` | 官网现有公开邀请码与注册入口；不保证每个地区均可用。 |
+| `displayedBenefit`, `displayedRate`, `rateMeaning` | 保留现有方案原文和含义。空比例是未知，MEXC 等“邀请返佣”不能解释成注册用户自动优惠。 |
+| `catalogNote` | 官网原有方案补充说明；当前账户是否适用须单独确认。 |
+| `offerSnapshotDate` | 方案快照日期，不是账户生效日期。 |
+| `publicRuleSummaries`, `officialSources` | 双语短摘要、官方来源、适用范围与核实状态。 |
+| `reviewedAt` | 指定来源被核对或同日快照的日期，不表示整套规则永久有效。 |
+| `accountEligibilityVerified`, `offerActivationVerified`, `paymentVerified` | 均为 false：本资料没有核验任何读者个人账户。 |
+| `requiresConfirmation` | 地区、产品、账户及结算方面仍需确认的事项。 |
+
+Review statuses:
+
+- `rechecked_official_primary`: the referenced official sections were read on the recorded date.
+- `reused_same_day_snapshot`: a same-day editorial snapshot was reused.
+- `historical_reference_only`: historical official material, not confirmation of current universal conditions.
+- `current_terms_unverified`: a current destination is known, but full current terms were not verified.
+
+新增8家资料已复核；Aster当前条款已取得。HTX仍保留历史教程、特定日期功能公告与登录后条款未读的边界。
+
+- `current_official_read`: current official material was read for the stated summary.
+- `partial_current_terms`: some public facts are supported, but current general terms remain incomplete.
+- `dated_official_feature_announcement`: a dated feature announcement, not a permanent campaign promise.
+- `login_required_public_terms_unread`: the destination requires login; full terms were not read.
+
+日期、链接和字段可追溯不等于读者已符合条件。Updates should preserve the original scope and avoid deriving a customer discount from an inviter's advertised commission.

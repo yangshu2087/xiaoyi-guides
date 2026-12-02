@@ -1,0 +1,27 @@
+name: 资料或链接更正 / Content correction
+description: 提交可公开的规则更正、失效链接或计算问题。
+title: "[Correction] "
+body:
+  - type: markdown
+    attributes:
+      value: "只提交公开资料。Do not include credentials or personal account details."
+  - type: input
+    id: affected_url
+    attributes:
+      label: 受影响页面 / Affected page
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: 需要更正的内容 / Correction
+      description: 请写出原内容、建议改法和适用范围。
+    validations:
+      required: true
+  - type: textarea
+    id: official_source
+    attributes:
+      label: 官方来源或复算步骤 / Official source or reproduction
+      description: 提供原始官方链接和日期；计算问题提供非个人化示例。
+    validations:
+      required: true
