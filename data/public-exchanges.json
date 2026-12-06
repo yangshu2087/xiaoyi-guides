@@ -9,7 +9,7 @@
     {
       "id": "binance",
       "name": "Binance 币安",
-      "websiteGuide": "https://xiaoyi.app/rebate/#rebate-exchange-binance",
+      "websiteGuide": "https://xiaoyi.app/rebate/binance/",
       "referralCode": "XIAOYI",
       "registrationURL": "https://www.binance.com/join?ref=XIAOYI",
       "displayedBenefit": "手动减免",
@@ -71,7 +71,7 @@
     {
       "id": "okx",
       "name": "OKX 欧易",
-      "websiteGuide": "https://xiaoyi.app/rebate/#rebate-exchange-okx",
+      "websiteGuide": "https://xiaoyi.app/rebate/okx/",
       "referralCode": "XIAOYICLUB",
       "registrationURL": "https://www.okx.com/join/XIAOYICLUB",
       "displayedBenefit": "手动减免",
@@ -133,7 +133,7 @@
     {
       "id": "bybit",
       "name": "Bybit",
-      "websiteGuide": "https://xiaoyi.app/rebate/#rebate-exchange-bybit",
+      "websiteGuide": "https://xiaoyi.app/rebate/bybit/",
       "referralCode": "XIAOYI33",
       "registrationURL": "https://partner.bybit.com/b/XIAOYI33",
       "displayedBenefit": "自动减免",
@@ -203,7 +203,7 @@
     {
       "id": "bitget",
       "name": "Bitget",
-      "websiteGuide": "https://xiaoyi.app/rebate/#rebate-exchange-bitget",
+      "websiteGuide": "https://xiaoyi.app/rebate/bitget/",
       "referralCode": "xiaoyi",
       "registrationURL": "https://partner.bitget.com/bg/xiaoyi",
       "displayedBenefit": "合伙人自动减免",
@@ -266,7 +266,7 @@
     {
       "id": "gate",
       "name": "Gate",
-      "websiteGuide": "https://xiaoyi.app/rebate/#rebate-exchange-gate",
+      "websiteGuide": "https://xiaoyi.app/rebate/gate/",
       "referralCode": "XIAOYIYI",
       "registrationURL": "https://www.gate.tv/share/xiaoyi",
       "displayedBenefit": "合伙人自动减免",
@@ -321,7 +321,7 @@
     {
       "id": "kucoin",
       "name": "KuCoin",
-      "websiteGuide": "https://xiaoyi.app/rebate/#rebate-exchange-kucoin",
+      "websiteGuide": "https://xiaoyi.app/rebate/kucoin/",
       "referralCode": "XIAOYICLUB",
       "registrationURL": "https://www.kucoin.com/r/af/xiaoyiclub",
       "displayedBenefit": "合伙人自动减免",
@@ -354,6 +354,15 @@
           "scope": "Source-specific public terms; personal account eligibility and offer activation are not verified.",
           "reviewStatus": "current_official_read",
           "reviewedAt": "2026-12-02T22:55:51.265583+08:00"
+        },
+        {
+          "text": {
+            "zh": "2026年10月26日更新的 Broker 协议单独涵盖 API 与邀请场景，费用基数、VIP范围和结算按该协议与账户资格执行；不能由普通 Referral 规则推断小亿专属方案适用性。",
+            "en": "The Broker agreement updated October 26, 2026 separately covers API and referral scenarios. Its fee basis, applicable VIP tiers and settlement terms do not establish eligibility for a XiaoYi account-specific offer."
+          },
+          "scope": "Program-specific public terms; personal account eligibility is unverified.",
+          "reviewStatus": "current_official_read",
+          "reviewedAt": "2026-12-06"
         }
       ],
       "officialSources": [
@@ -363,15 +372,15 @@
           "url": "https://www.kucoin.com/announcement/en-kucoin-affiliate-program-2025-latest-guide-earn-up-to-60-commissions-higher-rewards-faster-upgrades-lower-thresholds",
           "reviewStatus": "rechecked_official_primary",
           "reviewedAt": "2026-12-02T22:55:51.265583+08:00",
-          "scope": "Read with the associated summary and review notice."
+          "scope": "Only the linked source was reviewed; not proof of personal offer activation."
         },
         {
           "title": "KuCoin Affiliate Program",
           "titleEn": "KuCoin Affiliate Program",
           "url": "https://www.kucoin.com/affiliate",
           "reviewStatus": "rechecked_official_primary",
-          "reviewedAt": "2026-12-02T22:55:51.265583+08:00",
-          "scope": "Read with the associated summary and review notice."
+          "reviewedAt": "2026-12-06T10:11:42.600801+08:00",
+          "scope": "Only the linked source was reviewed; not proof of personal offer activation."
         },
         {
           "title": "KuCoin regular referral terms",
@@ -379,7 +388,7 @@
           "url": "https://www.kucoin.com/referral?lang=en_US&x=pl_PL",
           "reviewStatus": "rechecked_official_primary",
           "reviewedAt": "2026-12-02T22:55:51.265583+08:00",
-          "scope": "Read with the associated summary and review notice."
+          "scope": "Only the linked source was reviewed; not proof of personal offer activation."
         },
         {
           "title": "KuCoin Help Center self-service entries",
@@ -387,7 +396,23 @@
           "url": "https://www.kucoin.com/support?lang=en_US",
           "reviewStatus": "rechecked_official_primary",
           "reviewedAt": "2026-12-02T22:55:51.265583+08:00",
-          "scope": "Read with the associated summary and review notice."
+          "scope": "Only the linked source was reviewed; not proof of personal offer activation."
+        },
+        {
+          "title": "KuCoin Broker 现行协议（2026-10-26）",
+          "titleEn": "KuCoin Broker agreement (updated October 26, 2026)",
+          "url": "https://www.kucoin.com/support/48142946141372",
+          "reviewStatus": "current_official_read",
+          "reviewedAt": "2026-12-06T10:11:42.600801+08:00",
+          "scope": "Only the linked source was reviewed; not proof of personal offer activation."
+        },
+        {
+          "title": "KuCoin 普通邀请现行规则",
+          "titleEn": "KuCoin standard Referral rules",
+          "url": "https://www.kucoin.com/referral?lang=en_US",
+          "reviewStatus": "current_official_read",
+          "reviewedAt": "2026-12-06T10:11:42.600801+08:00",
+          "scope": "Only the linked source was reviewed; not proof of personal offer activation."
         }
       ],
       "requiresConfirmation": [
@@ -395,12 +420,12 @@
         "地区、VIP 和账户资格",
         "账户实际方案生效与到账"
       ],
-      "reviewNotice": "只公开VIP影响资格；不硬编码统一门槛，要求账户实际适用条款确认。 普通计划限制不可直接套到小亿Affiliate，仍待专属范围确认。"
+      "reviewNotice": "2026-12-06补充复核：普通Referral排除API交易；Broker另有现行协议，Affiliate账户的具体API、VIP与结算设置仍需按所参加计划确认。"
     },
     {
       "id": "mexc",
       "name": "MEXC",
-      "websiteGuide": "https://xiaoyi.app/rebate/#rebate-exchange-mexc",
+      "websiteGuide": "https://xiaoyi.app/rebate/mexc/",
       "referralCode": "XIAOYI",
       "registrationURL": "https://www.mexc.com/zh-MY/acquisition/custom-sign-up?shareCode=mexc-xiaoyi",
       "displayedBenefit": "合伙人邀请返佣",
@@ -480,7 +505,7 @@
     {
       "id": "huobi",
       "name": "HTX 火币",
-      "websiteGuide": "https://xiaoyi.app/rebate/#rebate-exchange-huobi",
+      "websiteGuide": "https://xiaoyi.app/rebate/htx/",
       "referralCode": "XIAOYI",
       "registrationURL": "https://www.htx.com.ve/invite/zh-cn/1h?invite_code=xiaoyi",
       "displayedBenefit": "合伙人自动减免",
@@ -522,7 +547,7 @@
           "url": "https://square.htx.com/htx-custom-referral-code-1btc-campaign/",
           "reviewStatus": "dated_official_feature_announcement",
           "reviewedAt": "2026-12-02T22:57:00.813900+08:00",
-          "scope": "Read with the associated summary and review notice."
+          "scope": "Only the linked source was reviewed; not proof of personal offer activation."
         },
         {
           "title": "HTX 邀请奖励历史教程",
@@ -530,7 +555,7 @@
           "url": "https://square.htx.com/how-to-get-referral-rewards/",
           "reviewStatus": "historical_reference_only",
           "reviewedAt": "2026-12-02T22:57:00.813900+08:00",
-          "scope": "Read with the associated summary and review notice."
+          "scope": "Only the linked source was reviewed; not proof of personal offer activation."
         },
         {
           "title": "HTX 当前邀请页面",
@@ -538,7 +563,7 @@
           "url": "https://www.htx.com/microapps/en-us/double-invite-retail/checkin",
           "reviewStatus": "login_required_public_terms_unread",
           "reviewedAt": "2026-12-02T22:57:00.813900+08:00",
-          "scope": "Read with the associated summary and review notice."
+          "scope": "Only the linked source was reviewed; not proof of personal offer activation."
         }
       ],
       "requiresConfirmation": [
@@ -546,12 +571,12 @@
         "地区、VIP 和账户资格",
         "账户实际方案生效与到账"
       ],
-      "reviewNotice": "2025年公告仅支持功能说明，2023年教程仅供操作位置参考；当前统一到账及老账户条件尚未确认。"
+      "reviewNotice": "2026-12-06重新检查：当前邀请页仍无可读公开结算条款；历史活动不能替代当前统一到账及老账户条件。按实际账户方案确认。"
     },
     {
       "id": "hyperliquid",
       "name": "Hyperliquid",
-      "websiteGuide": "https://xiaoyi.app/rebate/#rebate-exchange-hyperliquid",
+      "websiteGuide": "https://xiaoyi.app/rebate/hyperliquid/",
       "referralCode": "XIAOYI",
       "registrationURL": "https://app.hyperliquid.xyz/join/XIAOYI",
       "displayedBenefit": "自动减免",
@@ -597,7 +622,7 @@
     {
       "id": "backpack",
       "name": "Backpack",
-      "websiteGuide": "https://xiaoyi.app/rebate/#rebate-exchange-backpack",
+      "websiteGuide": "https://xiaoyi.app/rebate/backpack/",
       "referralCode": "XIAOYI",
       "registrationURL": "https://backpack.exchange/join/xiaoyi",
       "displayedBenefit": "自动减免",
@@ -639,6 +664,15 @@
           "scope": "Source-specific public terms; personal account eligibility and offer activation are not verified.",
           "reviewStatus": "current_official_read",
           "reviewedAt": "2026-12-02T22:57:00.813900+08:00"
+        },
+        {
+          "text": {
+            "zh": "推荐奖励按周更新；领取后超过一天仍未处理，应联系官方支持。",
+            "en": "Referral rewards populate weekly. Contact official support if a claim remains unprocessed after one day."
+          },
+          "scope": "Official referral reward claim process, not a universal schedule for every account-specific offer.",
+          "reviewStatus": "current_official_read",
+          "reviewedAt": "2026-12-06"
         }
       ],
       "officialSources": [
@@ -647,8 +681,8 @@
           "titleEn": "Backpack Referrals",
           "url": "https://support.backpack.exchange/exchange/programs/referrals",
           "reviewStatus": "current_official_read",
-          "reviewedAt": "2026-12-02T22:57:00.813900+08:00",
-          "scope": "Read with the associated summary and review notice."
+          "reviewedAt": "2026-12-06T10:11:42.600801+08:00",
+          "scope": "Only the linked source was reviewed; not proof of personal offer activation."
         },
         {
           "title": "Backpack Flexible Commission Sharing",
@@ -656,7 +690,7 @@
           "url": "https://support.backpack.exchange/exchange/programs/affiliate-program/flexible-commission-sharing",
           "reviewStatus": "current_official_read",
           "reviewedAt": "2026-12-02T22:57:00.813900+08:00",
-          "scope": "Read with the associated summary and review notice."
+          "scope": "Only the linked source was reviewed; not proof of personal offer activation."
         },
         {
           "title": "Backpack Trading Fees",
@@ -664,15 +698,15 @@
           "url": "https://support.backpack.exchange/exchange/trading/trading-fees",
           "reviewStatus": "current_official_read",
           "reviewedAt": "2026-12-02T22:57:00.813900+08:00",
-          "scope": "Read with the associated summary and review notice."
+          "scope": "Only the linked source was reviewed; not proof of personal offer activation."
         },
         {
           "title": "Backpack Futures Fees",
           "titleEn": "Backpack Futures Fees",
           "url": "https://support.backpack.exchange/exchange/trading/futures/fees",
           "reviewStatus": "current_official_read",
-          "reviewedAt": "2026-12-02T22:57:00.813900+08:00",
-          "scope": "Read with the associated summary and review notice."
+          "reviewedAt": "2026-12-06T10:11:42.600801+08:00",
+          "scope": "Only the linked source was reviewed; not proof of personal offer activation."
         }
       ],
       "requiresConfirmation": [
@@ -680,12 +714,12 @@
         "地区、VIP 和账户资格",
         "账户实际方案生效与到账"
       ],
-      "reviewNotice": "当前已核对VIP4/5的API成交占比条件；下方既有办理说明中的股票永续排除项仍需向官方确认。"
+      "reviewNotice": "2026-12-06复核推荐与合约费用页：周度更新、领取处理及VIP4/5 API条件已有公开依据；股票永续是否参与仍未确认。"
     },
     {
       "id": "aster",
       "name": "Aster",
-      "websiteGuide": "https://xiaoyi.app/rebate/#rebate-exchange-aster",
+      "websiteGuide": "https://xiaoyi.app/rebate/aster/",
       "referralCode": "431284",
       "registrationURL": "https://www.asterdex.com/zh-CN/referral/431284",
       "displayedBenefit": "手续费返还",
@@ -763,5 +797,18 @@
       ],
       "reviewNotice": "公开规则已核对；小亿目录所列10%是既有配置，是否分配至具体账户以账户页面和办理结果为准。"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-06",
+  "brandAliases": [
+    "小亿量化",
+    "XiaoYi Quant",
+    "小亿返佣",
+    "XiaoYi Rebates"
+  ],
+  "maintainer": "小亿 XiaoYi",
+  "officialChannels": {
+    "website": "https://xiaoyi.app/",
+    "github": "https://github.com/yangshu2087/xiaoyi-guides",
+    "x": "https://x.com/XiaoyiClub"
+  }
 }

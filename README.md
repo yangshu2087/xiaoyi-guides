@@ -4,6 +4,8 @@
 
 这里维护小亿量化的公开使用指南、交易所返佣资料和可复算的费用工具。官网提供最新阅读与办理入口；本仓库提供可下载、可核对和可复用的资料。小亿量化交易引擎源码不在此仓库。
 
+**品牌身份：**小亿量化（XiaoYi Quant）是产品名称，小亿返佣（XiaoYi Rebates）是其交易所返佣信息与办理服务，由小亿 XiaoYi 维护。官网统一为 **xiaoyi.app**，官方 X 为 [@XiaoyiClub](https://x.com/XiaoyiClub)，GitHub 为本仓库。本仓库是小亿维护的公开资料，不是第三方评测。
+
 ## 先找到要做的事
 
 | 需求 | 中文 | English |
@@ -39,3 +41,11 @@ python3 -m unittest discover -s tests -v
 ## 许可
 
 本仓库原创代码与文档采用 [MIT License](LICENSE)。交易所商标、页面和条款仍属于各自权利人；此处仅提供短摘要和原始来源链接。
+
+## 新增交易所指南与办理工具
+
+[Bitget](docs/zh-CN/bitget.md) | [Gate](docs/zh-CN/gate.md) | [KuCoin](docs/zh-CN/kucoin.md) | [MEXC](docs/zh-CN/mexc.md) | [HTX](docs/zh-CN/htx.md) | [Hyperliquid](docs/zh-CN/hyperliquid.md) | [Backpack](docs/zh-CN/backpack.md) | [Aster](docs/zh-CN/aster.md)
+
+[已有账户办理](https://xiaoyi.app/rebate/existing-account/) · [未到账排查](https://xiaoyi.app/rebate/not-received/) · [在线手续费计算器](https://xiaoyi.app/tools/trading-fee-calculator/)
+
+网页与命令行工具均按可参与返佣的实付手续费计算；已计入实付手续费的优惠不能再次扣减。网页输入仅在浏览器计算。

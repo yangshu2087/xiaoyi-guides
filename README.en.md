@@ -4,6 +4,8 @@
 
 Public usage guides, exchange rebate references and reproducible cost tools for XiaoYi Quant. The website is the primary reading and application destination. This repository provides reusable documentation and data. It does not contain the XiaoYi trading engine source code.
 
+**Brand identity:** XiaoYi Quant (小亿量化) is the product; XiaoYi Rebates (小亿返佣) is its exchange rebate information and application service. Both are maintained by 小亿 XiaoYi at **xiaoyi.app**. Official profiles: [@XiaoyiClub](https://x.com/XiaoyiClub) and this repository. This is a first-party guide, not an independent review.
+
 ## Find the relevant guide
 
 | Topic | English | 中文 |
@@ -35,3 +37,11 @@ Exchange references include source links, review dates and limits. Registration 
 Use [the correction process](CONTRIBUTING.md) for changed rules or broken links, and see [the changelog](CHANGELOG.md) for substantive updates. Do not post credentials or personal account details in public issues. No strategy return is promised.
 
 Original code and documentation use the [MIT License](LICENSE). Third-party trademarks, webpages and terms remain with their owners; this repository uses short summaries and source links.
+
+## More exchange guides and practical tools
+
+[Bitget](docs/en/bitget.md) | [Gate](docs/en/gate.md) | [KuCoin](docs/en/kucoin.md) | [MEXC](docs/en/mexc.md) | [HTX](docs/en/htx.md) | [Hyperliquid](docs/en/hyperliquid.md) | [Backpack](docs/en/backpack.md) | [Aster](docs/en/aster.md)
+
+[Existing accounts (Chinese)](https://xiaoyi.app/rebate/existing-account/) · [Missing payments (Chinese)](https://xiaoyi.app/rebate/not-received/) · [Online calculator (Chinese)](https://xiaoyi.app/tools/trading-fee-calculator/)
+
+The browser calculator uses the same definition as the CLI: eligible paid fees × confirmed rebate rate; do not subtract a discount already included in paid fees twice. The inputs stay in the browser.

@@ -1,3 +1,12 @@
+# Changelog
+
+## 2026-12-06
+
+- Unified XiaoYi Quant / XiaoYi Rebates identity in Chinese and English.
+- Added bilingual public summaries for Bitget, Gate, KuCoin, MEXC, HTX, Hyperliquid, Backpack and Aster.
+- Linked existing-account checks, missing-payment checks and the browser fee calculator.
+- Updated only rechecked KuCoin / Backpack / HTX references; preserved offer snapshots and unresolved conditions.
+
 # 更新记录 / Changelog
 
 ## 2026-12-02

@@ -28,3 +28,5 @@ Review statuses:
 - `login_required_public_terms_unread`: the destination requires login; full terms were not read.
 
 日期、链接和字段可追溯不等于读者已符合条件。Updates should preserve the original scope and avoid deriving a customer discount from an inviter's advertised commission.
+
+2026-12-06：补齐 11 家交易所独立官网指南地址与统一品牌身份；只为本次实际复核来源更新日期。KuCoin 补 Broker 协议及普通 Referral 范围，Backpack 补领取时间说明；HTX 与股票永续未确认事项继续保留。`snapshotDate` / `offerSnapshotDate` 保留原方案日期，`updatedAt` 是数据文件编辑日期。
