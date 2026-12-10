@@ -1,6 +1,6 @@
 # 公开数据字段 / Public data fields
 
-[public-exchanges.json](public-exchanges.json) 是 2026-12-10 更新的 11 家交易所公开规则与返佣方案快照；[exchanges-fees-2026.csv](exchanges-fees-2026.csv) 与 [exchanges-fees-2026.json](exchanges-fees-2026.json) 提供标准 VIP0 现货/合约挂吃单费率与折后净吃单费率对照表。官网（`xiaoyi.app` / `xiaoyi.club` / `cryptorebate.app`）为主要办理入口，数据文件供复用与核对；不含账户实际归属或到账数据。
+[public-exchanges.json](public-exchanges.json) 是 2026-12-10 更新的 12 家交易所公开规则与返佣方案快照；[exchanges-fees-2026.csv](exchanges-fees-2026.csv) 与 [exchanges-fees-2026.json](exchanges-fees-2026.json) 提供标准 VIP0 现货/合约挂吃单费率与折后净吃单费率对照表。官网（`xiaoyi.app` / `xiaoyi.club` / `cryptorebate.app`）为主要办理入口，数据文件供复用与核对；不含账户实际归属或到账数据。
 
 | 字段 | 含义 / Meaning |
 | --- | --- |

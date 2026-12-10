@@ -154,12 +154,12 @@
       "nameZh": "火币 HTX",
       "tier": 2,
       "referralCode": "XIAOYI",
-      "signupUrl": "https://www.htx.com.ve/invite/zh-cn/1h?invite_code=xiaoyi",
-      "listedBenefitEn": "60% / 50% Partner Plan (Email Req.)",
-      "listedBenefitZh": "合伙人方案 60%/50%（需邮件确认）",
+      "signupUrl": "https://www.htx.org.pl/invite/zh-cn/1h?invite_code=xiaoyi",
+      "listedBenefitEn": "50% Spot / 60% Futures Auto Rebate",
+      "listedBenefitZh": "主账户自动减免 50%/60%",
       "personalSpotRebatePct": 50,
       "personalFuturesRebatePct": 60,
-      "requiresPartnerSetup": true,
+      "requiresPartnerSetup": false,
       "maxEligibleVolumeUsd": null,
       "spotMakerPct": 0.2,
       "spotTakerPct": 0.2,
@@ -167,7 +167,7 @@
       "futuresMakerPct": 0.02,
       "futuresTakerPct": 0.06,
       "netFuturesTakerPct": 0.024,
-      "checkedAt": "2026-12-09"
+      "checkedAt": "2026-12-10"
     },
     {
       "id": "hyperliquid",
@@ -217,9 +217,9 @@
       "nameZh": "Aster (AsterDEX)",
       "tier": 3,
       "referralCode": "431284",
-      "signupUrl": "https://www.asterdex.com/zh-CN/referral/431284",
-      "listedBenefitEn": "10% Fee Rebate",
-      "listedBenefitZh": "手续费返还 10%",
+      "signupUrl": "https://www.asterdex.com/zh-CN/trade/pro/futures/BTCUSDT?ref=431284",
+      "listedBenefitEn": "10% Main-Account Auto Rebate",
+      "listedBenefitZh": "主账户自动减免 10%",
       "personalSpotRebatePct": 10,
       "personalFuturesRebatePct": 10,
       "requiresPartnerSetup": false,
@@ -230,7 +230,28 @@
       "futuresMakerPct": 0,
       "futuresTakerPct": 0.04,
       "netFuturesTakerPct": 0.036,
-      "checkedAt": "2026-12-09"
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "lighter",
+      "name": "Lighter",
+      "nameZh": "Lighter",
+      "tier": 3,
+      "referralCode": "XIAOYI",
+      "signupUrl": "https://app.lighter.xyz/?referral=XIAOYI&source=none",
+      "listedBenefitEn": "10% Paid-Tier Rebate (0% Retail)",
+      "listedBenefitZh": "付费档返还 10%（标准散户 0 费）",
+      "personalSpotRebatePct": 10,
+      "personalFuturesRebatePct": 10,
+      "requiresPartnerSetup": false,
+      "maxEligibleVolumeUsd": 100000000,
+      "spotMakerPct": 0.004,
+      "spotTakerPct": 0.028,
+      "netSpotTakerPct": 0.0252,
+      "futuresMakerPct": 0.004,
+      "futuresTakerPct": 0.028,
+      "netFuturesTakerPct": 0.0252,
+      "checkedAt": "2026-12-10"
     }
   ]
 }

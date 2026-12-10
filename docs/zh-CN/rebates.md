@@ -27,6 +27,6 @@
 
 ## 其他交易所
 
-[11 家交易所公开 JSON](../../data/public-exchanges.json) 提供邀请码、原方案说明和官方资料。Aster 当前公开条款已核对；HTX 的历史资料与仍未确认的现行条件保留相应状态，不把资料缺口填成确定结论。
+[12 家交易所公开 JSON](../../data/public-exchanges.json) 提供邀请码、原方案说明和官方资料。Aster、HTX 与 Lighter 的最新官方入口已实测核对，仍未确认的个别账户条件保留相应状态，不把资料缺口填成确定结论。
 
 详细的官方链接集中在 [官网指南的官方来源段落](https://xiaoyi.app/rebate/guide/#official-sources)。账户材料通过 [小亿公开联系入口](https://xiaoyi.app/about/) 继续，公共 Issue 仅用于公开内容更正。

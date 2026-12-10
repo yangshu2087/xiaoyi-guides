@@ -507,12 +507,12 @@
       "name": "HTX 火币",
       "websiteGuide": "https://xiaoyi.app/rebate/htx/",
       "referralCode": "XIAOYI",
-      "registrationURL": "https://www.htx.com.ve/invite/zh-cn/1h?invite_code=xiaoyi",
-      "displayedBenefit": "合伙人自动减免",
-      "displayedRate": "60%",
-      "rateMeaning": "按原 benefit、partner.label 与说明限定；不扩展为所有产品和账户统一比例。",
-      "catalogNote": "小亿专属方案，需联系完成账户设置。",
-      "offerSnapshotDate": "2026-12-02",
+      "registrationURL": "https://www.htx.org.pl/invite/zh-cn/1h?invite_code=xiaoyi",
+      "displayedBenefit": "主账户自动减免",
+      "displayedRate": "50%/60%",
+      "rateMeaning": "主账户自动减免：现货 50% / 合约 60%（通过实测可用的 htx.org.pl 官方邀请入口注册并带入 xiaoyi 即生效）；不扩展为所有特殊产品和账户统一比例。",
+      "catalogNote": "主账户自动减免 50%/60%（现货 50% / 合约 60%），注册页确认邀请码 xiaoyi 即可生效。",
+      "offerSnapshotDate": "2026-12-10",
       "accountEligibilityVerified": false,
       "offerActivationVerified": false,
       "paymentVerified": false,
@@ -721,12 +721,12 @@
       "name": "Aster",
       "websiteGuide": "https://xiaoyi.app/rebate/aster/",
       "referralCode": "431284",
-      "registrationURL": "https://www.asterdex.com/zh-CN/referral/431284",
-      "displayedBenefit": "手续费返还",
+      "registrationURL": "https://www.asterdex.com/zh-CN/trade/pro/futures/BTCUSDT?ref=431284",
+      "displayedBenefit": "主账户自动减免",
       "displayedRate": "10%",
-      "rateMeaning": "按原 benefit、partner.label 与说明限定；不扩展为所有产品和账户统一比例。",
-      "catalogNote": "按小亿邀请设置返还，通常次日到账；推荐关系默认365天。",
-      "offerSnapshotDate": "2026-12-02",
+      "rateMeaning": "主账户自动减免 10%（通过实测直达链接接入并绑定邀请码 431284，通常次日到账；推荐关系默认 365 天）。",
+      "catalogNote": "主账户自动减免 10%（通常次日到账；推荐关系默认 365 天），实测直达链接确保 6 位码完整带入。",
+      "offerSnapshotDate": "2026-12-10",
       "accountEligibilityVerified": false,
       "offerActivationVerified": false,
       "paymentVerified": false,
@@ -796,6 +796,69 @@
         "账户实际方案生效与到账"
       ],
       "reviewNotice": "公开规则已核对；小亿目录所列10%是既有配置，是否分配至具体账户以账户页面和办理结果为准。"
+    },
+    {
+      "id": "lighter",
+      "name": "Lighter",
+      "websiteGuide": "https://xiaoyi.app/rebate/lighter/",
+      "referralCode": "XIAOYI",
+      "registrationURL": "https://app.lighter.xyz/?referral=XIAOYI&source=none",
+      "displayedBenefit": "付费档返还",
+      "displayedRate": "10%",
+      "rateMeaning": "标准散户常规单 0% 费率不产佣；Plus/Premium 低延迟付费档及高级委托实付手续费享 10% 返还（累计封顶 1 亿美元成交额，每周一以 LIT 发放）。",
+      "catalogNote": "建号时通过专属链接绑定邀请码 XIAOYI，锁定最高 1 亿美元成交额的 10% 付费交易手续费返还（标准散户常规单为 0% 费率）。",
+      "offerSnapshotDate": "2026-12-10",
+      "accountEligibilityVerified": false,
+      "offerActivationVerified": false,
+      "paymentVerified": false,
+      "accountGuidance": {
+        "zh": "必须在首次创建 Lighter 账户时通过邀请链接绑定 XIAOYI，建号后不支持事后补绑。",
+        "en": "Referral code XIAOYI must be bound through the referral link at initial account creation; retroactive binding is not supported."
+      },
+      "publicRuleSummaries": [
+        {
+          "text": {
+            "zh": "标准散户常规现货与永续单 0% 挂单 / 0% 吃单（零手续费交易不产生返佣）；切换 Plus/Premium 低延迟付费档或使用 TWAP/RFQ 高级单时，实付手续费享 10% 邀请返还，累计有效成交额封顶 1 亿美元。",
+            "en": "Standard retail orders carry 0% Maker / 0% Taker fees (zero-fee trades earn no rebate); paid Plus/Premium low-latency and advanced-order fees receive a 10% referral rebate up to USD 100 million in cumulative referee volume."
+          },
+          "scope": "Lighter official Referral Program documentation; personal account eligibility and payout records still require account-level verification.",
+          "reviewStatus": "current_official_read",
+          "reviewedAt": "2026-12-10"
+        },
+        {
+          "text": {
+            "zh": "返还每周一通过 L2 转账以 LIT 代币自动发放，单周最低发放门槛为 1 美元。",
+            "en": "Rebates settle weekly on Mondays via L2 transfer in LIT tokens with a USD 1 minimum payout threshold."
+          },
+          "scope": "Lighter official Referral Program documentation; personal account eligibility and payout records still require account-level verification.",
+          "reviewStatus": "current_official_read",
+          "reviewedAt": "2026-12-10"
+        }
+      ],
+      "officialSources": [
+        {
+          "title": "Lighter 官方 Referral Program 文档",
+          "titleEn": "Lighter Official Referral Program Docs",
+          "url": "https://docs.lighter.xyz/programs/referral-program",
+          "reviewStatus": "current_official_read",
+          "reviewedAt": "2026-12-10",
+          "scope": "Read with the associated summary and review notice."
+        },
+        {
+          "title": "Lighter 官方文档首页",
+          "titleEn": "Lighter Official Documentation",
+          "url": "https://docs.lighter.xyz/",
+          "reviewStatus": "current_official_read",
+          "reviewedAt": "2026-12-10",
+          "scope": "Read with the associated summary and review notice."
+        }
+      ],
+      "requiresConfirmation": [
+        "账户类型（Standard 免费档与 Plus/Premium 付费档差异）",
+        "累计 1 亿美元有效成交额上限",
+        "每周一 L2 的 LIT 实际到账记录"
+      ],
+      "reviewNotice": "2026-12-10 实测确认邀请链接弹窗显示 Invite code XIAOYI 与 10% discount on trading fees；标准散户常规单 0% 手续费本身不产佣。"
     }
   ],
   "updatedAt": "2026-12-10",

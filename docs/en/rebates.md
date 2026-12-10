@@ -25,4 +25,4 @@ Compare eligible fee records, the confirmed rate, payment timing and actual sett
 
 Example: paid fees of 100 USDT, eligible fees of 80 USDT and a confirmed 20% rebate give an estimated rebate of 16 USDT and net fees of 84 USDT. This is a calculation, not payment confirmation. Funding and slippage are separate costs. [Run the local tool](../../tools/README.en.md).
 
-The [11-exchange JSON snapshot](../../data/public-exchanges.json) retains source links and review limits. Current Aster terms have been reviewed; historical HTX references and remaining gaps in current HTX terms are explicitly labelled. Official references are also listed in [the website guide](https://xiaoyi.app/en/rebate/guide/#official-sources).
+The [12-exchange JSON snapshot](../../data/public-exchanges.json) retains source links and review limits. Current Aster, HTX, and Lighter signup routes have been live-verified; remaining account-specific checks are explicitly labelled. Official references are also listed in [the website guide](https://xiaoyi.app/en/rebate/guide/#official-sources).

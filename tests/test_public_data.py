@@ -14,15 +14,18 @@ class PublicDatasetTests(unittest.TestCase):
         with (ROOT / "data" / "exchanges-fees-2026.csv").open(encoding="utf-8", newline="") as handle:
             fees_csv = list(csv.DictReader(handle))
 
-        self.assertEqual(len(public_data["exchanges"]), 11)
-        self.assertEqual(len(fees_json["exchanges"]), 11)
-        self.assertEqual(len(fees_csv), 11)
+        self.assertEqual(len(public_data["exchanges"]), 12)
+        self.assertEqual(len(fees_json["exchanges"]), 12)
+        self.assertEqual(len(fees_csv), 12)
 
         expected_primary = {
             "binance": ("XIAOYI20", "https://www.bsmkweb.net/join?ref=XIAOYI20", "20%"),
             "okx": ("XIAOYI20", "https://www.okx.com/join/XIAOYI20", "20%"),
             "bitget": ("XIAOYI60", "https://partner.bitget.store/bg/XIAOYI60", "49%/59%"),
             "gate": ("XIAOYIYI", "https://www.gatesites.net/zh/share/xiaoyi", "70%"),
+            "huobi": ("XIAOYI", "https://www.htx.org.pl/invite/zh-cn/1h?invite_code=xiaoyi", "50%/60%"),
+            "aster": ("431284", "https://www.asterdex.com/zh-CN/trade/pro/futures/BTCUSDT?ref=431284", "10%"),
+            "lighter": ("XIAOYI", "https://app.lighter.xyz/?referral=XIAOYI&source=none", "10%"),
         }
 
         public_by_id = {item["id"]: item for item in public_data["exchanges"]}
@@ -62,6 +65,21 @@ class PublicDatasetTests(unittest.TestCase):
             content = (ROOT / rel).read_text(encoding="utf-8")
             self.assertIn("https://www.gatesites.net/zh/share/xiaoyi", content)
             self.assertNotIn("gate.tv/share/xiaoyi", content)
+
+        for rel in ["docs/zh-CN/htx.md", "docs/en/htx.md"]:
+            content = (ROOT / rel).read_text(encoding="utf-8")
+            self.assertIn("https://www.htx.org.pl/invite/zh-cn/1h?invite_code=xiaoyi", content)
+            self.assertNotIn("htx.com.ve", content)
+
+        for rel in ["docs/zh-CN/aster.md", "docs/en/aster.md"]:
+            content = (ROOT / rel).read_text(encoding="utf-8")
+            self.assertIn("https://www.asterdex.com/zh-CN/trade/pro/futures/BTCUSDT?ref=431284", content)
+            self.assertNotIn("/referral/431284", content)
+
+        for rel in ["docs/zh-CN/lighter.md", "docs/en/lighter.md"]:
+            content = (ROOT / rel).read_text(encoding="utf-8")
+            self.assertIn("https://app.lighter.xyz/?referral=XIAOYI&source=none", content)
+            self.assertIn("XIAOYI", content)
 
 
 if __name__ == "__main__":

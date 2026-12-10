@@ -16,8 +16,8 @@
 | Bybit 新账户与补码条件 | [Bybit 说明](docs/zh-CN/bybit.md) | [Bybit guide](docs/en/bybit.md) |
 | 部署后如何开始使用 | [量化使用路径](docs/zh-CN/quant-start.md) | [Getting started](docs/en/quant-start.md) |
 | 计算手续费与单轮网格成本 | [工具说明](tools/README.md) | [Tool instructions](tools/README.en.md) |
-| 读取 11 家交易所公开资料 | [JSON 数据](data/public-exchanges.json) | [字段与来源说明](data/README.md) |
-| 下载 11 家费率与净成本对比表 | [CSV 数据集](data/exchanges-fees-2026.csv) | [JSON 数据集](data/exchanges-fees-2026.json) |
+| 读取 12 家交易所公开资料 | [JSON 数据](data/public-exchanges.json) | [字段与来源说明](data/README.md) |
+| 下载 12 家费率与净成本对比表 | [CSV 数据集](data/exchanges-fees-2026.csv) | [JSON 数据集](data/exchanges-fees-2026.json) |
 | 学术/AI 规范引用元数据（支持 Zenodo DOI） | [CITATION.cff](CITATION.cff) | [官方事实母本](https://xiaoyi.club/ai-info/) |
 
 ## 运行一个可复算的例子
@@ -46,7 +46,7 @@ python3 -m unittest discover -s tests -v
 
 ## 新增交易所指南与办理工具
 
-[Bitget](docs/zh-CN/bitget.md) | [Gate](docs/zh-CN/gate.md) | [KuCoin](docs/zh-CN/kucoin.md) | [MEXC](docs/zh-CN/mexc.md) | [HTX](docs/zh-CN/htx.md) | [Hyperliquid](docs/zh-CN/hyperliquid.md) | [Backpack](docs/zh-CN/backpack.md) | [Aster](docs/zh-CN/aster.md)
+[Bitget](docs/zh-CN/bitget.md) | [Gate](docs/zh-CN/gate.md) | [KuCoin](docs/zh-CN/kucoin.md) | [MEXC](docs/zh-CN/mexc.md) | [HTX](docs/zh-CN/htx.md) | [Hyperliquid](docs/zh-CN/hyperliquid.md) | [Backpack](docs/zh-CN/backpack.md) | [Aster](docs/zh-CN/aster.md) | [Lighter](docs/zh-CN/lighter.md)
 
 [已有账户办理](https://xiaoyi.app/rebate/existing-account/) · [未到账排查](https://xiaoyi.app/rebate/not-received/) · [在线手续费计算器](https://xiaoyi.app/tools/trading-fee-calculator/)
 

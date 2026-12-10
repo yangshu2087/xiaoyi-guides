@@ -4,7 +4,13 @@
 
 XiaoYi Quant (小亿量化) maintains this public summary for XiaoYi Rebates (小亿返佣). [Full website guide (Chinese)](https://xiaoyi.app/rebate/htx/).
 
-Document updated: 2026-12-06. Source-specific review dates appear below; unchanged December 2 references have not been relabeled.
+Document updated: 2026-12-10. Updated to the live-verified registration URL (code `XIAOYI`, automatic main-account rebate: 50% Spot / 60% Futures).
+
+## Verified Signup Entry (Live-Checked 2026-12-10)
+
+- **Referral code**: `XIAOYI` (prefills `xiaoyi`)
+- **Official link**: [https://www.htx.org.pl/invite/zh-cn/1h?invite_code=xiaoyi](https://www.htx.org.pl/invite/zh-cn/1h?invite_code=xiaoyi)
+- **Offer**: 50% Spot / 60% Futures automatic main-account fee rebate.
 
 ## Before applying
 

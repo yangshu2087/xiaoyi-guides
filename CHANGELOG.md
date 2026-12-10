@@ -2,6 +2,7 @@
 
 ## 2026-12-10
 
+- Updated HTX (`XIAOYI`, 50% Spot / 60% Futures main-account automatic rebate, live-verified `https://www.htx.org.pl/invite/zh-cn/1h?invite_code=xiaoyi`), updated Aster (`431284`, 10% main-account automatic rebate, live-verified direct `https://www.asterdex.com/zh-CN/trade/pro/futures/BTCUSDT?ref=431284`), and added 12th exchange Lighter (`XIAOYI`, `https://app.lighter.xyz/?referral=XIAOYI&source=none`, 10% rebate on paid Plus/Premium/advanced fees up to USD 100M cumulative volume; Standard retail orders 0% fee).
 - Added `CITATION.cff` dataset citation metadata (Zenodo DOI ready), entity disambiguation notes, and links to `/ai-info/` fact sheets plus Japanese (`/ja/`) and Korean (`/ko/`) fee hubs on `cryptorebate.app`.
 - Updated primary new-account offers for Binance (`XIAOYI20`, 20% automatic discount), OKX (`XIAOYI20`, 20% automatic rebate; dedicated existing-account route `1899951` kept separate), Bitget (`XIAOYI60`, 49% spot / 59% futures automatic rebate), and Gate (`XIAOYIYI`, updated registration URL `https://www.gatesites.net/zh/share/xiaoyi`).
 - Added open 11-exchange VIP0 fee & net-cost comparison datasets (`data/exchanges-fees-2026.csv` and `data/exchanges-fees-2026.json`), including `requiresPartnerSetup` and `maxEligibleVolumeUsd` boundary flags.

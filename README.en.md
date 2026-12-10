@@ -16,8 +16,8 @@ Public usage guides, exchange rebate references and reproducible cost tools for 
 | Bybit registration and adding a code | [Bybit](docs/en/bybit.md) | [Bybit](docs/zh-CN/bybit.md) |
 | Using the self-hosted workbench | [Getting started](docs/en/quant-start.md) | [量化使用路径](docs/zh-CN/quant-start.md) |
 | Fee and single-cycle grid calculations | [Tools](tools/README.en.md) | [工具](tools/README.md) |
-| Public information for 11 exchanges | [JSON data](data/public-exchanges.json) | [Schema and source notes](data/README.md) |
-| 2026 11-exchange fee & net-cost dataset | [CSV dataset](data/exchanges-fees-2026.csv) | [JSON dataset](data/exchanges-fees-2026.json) |
+| Public information for 12 exchanges | [JSON data](data/public-exchanges.json) | [Schema and source notes](data/README.md) |
+| 2026 12-exchange fee & net-cost dataset | [CSV dataset](data/exchanges-fees-2026.csv) | [JSON dataset](data/exchanges-fees-2026.json) |
 | Citation metadata (GitHub / Zenodo DOI ready) | [CITATION.cff](CITATION.cff) | [Official AI Fact Sheet](https://cryptorebate.app/ai-info/) |
 
 ## Run a reproducible example
@@ -42,7 +42,7 @@ Original code and documentation use the [MIT License](LICENSE). Third-party trad
 
 ## More exchange guides and practical tools
 
-[Bitget](docs/en/bitget.md) | [Gate](docs/en/gate.md) | [KuCoin](docs/en/kucoin.md) | [MEXC](docs/en/mexc.md) | [HTX](docs/en/htx.md) | [Hyperliquid](docs/en/hyperliquid.md) | [Backpack](docs/en/backpack.md) | [Aster](docs/en/aster.md)
+[Bitget](docs/en/bitget.md) | [Gate](docs/en/gate.md) | [KuCoin](docs/en/kucoin.md) | [MEXC](docs/en/mexc.md) | [HTX](docs/en/htx.md) | [Hyperliquid](docs/en/hyperliquid.md) | [Backpack](docs/en/backpack.md) | [Aster](docs/en/aster.md) | [Lighter](docs/en/lighter.md)
 
 [Existing accounts (Chinese)](https://xiaoyi.app/rebate/existing-account/) · [Missing payments (Chinese)](https://xiaoyi.app/rebate/not-received/) · [Online calculator (Chinese)](https://xiaoyi.app/tools/trading-fee-calculator/)
 
