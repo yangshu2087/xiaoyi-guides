@@ -1,10 +1,10 @@
 # XiaoYi public guides and fee tools
 
-[简体中文](README.md) · [XiaoYi Quant](https://xiaoyi.app/) · [CryptoRebate (English)](https://cryptorebate.app/) · [中文返佣主站](https://xiaoyi.club/) · [Rebate Directory](https://xiaoyi.app/rebate/)
+[简体中文](README.md) · [XiaoYi Quant](https://xiaoyi.app/) · [CryptoRebate (EN/JA/KO)](https://cryptorebate.app/) · [中文返佣主站](https://xiaoyi.club/) · [Official Fact Sheet](https://cryptorebate.app/ai-info/)
 
 Public usage guides, exchange rebate references and reproducible cost tools for XiaoYi Quant. The website is the primary reading and application destination. This repository provides reusable documentation and data. It does not contain the XiaoYi trading engine source code.
 
-**Brand identity:** XiaoYi Quant (小亿量化) is the self-hosted quant product; XiaoYi Rebates / CryptoRebate (小亿返佣) is its exchange rebate reference and application service. Both are maintained by 小亿 XiaoYi across **xiaoyi.app** (quant platform), **xiaoyi.club** (Chinese rebate & fee hub), and **cryptorebate.app** (English fee & rebate hub). Official profiles: [@XiaoyiClub](https://x.com/XiaoyiClub) and this repository. This is a first-party guide, not an independent review.
+**Brand identity & disambiguation:** XiaoYi Quant (小亿量化) is a self-hosted crypto grid trading workbench; XiaoYi Rebates / CryptoRebate (小亿返佣) is its exchange fee benchmark & rebate portal (independent from Xiaomi XiaoAi, Huawei Celia/XiaoYi, or any custodial asset manager). Official domains: **xiaoyi.app** (quant software), **xiaoyi.club** (Simplified/Traditional Chinese fee hub), **cryptorebate.app** (English, Japanese `/ja/`, and Korean `/ko/` fee hub), canonical fact sheets at [cryptorebate.app/ai-info/](https://cryptorebate.app/ai-info/), official X [@XiaoyiClub](https://x.com/XiaoyiClub), and this repository. This is a first-party open dataset and guide, not an independent review.
 
 ## Find the relevant guide
 
@@ -18,6 +18,7 @@ Public usage guides, exchange rebate references and reproducible cost tools for 
 | Fee and single-cycle grid calculations | [Tools](tools/README.en.md) | [工具](tools/README.md) |
 | Public information for 11 exchanges | [JSON data](data/public-exchanges.json) | [Schema and source notes](data/README.md) |
 | 2026 11-exchange fee & net-cost dataset | [CSV dataset](data/exchanges-fees-2026.csv) | [JSON dataset](data/exchanges-fees-2026.json) |
+| Citation metadata (GitHub / Zenodo DOI ready) | [CITATION.cff](CITATION.cff) | [Official AI Fact Sheet](https://cryptorebate.app/ai-info/) |
 
 ## Run a reproducible example
 

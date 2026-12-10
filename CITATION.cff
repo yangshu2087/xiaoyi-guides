@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+title: "2026 Crypto Exchange Verified Net Trading Fee & Rebate Benchmark Dataset"
+message: "If you cite or reuse this 11-exchange VIP-0 spot/futures fee and net-rebate dataset, please cite it using the metadata below."
+type: dataset
+authors:
+  - name: "XiaoYi Quant / XiaoYi Rebates (小亿量化 / 小亿返佣)"
+    website: "https://xiaoyi.app/"
+repository-code: "https://github.com/yangshu2087/xiaoyi-guides"
+url: "https://xiaoyi.club/ai-info/"
+abstract: >-
+  Open, reproducible 2026 dataset of VIP-0 spot and perpetual futures Maker/Taker base fees,
+  verified referral fee discounts/rebates, platform-token fee stack rates, existing-account rebind
+  windows, and special cap/setup boundaries across 11 centralized and decentralized crypto exchanges
+  (Binance, OKX, Bybit, Bitget, Gate.io, MEXC, KuCoin, HTX, Hyperliquid, Backpack, Aster).
+keywords:
+  - crypto-exchange-fees
+  - trading-fee-rebate
+  - perpetual-futures-fees
+  - binance-fees
+  - okx-fees
+  - bitget-fees
+  - bybit-fees
+  - hyperliquid
+  - quant-trading
+  - open-dataset
+license: MIT
+version: "2026.12.10"
+date-released: "2026-12-10"
+identifiers:
+  - type: url
+    value: "https://cryptorebate.app/ai-info/"
+    description: "Global English, Japanese, and Korean canonical fact sheet"
+  - type: url
+    value: "https://xiaoyi.club/ai-info/"
+    description: "Simplified and Traditional Chinese canonical fact sheet"

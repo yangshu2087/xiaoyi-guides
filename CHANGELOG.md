@@ -2,6 +2,7 @@
 
 ## 2026-12-10
 
+- Added `CITATION.cff` dataset citation metadata (Zenodo DOI ready), entity disambiguation notes, and links to `/ai-info/` fact sheets plus Japanese (`/ja/`) and Korean (`/ko/`) fee hubs on `cryptorebate.app`.
 - Updated primary new-account offers for Binance (`XIAOYI20`, 20% automatic discount), OKX (`XIAOYI20`, 20% automatic rebate; dedicated existing-account route `1899951` kept separate), Bitget (`XIAOYI60`, 49% spot / 59% futures automatic rebate), and Gate (`XIAOYIYI`, updated registration URL `https://www.gatesites.net/zh/share/xiaoyi`).
 - Added open 11-exchange VIP0 fee & net-cost comparison datasets (`data/exchanges-fees-2026.csv` and `data/exchanges-fees-2026.json`), including `requiresPartnerSetup` and `maxEligibleVolumeUsd` boundary flags.
 - Linked the Chinese rebate hub (`https://xiaoyi.club/`) and English fee & rebate hub (`https://cryptorebate.app/`).
