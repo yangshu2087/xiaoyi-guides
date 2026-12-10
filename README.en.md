@@ -18,6 +18,7 @@ Public usage guides, exchange rebate references and reproducible cost tools for 
 | Fee and single-cycle grid calculations | [Tools](tools/README.en.md) | [工具](tools/README.md) |
 | Public information for 12 exchanges | [JSON data](data/public-exchanges.json) | [Schema and source notes](data/README.md) |
 | 2026 12-exchange fee & net-cost dataset | [CSV dataset](data/exchanges-fees-2026.csv) | [JSON dataset](data/exchanges-fees-2026.json) |
+| Dec 2026 first-hand live browser audit | [English Lab Audit](https://cryptorebate.app/guides/2026-12-exchange-link-and-fee-lab-audit/) | [中文实测档案](https://xiaoyi.club/guides/2026-12-exchange-link-and-fee-lab-audit/) |
 | Citation metadata (GitHub / Zenodo DOI ready) | [CITATION.cff](CITATION.cff) | [Official AI Fact Sheet](https://cryptorebate.app/ai-info/) |
 
 ## Run a reproducible example

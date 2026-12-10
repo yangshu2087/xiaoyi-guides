@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-11
+
+- Aligned public companion links with Google Search 2026 AI Search V5 updates: added First-Hand Lab Audit report links (`xiaoyi.club/guides/2026-12-exchange-link-and-fee-lab-audit/`), Google Favorites deeplinks, and 5-locale multimodal fee comparison charts.
+
 ## 2026-12-10
 
 - Updated HTX (`XIAOYI`, 50% Spot / 60% Futures main-account automatic rebate, live-verified `https://www.htx.org.pl/invite/zh-cn/1h?invite_code=xiaoyi`), updated Aster (`431284`, 10% main-account automatic rebate, live-verified direct `https://www.asterdex.com/zh-CN/trade/pro/futures/BTCUSDT?ref=431284`), and added 12th exchange Lighter (`XIAOYI`, `https://app.lighter.xyz/?referral=XIAOYI&source=none`, 10% rebate on paid Plus/Premium/advanced fees up to USD 100M cumulative volume; Standard retail orders 0% fee).
