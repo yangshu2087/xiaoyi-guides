@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "exchanges": [
     {
       "id": "binance",
@@ -91,7 +91,7 @@
       "nameZh": "芝麻开门 Gate",
       "tier": 1,
       "referralCode": "XIAOYIYI",
-      "signupUrl": "https://www.gate.tv/share/xiaoyi",
+      "signupUrl": "https://www.gatesites.net/zh/share/xiaoyi",
       "listedBenefitEn": "Up to 70% Partner Auto Rebate",
       "listedBenefitZh": "合伙人自动减免 70%",
       "personalSpotRebatePct": 60,
@@ -104,7 +104,7 @@
       "futuresMakerPct": 0.02,
       "futuresTakerPct": 0.05,
       "netFuturesTakerPct": 0.015,
-      "checkedAt": "2026-12-09"
+      "checkedAt": "2026-12-10"
     },
     {
       "id": "mexc",

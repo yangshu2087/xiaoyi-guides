@@ -22,6 +22,7 @@ class PublicDatasetTests(unittest.TestCase):
             "binance": ("XIAOYI20", "https://www.bsmkweb.net/join?ref=XIAOYI20", "20%"),
             "okx": ("XIAOYI20", "https://www.okx.com/join/XIAOYI20", "20%"),
             "bitget": ("XIAOYI60", "https://partner.bitget.store/bg/XIAOYI60", "49%/59%"),
+            "gate": ("XIAOYIYI", "https://www.gatesites.net/zh/share/xiaoyi", "70%"),
         }
 
         public_by_id = {item["id"]: item for item in public_data["exchanges"]}
@@ -56,6 +57,11 @@ class PublicDatasetTests(unittest.TestCase):
             content = (ROOT / rel).read_text(encoding="utf-8")
             self.assertIn("https://partner.bitget.store/bg/XIAOYI60", content)
             self.assertNotIn("partner.bitget.com/bg/xiaoyi", content)
+
+        for rel in ["docs/zh-CN/gate.md", "docs/en/gate.md"]:
+            content = (ROOT / rel).read_text(encoding="utf-8")
+            self.assertIn("https://www.gatesites.net/zh/share/xiaoyi", content)
+            self.assertNotIn("gate.tv/share/xiaoyi", content)
 
 
 if __name__ == "__main__":

@@ -4,7 +4,7 @@
 
 XiaoYi Quant (小亿量化) maintains this public summary for XiaoYi Rebates (小亿返佣). [Full website guide (Chinese)](https://xiaoyi.app/rebate/gate/).
 
-Document updated: 2026-12-06. Source-specific review dates appear below; unchanged December 2 references have not been relabeled.
+Entry updated: 2026-12-10 (summary edited: 2026-12-06). The XiaoYi new-account code is **XIAOYIYI** (up to **70%** partner automatic rebate; partner setup confirmation required); [Open new-account registration](https://www.gatesites.net/zh/share/xiaoyi). Source-specific review dates appear below; unchanged December 2 references have not been relabeled.
 
 ## Before applying
 
