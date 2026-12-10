@@ -2,9 +2,9 @@
 
 [简体中文](../zh-CN/binance.md) · [Full website guide](https://xiaoyi.app/en/rebate/binance/)
 
-Reviewed: 2026-12-02. The XiaoYi new-account code is **XIAOYI**. [Open registration](https://www.binance.com/join?ref=XIAOYI). Confirm the account's rebate rate with XiaoYi; monthly manual rebates below 10 USDT are not paid.
+Offer updated: 2026-12-10 (official rules reviewed: 2026-12-02). The XiaoYi new-account code is **XIAOYI20** (**20%** automatic fee discount). [Open new-account registration](https://www.bsmkweb.net/join?ref=XIAOYI20). Existing-account rebinding, inactive-user reactivation (**XIAOYI**) and manual rebate setups follow separate routes; monthly manual rebates below 10 USDT are not paid.
 
-After registration, verify attribution and complete the account setup described in [the website steps](https://xiaoyi.app/en/rebate/binance/#registration).
+After registration, verify attribution and the 20% automatic fee discount in your account, or follow [the website steps](https://xiaoyi.app/en/rebate/binance/#registration) if requesting a manual partner setup.
 
 ## Existing-account routes
 

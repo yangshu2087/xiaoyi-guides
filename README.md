@@ -1,10 +1,10 @@
 # 小亿公开指南与费用工具
 
-[English](README.en.md) · [小亿量化官网](https://xiaoyi.app/) · [返佣办理入口](https://xiaoyi.app/rebate/) · [关于小亿](https://xiaoyi.app/about/)
+[English](README.en.md) · [小亿量化官网](https://xiaoyi.app/) · [返佣办理入口](https://xiaoyi.app/rebate/) · [中文返佣对比主站](https://xiaoyi.club/) · [英文返佣主站](https://cryptorebate.app/) · [关于小亿](https://xiaoyi.app/about/)
 
 这里维护小亿量化的公开使用指南、交易所返佣资料和可复算的费用工具。官网提供最新阅读与办理入口；本仓库提供可下载、可核对和可复用的资料。小亿量化交易引擎源码不在此仓库。
 
-**品牌身份：**小亿量化（XiaoYi Quant）是产品名称，小亿返佣（XiaoYi Rebates）是其交易所返佣信息与办理服务，由小亿 XiaoYi 维护。官网统一为 **xiaoyi.app**，官方 X 为 [@XiaoyiClub](https://x.com/XiaoyiClub)，GitHub 为本仓库。本仓库是小亿维护的公开资料，不是第三方评测。
+**品牌身份：**小亿量化（XiaoYi Quant）是产品名称，小亿返佣（XiaoYi Rebates / CryptoRebate）是其交易所返佣信息与办理服务，由小亿 XiaoYi 维护。量化主站为 **xiaoyi.app**，中文返佣与费率计算主站为 **xiaoyi.club**，英文返佣主站为 **cryptorebate.app**，官方 X 为 [@XiaoyiClub](https://x.com/XiaoyiClub)，GitHub 为本仓库。本仓库是小亿维护的公开资料，不是第三方评测。
 
 ## 先找到要做的事
 
@@ -17,6 +17,7 @@
 | 部署后如何开始使用 | [量化使用路径](docs/zh-CN/quant-start.md) | [Getting started](docs/en/quant-start.md) |
 | 计算手续费与单轮网格成本 | [工具说明](tools/README.md) | [Tool instructions](tools/README.en.md) |
 | 读取 11 家交易所公开资料 | [JSON 数据](data/public-exchanges.json) | [字段与来源说明](data/README.md) |
+| 下载 11 家费率与净成本对比表 | [CSV 数据集](data/exchanges-fees-2026.csv) | [JSON 数据集](data/exchanges-fees-2026.json) |
 
 ## 运行一个可复算的例子
 

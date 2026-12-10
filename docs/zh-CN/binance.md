@@ -2,11 +2,11 @@
 
 [English](../en/binance.md) · [官网完整说明](https://xiaoyi.app/rebate/binance/)
 
-资料核对：2026-12-02。小亿新用户邀请码为 **XIAOYI**；[打开注册入口](https://www.binance.com/join?ref=XIAOYI)。当前公开方案的具体比例需联系确认，单月手返低于 10 USDT 不支付。
+方案更新：2026-12-10（官方规则核对：2026-12-02）。小亿新用户自动减免邀请码为 **XIAOYI20**（自动减免 **20%**）；[打开新用户注册入口](https://www.bsmkweb.net/join?ref=XIAOYI20)。老账户补绑、长期不活跃召回（邀请码 **XIAOYI**）或助力人手返方案请按对应路径分别确认；手返方案单月低于 10 USDT 不支付。
 
 ## 注册之后
 
-核对邀请关系，完成所需认证，再按 [官网步骤](https://xiaoyi.app/rebate/binance/#registration) 联系确认方案。只完成注册还不能判断个人账户已获得返佣。
+核对邀请关系与 20% 自动减免，完成所需认证；如需助力人或手返方案，再按 [官网步骤](https://xiaoyi.app/rebate/binance/#registration) 联系确认。只完成注册还不能跳过账户内的归属与费率核对。
 
 ## 已经有账户，选择哪条路径
 

@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-10
+
+- Updated primary new-account offers for Binance (`XIAOYI20`, 20% automatic discount), OKX (`XIAOYI20`, 20% automatic rebate; dedicated existing-account route `1899951` kept separate), and Bitget (`XIAOYI60`, 49% spot / 59% futures automatic rebate).
+- Added open 11-exchange VIP0 fee & net-cost comparison datasets (`data/exchanges-fees-2026.csv` and `data/exchanges-fees-2026.json`), including `requiresPartnerSetup` and `maxEligibleVolumeUsd` boundary flags.
+- Linked the Chinese rebate hub (`https://xiaoyi.club/`) and English fee & rebate hub (`https://cryptorebate.app/`).
+
 ## 2026-12-06
 
 - Unified XiaoYi Quant / XiaoYi Rebates identity in Chinese and English.

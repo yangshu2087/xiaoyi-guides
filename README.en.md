@@ -1,10 +1,10 @@
 # XiaoYi public guides and fee tools
 
-[简体中文](README.md) · [XiaoYi website](https://xiaoyi.app/) · [Rebate services (Chinese)](https://xiaoyi.app/rebate/) · [About XiaoYi (Chinese)](https://xiaoyi.app/about/)
+[简体中文](README.md) · [XiaoYi Quant](https://xiaoyi.app/) · [CryptoRebate (English)](https://cryptorebate.app/) · [中文返佣主站](https://xiaoyi.club/) · [Rebate Directory](https://xiaoyi.app/rebate/)
 
 Public usage guides, exchange rebate references and reproducible cost tools for XiaoYi Quant. The website is the primary reading and application destination. This repository provides reusable documentation and data. It does not contain the XiaoYi trading engine source code.
 
-**Brand identity:** XiaoYi Quant (小亿量化) is the product; XiaoYi Rebates (小亿返佣) is its exchange rebate information and application service. Both are maintained by 小亿 XiaoYi at **xiaoyi.app**. Official profiles: [@XiaoyiClub](https://x.com/XiaoyiClub) and this repository. This is a first-party guide, not an independent review.
+**Brand identity:** XiaoYi Quant (小亿量化) is the self-hosted quant product; XiaoYi Rebates / CryptoRebate (小亿返佣) is its exchange rebate reference and application service. Both are maintained by 小亿 XiaoYi across **xiaoyi.app** (quant platform), **xiaoyi.club** (Chinese rebate & fee hub), and **cryptorebate.app** (English fee & rebate hub). Official profiles: [@XiaoyiClub](https://x.com/XiaoyiClub) and this repository. This is a first-party guide, not an independent review.
 
 ## Find the relevant guide
 
@@ -17,6 +17,7 @@ Public usage guides, exchange rebate references and reproducible cost tools for 
 | Using the self-hosted workbench | [Getting started](docs/en/quant-start.md) | [量化使用路径](docs/zh-CN/quant-start.md) |
 | Fee and single-cycle grid calculations | [Tools](tools/README.en.md) | [工具](tools/README.md) |
 | Public information for 11 exchanges | [JSON data](data/public-exchanges.json) | [Schema and source notes](data/README.md) |
+| 2026 11-exchange fee & net-cost dataset | [CSV dataset](data/exchanges-fees-2026.csv) | [JSON dataset](data/exchanges-fees-2026.json) |
 
 ## Run a reproducible example
 

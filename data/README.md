@@ -1,6 +1,6 @@
 # 公开数据字段 / Public data fields
 
-[public-exchanges.json](public-exchanges.json) 是 2026-12-02 的 11 家交易所资料快照。官网为主要办理入口，JSON 供复用与核对；不含账户实际归属或到账数据。
+[public-exchanges.json](public-exchanges.json) 是 2026-12-10 更新的 11 家交易所公开规则与返佣方案快照；[exchanges-fees-2026.csv](exchanges-fees-2026.csv) 与 [exchanges-fees-2026.json](exchanges-fees-2026.json) 提供标准 VIP0 现货/合约挂吃单费率与折后净吃单费率对照表。官网（`xiaoyi.app` / `xiaoyi.club` / `cryptorebate.app`）为主要办理入口，数据文件供复用与核对；不含账户实际归属或到账数据。
 
 | 字段 | 含义 / Meaning |
 | --- | --- |
@@ -30,3 +30,5 @@ Review statuses:
 日期、链接和字段可追溯不等于读者已符合条件。Updates should preserve the original scope and avoid deriving a customer discount from an inviter's advertised commission.
 
 2026-12-06：补齐 11 家交易所独立官网指南地址与统一品牌身份；只为本次实际复核来源更新日期。KuCoin 补 Broker 协议及普通 Referral 范围，Backpack 补领取时间说明；HTX 与股票永续未确认事项继续保留。`snapshotDate` / `offerSnapshotDate` 保留原方案日期，`updatedAt` 是数据文件编辑日期。
+
+2026-12-10：同步 Binance（`XIAOYI20` 自动减免 20%）、OKX（`XIAOYI20` 自动减免 20%，老账户 `1899951` 路径单独保留）、Bitget（`XIAOYI60` 合伙人自动减免 49%/59%）三组新用户主入口方案，并新增 `exchanges-fees-2026.csv` / `exchanges-fees-2026.json` 公开费率对比数据集（明确标记 KuCoin / HTX 的 `requiresPartnerSetup` 与 Hyperliquid 前 2,500 万美元累计交易量封顶 `maxEligibleVolumeUsd`）。
