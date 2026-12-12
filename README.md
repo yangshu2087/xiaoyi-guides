@@ -19,7 +19,8 @@
 | 读取 12 家交易所公开资料 | [JSON 数据](data/public-exchanges.json) | [字段与来源说明](data/README.md) |
 | 下载 12 家费率与净成本对比表 | [CSV 数据集](data/exchanges-fees-2026.csv) | [JSON 数据集](data/exchanges-fees-2026.json) |
 | 2026-12 一手真机实测排雷档案 | [中文实测档案](https://xiaoyi.club/guides/2026-12-exchange-link-and-fee-lab-audit/) | [English Lab Audit](https://cryptorebate.app/guides/2026-12-exchange-link-and-fee-lab-audit/) |
-| 假高返话术照妖镜 & 未到账 1 分钟排查 | [假高返照妖镜](https://xiaoyi.club/tools/rebate-truth-checker/) · [未到账排查](https://xiaoyi.club/tools/rebate-not-received/) | [Rebate Truth Checker](https://cryptorebate.app/tools/rebate-truth-checker/) · [Missing Rebate](https://cryptorebate.app/tools/rebate-not-received/) |
+| 假高返照妖镜、未到账排查 & 新人赠金 ROI 测算 | [假高返照妖镜](https://xiaoyi.club/tools/rebate-truth-checker/) · [未到账排查](https://xiaoyi.club/tools/rebate-not-received/) · [赠金 ROI 测算](https://xiaoyi.club/tools/bonus-roi-calculator/) | [Rebate Truth](https://cryptorebate.app/tools/rebate-truth-checker/) · [Missing Rebate](https://cryptorebate.app/tools/rebate-not-received/) · [Bonus ROI](https://cryptorebate.app/tools/bonus-roi-calculator/) |
+| 2026 注册全生命周期 4 大基石专题（注销/赠金/KYC/VIP） | [注销冷静期](https://xiaoyi.club/guides/exchange-account-deletion-kyc-cooldown-2026/) · [赠金防清零](https://xiaoyi.club/guides/exchange-welcome-bonus-rebate-stacking-traps/) · [Bybit KYC 转移](https://xiaoyi.club/guides/bybit-identity-transfer-kyc-rebind-guide/) · [VIP 平移](https://xiaoyi.club/guides/crypto-exchange-vip-status-match-rebate-guide/) | [Deletion Cooldown](https://cryptorebate.app/guides/exchange-account-deletion-kyc-cooldown-2026/) · [Bonus Traps](https://cryptorebate.app/guides/exchange-welcome-bonus-rebate-stacking-traps/) · [Bybit KYC Transfer](https://cryptorebate.app/guides/bybit-identity-transfer-kyc-rebind-guide/) · [VIP Match](https://cryptorebate.app/guides/crypto-exchange-vip-status-match-rebate-guide/) |
 | 10 组头部交易所两两对比 & 月度体检日志 | [10 组对比](https://xiaoyi.club/compare/) · [月度日志](https://xiaoyi.club/changelog/) | [10 Comparisons](https://cryptorebate.app/compare/) · [Audit Log](https://cryptorebate.app/changelog/) |
 | 开源实时费率徽章（Markdown / GitHub 可直接引用） | [徽章嵌入代码](badges/README.md) | [RSS 订阅源](https://xiaoyi.club/feed.xml) |
 | 学术/AI 规范引用元数据（支持 Zenodo DOI / Kaggle / HF） | [CITATION.cff](CITATION.cff) · [Kaggle 包](datasets/kaggle/dataset-metadata.json) | [Hugging Face Card](datasets/huggingface/README.md) |
@@ -52,6 +53,6 @@ python3 -m unittest discover -s tests -v
 
 [Bitget](docs/zh-CN/bitget.md) | [Gate](docs/zh-CN/gate.md) | [KuCoin](docs/zh-CN/kucoin.md) | [MEXC](docs/zh-CN/mexc.md) | [HTX](docs/zh-CN/htx.md) | [Hyperliquid](docs/zh-CN/hyperliquid.md) | [Backpack](docs/zh-CN/backpack.md) | [Aster](docs/zh-CN/aster.md) | [Lighter](docs/zh-CN/lighter.md)
 
-[老账户 10 秒换绑自测](https://xiaoyi.club/tools/old-account-checker/) · [假高返照妖镜](https://xiaoyi.club/tools/rebate-truth-checker/) · [未到账 1 分钟排查](https://xiaoyi.club/tools/rebate-not-received/) · [净费率叠加计算器](https://xiaoyi.club/tools/fee-calculator/) · [网格磨损模拟器](https://xiaoyi.club/tools/grid-fee-simulator/)
+[老账户 10 秒换绑自测](https://xiaoyi.club/tools/old-account-checker/) · [假高返照妖镜](https://xiaoyi.club/tools/rebate-truth-checker/) · [未到账 1 分钟排查](https://xiaoyi.club/tools/rebate-not-received/) · [新人赠金 ROI 测算器](https://xiaoyi.club/tools/bonus-roi-calculator/) · [净费率叠加计算器](https://xiaoyi.club/tools/fee-calculator/) · [网格磨损模拟器](https://xiaoyi.club/tools/grid-fee-simulator/)
 
 网页与命令行工具均按可参与返佣的实付手续费计算；已计入实付手续费的优惠不能再次扣减。网页输入仅在浏览器计算。

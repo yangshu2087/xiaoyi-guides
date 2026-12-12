@@ -2,9 +2,9 @@
 
 [English](../en/kucoin.md) · [简体中文](../zh-CN/kucoin.md)
 
-XiaoYi Quant (小亿量化) maintains this public summary for XiaoYi Rebates (小亿返佣). [Full website guide (Chinese)](https://xiaoyi.app/rebate/kucoin/).
+XiaoYi Quant (小亿量化) maintains this public summary for XiaoYi Rebates / CryptoRebate. [English KuCoin Net-Fee & Lifecycle Guide](https://cryptorebate.app/exchanges/kucoin/) · [Chinese Guide](https://xiaoyi.app/rebate/kucoin/).
 
-Document updated: 2026-12-06. Source-specific review dates appear below; unchanged December 2 references have not been relabeled.
+Document updated: 2026-12-12. Source-specific review dates appear below; unchanged December 2 and December 6 references have not been relabeled.
 
 ## Before applying
 
@@ -14,7 +14,7 @@ Document updated: 2026-12-06. Source-specific review dates appear below; unchang
 
 ## Existing accounts
 
-Eligibility depends on the specific referral or affiliate plan. Published VIP thresholds conflict, so confirm the applicable terms with the exchange before applying.
+KuCoin’s official Help Center provides self-service `Link Referrer` and `Unlink Referrer` request forms ([KuCoin Help Center](https://www.kucoin.com/support?lang=en_US), XiaoYi code `XIAOYICLUB`), subject to KuCoin review. The presence of these forms does not guarantee approval for every existing account, and published VIP thresholds conflict across programs, so confirm the applicable terms before applying. You can also check eligibility in the [10-Second Rebind Checker](https://cryptorebate.app/tools/old-account-checker/).
 
 ## Scope and remaining checks
 
@@ -29,4 +29,4 @@ The account’s actual plan, region, product and offer settings determine eligib
 - [KuCoin Broker agreement (updated October 26, 2026)](https://www.kucoin.com/support/48142946141372) — 2026-12-06 · `current_official_read`
 - [KuCoin standard Referral rules](https://www.kucoin.com/referral?lang=en_US) — 2026-12-06 · `current_official_read`
 
-[Existing-account checklist (Chinese)](https://xiaoyi.app/rebate/existing-account/) · [Missing-rebate checks (Chinese)](https://xiaoyi.app/rebate/not-received/) · [Online fee calculator (Chinese)](https://xiaoyi.app/tools/trading-fee-calculator/)
+[10-Second Rebind Checker](https://cryptorebate.app/tools/old-account-checker/) · [Missing Rebate Troubleshooter](https://cryptorebate.app/tools/rebate-not-received/) · [Welcome Bonus ROI Calculator](https://cryptorebate.app/tools/bonus-roi-calculator/) · [Online Fee Calculator](https://cryptorebate.app/tools/fee-calculator/)

@@ -2,9 +2,9 @@
 
 [English](../en/kucoin.md) · [简体中文](../zh-CN/kucoin.md)
 
-本摘要由小亿量化维护，用于小亿返佣办理前核对。[官网完整指南](https://xiaoyi.app/rebate/kucoin/)。
+本摘要由小亿量化维护，用于小亿返佣办理前核对。[官网完整指南](https://xiaoyi.app/rebate/kucoin/) · [小亿返佣 KuCoin 净费率与生命周期详情](https://xiaoyi.club/exchanges/kucoin/)。
 
-摘要更新：2026-12-06。各来源实际核对日期见下方；沿用的 12 月 2 日资料保留原日期。
+摘要更新：2026-12-12。各来源实际核对日期见下方；沿用的 12 月 2 日 / 12 月 6 日资料保留原日期。
 
 ## 办理前核对
 
@@ -14,7 +14,7 @@
 
 ## 已有账户
 
-官方帮助中心可见Link Referrer与Unlink Referrer申请入口，但目前未取得账户资格明细。入口存在不等于任意老账户可换绑。
+官方帮助中心提供 `Link Referrer`（关联推荐人）与 `Unlink Referrer`（解除推荐人）自助申请表单入口（[KuCoin Help Center](https://www.kucoin.com/support?lang=en_US)，小亿邀请码 `XIAOYICLUB`），实际资格由 KuCoin 官方审核决定。入口存在不等于任意老账户都能换绑；同时支持使用[老账户 10 秒换绑自测器](https://xiaoyi.club/tools/old-account-checker/)核对条件。
 
 ## 适用范围与待确认
 
@@ -29,4 +29,4 @@
 - [KuCoin Broker 现行协议（2026-10-26）](https://www.kucoin.com/support/48142946141372) — 2026-12-06 · `current_official_read`
 - [KuCoin 普通邀请现行规则](https://www.kucoin.com/referral?lang=en_US) — 2026-12-06 · `current_official_read`
 
-[已有账户办理](https://xiaoyi.app/rebate/existing-account/) · [未到账排查](https://xiaoyi.app/rebate/not-received/) · [在线手续费计算器](https://xiaoyi.app/tools/trading-fee-calculator/)
+[已有账户办理](https://xiaoyi.club/tools/old-account-checker/) · [未到账排查](https://xiaoyi.club/tools/rebate-not-received/) · [新人赠金 ROI 测算](https://xiaoyi.club/tools/bonus-roi-calculator/) · [在线手续费计算器](https://xiaoyi.club/tools/fee-calculator/)

@@ -2,6 +2,7 @@
 
 ## 2026-12-12
 
+- Synced V7–V8 12-exchange fee datasets (`data/exchanges-fees-2026.{json,csv}` plus Kaggle/Hugging Face global copies, `updatedAt: 2026-12-12`), unified KuCoin `Link Referrer` / `Unlink Referrer` self-service documentation in `docs/{zh-CN,en}/kucoin.md`, and added links to Tool 6 (`Welcome Bonus ROI Calculator`), 4 evergreen account-lifecycle pillar guides (account deletion cooldowns, welcome bonus forfeiture traps, Bybit KYC Identity Transfer, VIP status match), and expanded Japanese/Korean 18-route hubs.
 - Synced 12-exchange fee datasets (`data/exchanges-fees-2026.json` / `.csv`) with live-verified international official domains (`signupUrlGlobal` for Binance, Gate, MEXC, HTX, Aster) alongside China direct mirrors (`signupUrl`).
 - Updated English guides (`docs/en/binance.md`, `gate.md`, `mexc.md`, `htx.md`, `aster.md`) and `README.en.md` to link global `cryptorebate.app` guides, YouTube `@xiaoyiclub` (with EN/JA/KO captions), Telegram `@xiaoyi2023` / `@xiaoyichain`, 5 interactive tools, and 10 head-to-head exchange comparisons.
 - Added open embeddable Shields.io live net-fee badge catalog (`badges/README.md`) powered by `cryptorebate.app/badges/*.json` & `xiaoyi.club/badges/*.json`, plus turnkey Kaggle (`datasets/kaggle/dataset-metadata.json`) and Hugging Face Datasets (`datasets/huggingface/README.md`) distribution packages ready for `v2026.12.12` Zenodo DOI archiving.

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-12",
   "exchanges": [
     {
       "id": "binance",
@@ -21,7 +21,7 @@
       "futuresMakerPct": 0.02,
       "futuresTakerPct": 0.05,
       "netFuturesTakerPct": 0.04,
-      "checkedAt": "2026-12-09"
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "okx",
@@ -43,7 +43,7 @@
       "futuresMakerPct": 0.02,
       "futuresTakerPct": 0.05,
       "netFuturesTakerPct": 0.04,
-      "checkedAt": "2026-12-09"
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "bybit",
@@ -65,7 +65,7 @@
       "futuresMakerPct": 0.02,
       "futuresTakerPct": 0.055,
       "netFuturesTakerPct": 0.03685,
-      "checkedAt": "2026-12-09"
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "bitget",
@@ -87,7 +87,7 @@
       "futuresMakerPct": 0.02,
       "futuresTakerPct": 0.06,
       "netFuturesTakerPct": 0.0246,
-      "checkedAt": "2026-12-09"
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "gate",
@@ -109,7 +109,7 @@
       "futuresMakerPct": 0.02,
       "futuresTakerPct": 0.05,
       "netFuturesTakerPct": 0.015,
-      "checkedAt": "2026-12-10"
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "mexc",
@@ -131,7 +131,7 @@
       "futuresMakerPct": 0.01,
       "futuresTakerPct": 0.04,
       "netFuturesTakerPct": 0.032,
-      "checkedAt": "2026-12-09"
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "kucoin",
@@ -153,7 +153,7 @@
       "futuresMakerPct": 0.02,
       "futuresTakerPct": 0.06,
       "netFuturesTakerPct": 0.021,
-      "checkedAt": "2026-12-09"
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "htx",
@@ -175,7 +175,7 @@
       "futuresMakerPct": 0.02,
       "futuresTakerPct": 0.06,
       "netFuturesTakerPct": 0.024,
-      "checkedAt": "2026-12-10"
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "hyperliquid",
@@ -197,7 +197,7 @@
       "futuresMakerPct": 0.015,
       "futuresTakerPct": 0.045,
       "netFuturesTakerPct": 0.0432,
-      "checkedAt": "2026-12-09"
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "backpack",
@@ -219,7 +219,7 @@
       "futuresMakerPct": 0.02,
       "futuresTakerPct": 0.05,
       "netFuturesTakerPct": 0.0325,
-      "checkedAt": "2026-12-09"
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "aster",
@@ -241,7 +241,7 @@
       "futuresMakerPct": 0,
       "futuresTakerPct": 0.04,
       "netFuturesTakerPct": 0.036,
-      "checkedAt": "2026-12-10"
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "lighter",
@@ -263,7 +263,7 @@
       "futuresMakerPct": 0.004,
       "futuresTakerPct": 0.028,
       "netFuturesTakerPct": 0.0252,
-      "checkedAt": "2026-12-10"
+      "checkedAt": "2026-12-12"
     }
   ]
 }
