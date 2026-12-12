@@ -40,11 +40,36 @@ The example gives a price difference of 2, fees of 0.1 and 0.102, and a result o
 
 This is a single-pair illustration. It does not simulate execution, partial fills, position paths or a running strategy, and does not annualize returns. Exchange settlement rounding and fee-asset conversion rules are not modeled. Results are not silently rounded to two places.
 
+## Binance VIP tiers and the rebate cliff
+
+Use the tier shown in your account. This command starts with the base rates in the [VIP 0–9 snapshot](../data/binance-fee-tiers-2026.json) and compares against VIP 2 with the same market, BNB setting and requested rebate.
+
+```sh
+python3 tools/costs.py binance --vip 2 --market futures --bnb --rebate-percent 20
+python3 tools/costs.py binance --vip 3 --market futures --bnb --rebate-percent 20
+```
+
+| Tier | Effective rebate | Net maker / taker | Taker vs VIP 2 | Plateau/cliff warning |
+| --- | ---: | ---: | ---: | --- |
+| VIP 2 | 20% | 0.01152% / 0.0288% | 0.00% | No |
+| VIP 3 | 0% | 0.0108% / 0.0288% | 0.00% | Yes (zero-savings plateau) |
+
+- `--vip` requires a single integer from 0 (Regular) through 9.
+- `--market` defaults to `futures`, equivalent to `usdt-m` or `usdt_m_futures`. Other options are `spot`, `usdc-m` and `usdc_m_futures`. Case and surrounding whitespace are ignored.
+- `--bnb` multiplies Spot fees by 0.75 or Futures fees by 0.90. Omit it to skip BNB.
+- `--rebate-percent` takes a decimal string from 0 to 100 and defaults to `20`. At VIP ≥ 3, the tool retains the request and sets `effectiveRebatePercent` to `0`.
+
+Net rate = base rate × BNB payment factor × (1 − effective rebate ÷ 100). The tool returns a `cliffWarning` at VIP ≥ 3 whenever the net taker rate ties (zero-savings plateau) or exceeds the VIP 2 reference.
+`vsVip2TakerDiffPercentPoints` gives the exact difference in percentage points, here `0`. The relative change in `vsVip2TakerRelativeChangePercent` uses half-up rounding to two places.
+A 100% rebate makes the VIP 2 reference zero, so the relative change is undefined and returns `null`. Account eligibility, Wallet discounts and funding are outside this model. See the [Binance handbook](../docs/en/binance.md).
+
 ## Import and test
 
 ```python
-from tools.costs import rebate, grid
+from tools.costs import binance, grid, rebate
 
+assert binance(2, bnb=True)["netTakerPercent"] == "0.0288"
+assert binance("3", "usdt-m", bnb=True)["vip3CliffTriggered"] is True
 assert rebate("100", "80", "20", "USDT")["estimatedRebate"] == "16"
 assert grid("1", "100", "102", "0.1", "0.1", "USDT", extra_costs="2")["resultAfterSpecifiedCosts"] == "-0.202"
 ```

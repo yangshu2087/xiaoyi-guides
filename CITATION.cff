@@ -1,6 +1,9 @@
 cff-version: 1.2.0
 title: "2026 Crypto Exchange Verified Net Trading Fee & Rebate Benchmark Dataset"
-message: "If you cite or reuse this 12-exchange VIP-0 spot/futures fee and net-rebate dataset, please cite it using the metadata below."
+message: >-
+  Please use the metadata below to cite the 12-exchange VIP-0 benchmark or the Binance
+  VIP 0–9 Spot, USDT-M and USDC-M fee and VIP 3 rebate cliff dataset
+  (data/binance-fee-tiers-2026.csv and data/binance-fee-tiers-2026.json).
 type: dataset
 authors:
   - name: "XiaoYi Quant / XiaoYi Rebates (小亿量化 / 小亿返佣)"
@@ -12,11 +15,22 @@ abstract: >-
   verified referral fee discounts/rebates, platform-token fee stack rates, existing-account rebind
   windows, and special cap/setup boundaries across 12 centralized and decentralized crypto exchanges
   (Binance, OKX, Bybit, Bitget, Gate.io, MEXC, KuCoin, HTX, Hyperliquid, Backpack, Aster, Lighter).
+  The Binance extension (data/binance-fee-tiers-2026.csv and data/binance-fee-tiers-2026.json)
+  covers VIP 0–9 across Spot, USDT-M and USDC-M Futures under Binance's 2026-03-19 recalibrated
+  schedule. Its 30 rows compare maker and taker rates with and without BNB and measure the VIP 3
+  referral cutoff zero-savings plateau / rebate cliff against VIP 2.
 keywords:
   - crypto-exchange-fees
   - trading-fee-rebate
   - perpetual-futures-fees
   - binance-fees
+  - binance-vip-0-9
+  - binance-spot
+  - usdt-m-futures
+  - usdc-m-futures
+  - vip-3-rebate-cliff
+  - data/binance-fee-tiers-2026.csv
+  - data/binance-fee-tiers-2026.json
   - okx-fees
   - bitget-fees
   - bybit-fees

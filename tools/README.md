@@ -51,11 +51,36 @@ python3 tools/costs.py grid --quantity 1 --buy-price 100 --sell-price 102 --buy-
 
 该算例只包含一买一卖，假设数量相同且费用用共同计价单位表示。它不模拟订单成交、仓位路径、部分成交或策略运行，也不计算年化收益。交易所实际结算的舍入、收费资产转换与其他规则需要另行核对；本工具不偷偷四舍五入为两位小数。
 
+## 3. 币安 VIP 费率和返佣断层
+
+从 [VIP 0–9 费率快照](../data/binance-fee-tiers-2026.json) 的基础费率起算，对照同一市场、同一 BNB 设置和同一申请比例下的 VIP 2。直接输入当前等级。
+
+```sh
+python3 tools/costs.py binance --vip 2 --market futures --bnb --rebate-percent 20
+python3 tools/costs.py binance --vip 3 --market futures --bnb --rebate-percent 20
+```
+
+| 等级 | 实际采用的返佣比例 | 净挂单 / 净吃单 | 吃单相对 VIP 2 | 平台期/断层提醒 |
+| --- | ---: | ---: | ---: | --- |
+| VIP 2 | 20% | 0.01152% / 0.0288% | 0.00% | 无 |
+| VIP 3 | 0% | 0.0108% / 0.0288% | 0.00% | 有（零省费平台期） |
+
+- `--vip` 必填，输入 0–9 的一位整数，0 表示普通用户。
+- `--market` 默认 `futures`，等同于 `usdt-m`、`usdt_m_futures`。另可选 `spot`、`usdc-m` 或 `usdc_m_futures`。忽略大小写和首尾空格。
+- `--bnb` 为可选开关，开启后现货乘 0.75，合约乘 0.90。省略时不抵扣。
+- `--rebate-percent` 默认 `20`，接受 0–100 的十进制字符串。VIP ≥ 3 时保留输入比例，`effectiveRebatePercent` 强制为 `0`。
+
+净费率 = 基础费率 × BNB 抵扣后比例 × (1 − 有效返佣 ÷ 100)。当 VIP ≥ 3 且净吃单高于或等于参考值（零省费平台期或倒挂）时才会出现 `cliffWarning`。
+`vsVip2TakerDiffPercentPoints` 为准确的百分点差，上述示例为 `0`。`vsVip2TakerRelativeChangePercent` 是相对变化，四舍五入至两位小数。
+若输入 100% 使 VIP 2 参考费率为零，相对变化无定义，输出 `null`。实际资格、钱包优惠和资金费均不在该模型内。[查看币安手册](../docs/zh-CN/binance.md)
+
 ## Python 调用与验证
 
 ```python
-from tools.costs import rebate, grid
+from tools.costs import binance, grid, rebate
 
+assert binance(2, bnb=True)["netTakerPercent"] == "0.0288"
+assert binance("3", "usdt-m", bnb=True)["vip3CliffTriggered"] is True
 result = rebate("100", "80", "20", "USDT")
 assert result["estimatedRebate"] == "16"
 result = grid("1", "100", "102", "0.1", "0.1", "USDT", extra_costs="2")

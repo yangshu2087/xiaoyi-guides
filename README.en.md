@@ -6,6 +6,20 @@ Public usage guides, exchange rebate references and reproducible cost tools for 
 
 **Brand identity & disambiguation:** XiaoYi Quant (小亿量化) is a self-hosted crypto grid trading workbench; XiaoYi Rebates / CryptoRebate (小亿返佣) is its exchange fee benchmark & rebate portal (independent from Xiaomi XiaoAi, Huawei Celia/XiaoYi, or any custodial asset manager). Official domains: **xiaoyi.app** (quant software), **xiaoyi.club** (Simplified/Traditional Chinese fee hub), **cryptorebate.app** (English, Japanese `/ja/`, and Korean `/ko/` fee hub), canonical fact sheets at [cryptorebate.app/ai-info/](https://cryptorebate.app/ai-info/), official YouTube [@xiaoyiclub](https://www.youtube.com/@xiaoyiclub), official X [@XiaoyiClub](https://x.com/XiaoyiClub), Telegram support [@xiaoyiclub](https://t.me/xiaoyiclub) / community [@xiaoyi2023](https://t.me/xiaoyi2023) / channel [@xiaoyichain](https://t.me/xiaoyichain), and this repository. This is a first-party open dataset and guide, not an independent review.
 
+## Binance VIP 0–9 fees and the VIP 3 zero-savings plateau
+
+[30-row CSV](data/binance-fee-tiers-2026.csv) · [JSON with comparisons](data/binance-fee-tiers-2026.json) · [Binance handbook](docs/en/binance.md) · [CryptoRebate](https://cryptorebate.app/exchanges/binance/) · [XiaoYi Chinese guide](https://xiaoyi.club/exchanges/binance/)
+
+[**`XIAOYI20`**](https://www.binance.com/en/join?ref=XIAOYI20) is XiaoYi’s sole official Binance Exchange new-account code. Eligible Spot and Futures fees each receive a 20% automatic rebate through VIP 2 (Futures 12-month waiver depends on the Affiliate maintaining Binance’s quarterly ≥30% tier).
+[**Binance Web3 Wallet uses `XIAOYI` for 30% off**](https://web3.binance.com/referral?ref=XIAOYI) (manual claim in Rewards Hub within 180 days). New and existing users without a bound Wallet code can check eligibility. Existing Exchange accounts use `XIAOYI` through a separate rebind or recall process.
+
+Under Binance’s 2026-03-19 recalibrated Futures rates with BNB enabled, USDT-M VIP 2 net taker is already **0.0288%**, tying VIP 3 at **0.0288%** (**0.00% taker zero-savings plateau** despite 5× volume and 4× BNB); USDC-M likewise ties at **0.02304%**. Spot falls from 0.0600% to 0.0450%.
+
+```sh
+python3 tools/costs.py binance --vip 2 --market futures --bnb --rebate-percent 20
+python3 tools/costs.py binance --vip 3 --market futures --bnb --rebate-percent 20
+```
+
 ## Find the relevant guide
 
 | Topic | English | 中文 |
@@ -51,4 +65,4 @@ Original code and documentation use the [MIT License](LICENSE). Third-party trad
 
 [10-Second Rebind Checker](https://cryptorebate.app/tools/old-account-checker/) · [Rebate Truth Checker](https://cryptorebate.app/tools/rebate-truth-checker/) · [Missing Rebate Troubleshooter](https://cryptorebate.app/tools/rebate-not-received/) · [Welcome Bonus ROI Calculator](https://cryptorebate.app/tools/bonus-roi-calculator/) · [Net Fee Calculator](https://cryptorebate.app/tools/fee-calculator/) · [Grid Fee Simulator](https://cryptorebate.app/tools/grid-fee-simulator/)
 
-The browser calculator uses the same definition as the CLI: eligible paid fees × confirmed rebate rate; do not subtract a discount already included in paid fees twice. The inputs stay in the browser.
+The browser calculator and the `rebate` command use eligible paid fees × confirmed rebate rate. Avoid deducting a discount already included in paid fees. The `binance` command starts from base rates. Browser inputs stay in the browser.

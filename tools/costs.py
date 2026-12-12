@@ -1,9 +1,36 @@
 #!/usr/bin/env python3
 """Local, exact-decimal fee examples. No account access or network operations."""
 import argparse
-from decimal import Decimal, Inexact, Rounded, localcontext
+from decimal import Decimal, Inexact, ROUND_HALF_UP, Rounded, localcontext
 import json
 import re
+
+
+# Maker and taker percentages, indexed by VIP level (Regular = 0).
+BINANCE_RATES = {
+    "spot": (
+        ("0.1000", "0.1000"), ("0.0900", "0.1000"), ("0.0800", "0.1000"),
+        ("0.0400", "0.0600"), ("0.0400", "0.0520"), ("0.0250", "0.0310"),
+        ("0.0200", "0.0290"), ("0.0190", "0.0280"), ("0.0160", "0.0250"),
+        ("0.0110", "0.0230"),
+    ),
+    # Post-2026-03-19 recalibrated USD-M Futures rates (VIP 1/2 base updated).
+    "usdt_m_futures": (
+        ("0.0200", "0.0500"), ("0.0180", "0.0500"), ("0.0160", "0.0400"),
+        ("0.0120", "0.0320"), ("0.0100", "0.0300"), ("0.0080", "0.0270"),
+        ("0.0060", "0.0250"), ("0.0040", "0.0220"), ("0.0020", "0.0200"),
+        ("0.0000", "0.0170"),
+    ),
+    # USDC perpetual promotion (2025-12-10) with 2026-03-19 VIP 1/2 calibration.
+    "usdc_m_futures": (
+        ("0.0000", "0.0400"), ("0.0000", "0.0400"), ("0.0000", "0.0320"),
+        ("0.0000", "0.0256"), ("0.0000", "0.0165"), ("0.0000", "0.0149"),
+        ("0.0000", "0.0138"), ("0.0000", "0.0121"), ("0.0000", "0.0110"),
+        ("0.0000", "0.0094"),
+    ),
+}
+BINANCE_ALIASES = {"futures": "usdt_m_futures", "usdt-m": "usdt_m_futures", "usdc-m": "usdc_m_futures"}
+BINANCE_REFERRAL_CUTOFF = 3
 
 
 def amount(value, field, *, percent=False, positive=False):
@@ -112,6 +139,81 @@ def grid(quantity, buy_price, sell_price, buy_fee_percent, sell_fee_percent,
     }
 
 
+def binance(vip, market="futures", bnb=False, rebate_percent="20"):
+    """Compare a Binance tier with VIP 2 under the same BNB and referral settings."""
+    if isinstance(vip, str) and re.fullmatch(r"[0-9]", vip):
+        vip = int(vip)
+    if type(vip) is not int or not 0 <= vip <= 9:
+        raise ValueError("vip: use a single integer from 0 to 9")
+    market = market.strip().lower() if isinstance(market, str) else ""
+    market = BINANCE_ALIASES.get(market, market)
+    if market not in BINANCE_RATES:
+        raise ValueError("market: use spot, futures, usdt-m, usdt_m_futures, usdc-m or usdc_m_futures")
+    if not isinstance(bnb, bool):
+        raise ValueError("bnb: use True or False")
+    requested = amount(rebate_percent, "rebate_percent", percent=True)
+    eligible = vip < BINANCE_REFERRAL_CUTOFF
+    effective = requested if eligible else Decimal("0")
+    discount = Decimal("25" if market == "spot" else "10") if bnb else Decimal("0")
+    rates = BINANCE_RATES[market]
+    maker, taker = map(Decimal, rates[vip])
+    ref_maker, ref_taker = map(Decimal, rates[2])
+    with localcontext() as context:
+        exact_context(context, [maker, taker, ref_maker, ref_taker, requested, discount])
+        bnb_factor = 1 - discount / 100
+        after_maker, after_taker = maker * bnb_factor, taker * bnb_factor
+        rebate_factor = 1 - effective / 100
+        net_maker, net_taker = after_maker * rebate_factor, after_taker * rebate_factor
+        ref_factor = bnb_factor * (1 - requested / 100)
+        vip2_maker, vip2_taker = ref_maker * ref_factor, ref_taker * ref_factor
+        difference = net_taker - vip2_taker
+        cliff = not eligible and difference >= 0
+
+        # Only the relative comparison can require rounding. A 100% rebate
+        # makes the reference zero, so there is no relative percentage.
+        relative = None
+        summary = "relative change undefined at a zero reference"
+        if vip2_taker:
+            context.traps[Inexact] = context.traps[Rounded] = False
+            change = difference * 100 / vip2_taker
+            rounded = change.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+            relative = format(rounded, "+f") if rounded else "0.00"
+            summary = f"{relative}% (about {change.quantize(Decimal('0.1'), rounding=ROUND_HALF_UP):+f}%)"
+
+    warning = None
+    if cliff:
+        if difference == 0:
+            warning = (f"VIP 3+ referral cutoff plateau: VIP {vip} net taker {display(net_taker)}% "
+                       f"equals VIP 2 at {display(vip2_taker)}% (0.00% taker savings despite higher volume/BNB requirements).")
+        else:
+            warning = (f"VIP 3+ referral cutoff: VIP {vip} net taker {display(net_taker)}% "
+                       f"exceeds VIP 2 at {display(vip2_taker)}%, {summary}.")
+    return {
+        "vipLevel": vip,
+        "tierLabel": f"VIP {vip}" if vip else "Regular",
+        "market": market,
+        "bnbDiscountApplied": bnb,
+        "bnbDiscountPercent": display(discount),
+        "requestedRebatePercent": display(requested),
+        "effectiveRebatePercent": display(effective),
+        "referralEligible": eligible,
+        "baseMakerPercent": display(maker),
+        "baseTakerPercent": display(taker),
+        "afterBnbMakerPercent": display(after_maker),
+        "afterBnbTakerPercent": display(after_taker),
+        "netMakerPercent": display(net_maker),
+        "netTakerPercent": display(net_taker),
+        "vip2ReferenceNetMakerPercent": display(vip2_maker),
+        "vip2ReferenceNetTakerPercent": display(vip2_taker),
+        "vip3CliffTriggered": cliff,
+        "vsVip2TakerDiffPercentPoints": ("+" if difference > 0 else "") + display(difference),
+        "vsVip2TakerRelativeChangePercent": relative,
+        "cliffWarning": warning,
+        "formula": "net = base * (1 - bnbDiscountPercent / 100) * (1 - effectiveRebatePercent / 100)",
+        "note": "2026-12-12 fee model. VIP 3+ excludes referrals. Check account eligibility and promotions separately.",
+    }
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
@@ -126,10 +228,15 @@ def main():
     cycle.add_argument("--eligible-fees", default="0")
     cycle.add_argument("--rebate-percent", default="0", help="20 means 20%, not 0.20")
     cycle.add_argument("--extra-costs", help="If omitted, extra costs are explicitly excluded")
+    tiers = commands.add_parser("binance", help="Compare Binance maker and taker rates with VIP 2")
+    tiers.add_argument("--vip", required=True, help="0 (Regular) through 9")
+    tiers.add_argument("--market", default="futures", help="spot, futures (usdt-m) or usdc-m")
+    tiers.add_argument("--bnb", action="store_true", help="Apply the BNB fee discount")
+    tiers.add_argument("--rebate-percent", default="20", help="Requested percentage, disabled at VIP 3+")
     args = vars(parser.parse_args())
     command = args.pop("command")
     try:
-        result = rebate(**args) if command == "rebate" else grid(**args)
+        result = {"rebate": rebate, "grid": grid, "binance": binance}[command](**args)
     except ValueError as error:
         parser.error(str(error))
     print(json.dumps(result, ensure_ascii=False, indent=2))

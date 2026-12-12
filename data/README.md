@@ -13,7 +13,36 @@
 | `accountEligibilityVerified`, `offerActivationVerified`, `paymentVerified` | 均为 false：本资料没有核验任何读者个人账户。 |
 | `requiresConfirmation` | 地区、产品、账户及结算方面仍需确认的事项。 |
 
-Review statuses:
+## Binance VIP 0–9 费率表 / Binance fee tiers
+
+[binance-fee-tiers-2026.csv](binance-fee-tiers-2026.csv) 和 [binance-fee-tiers-2026.json](binance-fee-tiers-2026.json) 是 2026-12-12 的模型快照。
+两份文件按现货、USDT-M 合约、USDC-M 永续合约排列，每个市场按 VIP 0–9 升序列出，共 30 行。用 `(market, vipLevel)` 唯一定位一行。
+CSV 使用 UTF-8、逗号分隔、首行字段名。JSON 的 `rows` 同序同字段，等级为整数，标志为布尔值，CSV 中写作 `true` 或 `false`。
+所有比例都是十进制字符串，单位为百分数，`0.0288` 表示 0.0288%，`20` 表示 20%。读取时保留文本或使用 `Decimal`。
+
+| 字段 | 含义 / Meaning |
+| --- | --- |
+| `vipLevel`, `tierLabel` | 0 对应 Regular，1–9 对应 VIP 1–9。直接取账户等级，表中不推算持仓或成交量门槛。 |
+| `market` | `spot`、`usdt_m_futures`、`usdc_m_futures`。USDC-M 使用 2025-12-10 起的永续合约活动费率。 |
+| `bnbDiscountPct` | BNB 支付折扣，现货 25%，两种合约均为 10%。 |
+| `referralEligible`, `xiaoyi20RebatePct` | 仅表示等级资格。VIP 0–2 为 true、20%，VIP 3–9 为 false、0%。 |
+| `baseMakerPct`, `baseTakerPct` | 挂单、吃单基础费率，尚未抵扣或返佣。 |
+| `bnbMakerPct`, `bnbTakerPct` | 仅用 BNB 抵扣后的费率，即基础费率 × (1 − BNB 折扣 ÷ 100)。 |
+| `netNoBnbMakerPct`, `netNoBnbTakerPct` | 不用 BNB 时，基础费率 × (1 − 有效返佣 ÷ 100)。 |
+| `netBnbRebateMakerPct`, `netBnbRebateTakerPct` | 用 BNB 时，抵扣后费率 × (1 − 有效返佣 ÷ 100)。 |
+| `vsVip2NetTakerDeltaPct` | 同一市场、均用 BNB，(本档净吃单 − VIP 2 净吃单) ÷ VIP 2 净吃单 × 100。按 ROUND_HALF_UP 四舍五入到两位，正数带 +，相等写 0.00。 |
+| `rebateCliffWarning` | 仅当 VIP ≥ 3 且净吃单费率高于或等于同市场 VIP 2（零省费平台期或倒挂）时为 true。用未舍入费率比较。 |
+
+以 2026-03-19 校准后的 USDT-M 为例，VIP 2 为 0.0288%，VIP 3 仍为 0.0288%（0.00% 零省费平台期，触发警告），VIP 4 降至 0.0270%（-6.25%）。另一个触发警告的档位是 USDC-M VIP 3（0.02304% 持平 VIP 2，0.00%）。现货 VIP 3 为 -25.00%，不触发。
+
+JSON 顶层 `updatedAt` 和 `exchange` 标明快照日期与平台。`officialReferralCode`、`officialSignupUrlChina`、`officialSignupUrlGlobal` 对应交易所新账户，`web3WalletReferralCode`、`web3WalletReferralUrl`、`web3WalletDiscountPct` 对应独立钱包方案。钱包优惠不计入交易所费率。
+`brandDisambiguation` 说明代码归属，`referralVipCutoff` 为首个取消邀请返佣的等级 3，`officialSources` 提供通用规则来源。
+`cliffSummary` 按市场和等级给出带百分号的净吃单费率、两位和一位小数的相对变化及警告。精确计算请读取 `rows`。
+
+从仓库根目录执行 `python3 -m tools.generate_binance_fees` 可离线重建这两份文件。生成器复用 [binance 计算器](../tools/README.md)，不查询账户。
+账户所属地区、活动期限及实际返佣须单独核对。详见[中文手册](../docs/zh-CN/binance.md)和 [English handbook](../docs/en/binance.md)。
+
+## Review statuses for public-exchanges.json
 
 - `rechecked_official_primary`: the referenced official sections were read on the recorded date.
 - `reused_same_day_snapshot`: a same-day editorial snapshot was reused.
