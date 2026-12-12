@@ -31,13 +31,13 @@ python3 tools/costs.py binance --vip 3 --market futures --bnb --rebate-percent 2
 | 部署后如何开始使用 | [量化使用路径](docs/zh-CN/quant-start.md) | [Getting started](docs/en/quant-start.md) |
 | 计算手续费与单轮网格成本 | [工具说明](tools/README.md) | [Tool instructions](tools/README.en.md) |
 | 读取 12 家交易所公开资料 | [JSON 数据](data/public-exchanges.json) | [字段与来源说明](data/README.md) |
-| 下载 12 家费率与净成本对比表 | [CSV 数据集](data/exchanges-fees-2026.csv) | [JSON 数据集](data/exchanges-fees-2026.json) |
+| 下载 12 家费率与币安 VIP 0–9 数据集 | [12 家 CSV](data/exchanges-fees-2026.csv) · [币安 VIP CSV](data/binance-fee-tiers-2026.csv) | [12 家 JSON](data/exchanges-fees-2026.json) · [币安 VIP JSON](data/binance-fee-tiers-2026.json) |
 | 2026-12 一手真机实测排雷档案 | [中文实测档案](https://xiaoyi.club/guides/2026-12-exchange-link-and-fee-lab-audit/) | [English Lab Audit](https://cryptorebate.app/guides/2026-12-exchange-link-and-fee-lab-audit/) |
 | 假高返照妖镜、未到账排查 & 新人赠金 ROI 测算 | [假高返照妖镜](https://xiaoyi.club/tools/rebate-truth-checker/) · [未到账排查](https://xiaoyi.club/tools/rebate-not-received/) · [赠金 ROI 测算](https://xiaoyi.club/tools/bonus-roi-calculator/) | [Rebate Truth](https://cryptorebate.app/tools/rebate-truth-checker/) · [Missing Rebate](https://cryptorebate.app/tools/rebate-not-received/) · [Bonus ROI](https://cryptorebate.app/tools/bonus-roi-calculator/) |
 | 2026 注册全生命周期 4 大基石专题（注销/赠金/KYC/VIP） | [注销冷静期](https://xiaoyi.club/guides/exchange-account-deletion-kyc-cooldown-2026/) · [赠金防清零](https://xiaoyi.club/guides/exchange-welcome-bonus-rebate-stacking-traps/) · [Bybit KYC 转移](https://xiaoyi.club/guides/bybit-identity-transfer-kyc-rebind-guide/) · [VIP 平移](https://xiaoyi.club/guides/crypto-exchange-vip-status-match-rebate-guide/) | [Deletion Cooldown](https://cryptorebate.app/guides/exchange-account-deletion-kyc-cooldown-2026/) · [Bonus Traps](https://cryptorebate.app/guides/exchange-welcome-bonus-rebate-stacking-traps/) · [Bybit KYC Transfer](https://cryptorebate.app/guides/bybit-identity-transfer-kyc-rebind-guide/) · [VIP Match](https://cryptorebate.app/guides/crypto-exchange-vip-status-match-rebate-guide/) |
 | 10 组头部交易所两两对比 & 月度体检日志 | [10 组对比](https://xiaoyi.club/compare/) · [月度日志](https://xiaoyi.club/changelog/) | [10 Comparisons](https://cryptorebate.app/compare/) · [Audit Log](https://cryptorebate.app/changelog/) |
 | 开源实时费率徽章（Markdown / GitHub 可直接引用） | [徽章嵌入代码](badges/README.md) | [RSS 订阅源](https://xiaoyi.club/feed.xml) |
-| 学术/AI 规范引用元数据（支持 Zenodo DOI / Kaggle / HF） | [CITATION.cff](CITATION.cff) · [Kaggle 包](datasets/kaggle/dataset-metadata.json) | [Hugging Face Card](datasets/huggingface/README.md) |
+| 公开开放数据集镜像 & 学术引用元数据 | [Kaggle 公开数据集](https://www.kaggle.com/datasets/xiaoyclub/crypto-exchange-and-binance-vip-fees-and-rebates-2026) · [CITATION.cff](CITATION.cff) | [Hugging Face 公开数据集](https://huggingface.co/datasets/xiaoyiclub/crypto-exchange-net-fees-2026) |
 
 ## 运行一个可复算的例子
 
