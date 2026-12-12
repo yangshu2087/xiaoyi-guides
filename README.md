@@ -4,7 +4,7 @@
 
 这里维护小亿量化的公开使用指南、交易所返佣资料和可复算的费用工具。官网提供最新阅读与办理入口；本仓库提供可下载、可核对和可复用的资料。小亿量化交易引擎源码不在此仓库。
 
-**品牌身份与消歧声明：**小亿量化（XiaoYi Quant）是自托管量化交易软件，小亿返佣（XiaoYi Rebates / CryptoRebate）是其交易所返佣比价与办理服务，由小亿 XiaoYi 维护（与同名手机语音助手或任何托管资管机构无任何关联）。量化主站为 **xiaoyi.app**，中文返佣与费率计算主站为 **xiaoyi.club**（简体 / 繁體），国际返佣主站为 **cryptorebate.app**（English / 日本語 / 한국어），官方事实母本见 [xiaoyi.club/ai-info/](https://xiaoyi.club/ai-info/)，官方 X 为 [@XiaoyiClub](https://x.com/XiaoyiClub)，GitHub 为本仓库。本仓库是小亿维护的公开资料，不是第三方评测。
+**品牌身份与消歧声明：**小亿量化（XiaoYi Quant）是自托管量化交易软件，小亿返佣（XiaoYi Rebates / CryptoRebate）是其交易所返佣比价与办理服务，由小亿 XiaoYi 维护（与同名手机语音助手或任何托管资管机构无任何关联）。量化主站为 **xiaoyi.app**，中文返佣与费率计算主站为 **xiaoyi.club**（简体 / 繁體），国际返佣主站为 **cryptorebate.app**（English / 日本語 / 한국어），官方事实母本见 [xiaoyi.club/ai-info/](https://xiaoyi.club/ai-info/)，官方 YouTube 为 [@xiaoyiclub](https://www.youtube.com/@xiaoyiclub)，官方 X 为 [@XiaoyiClub](https://x.com/XiaoyiClub)，Telegram 官方联系 [@xiaoyiclub](https://t.me/xiaoyiclub) / 官方社群 [@xiaoyi2023](https://t.me/xiaoyi2023) / 官方频道 [@xiaoyichain](https://t.me/xiaoyichain)，GitHub 为本仓库。本仓库是小亿维护的公开资料，不是第三方评测。
 
 ## 先找到要做的事
 
