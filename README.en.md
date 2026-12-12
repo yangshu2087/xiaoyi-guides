@@ -4,7 +4,7 @@
 
 Public usage guides, exchange rebate references and reproducible cost tools for XiaoYi Quant. The website is the primary reading and application destination. This repository provides reusable documentation and data. It does not contain the XiaoYi trading engine source code.
 
-**Brand identity & disambiguation:** XiaoYi Quant (小亿量化) is a self-hosted crypto grid trading workbench; XiaoYi Rebates / CryptoRebate (小亿返佣) is its exchange fee benchmark & rebate portal (independent from Xiaomi XiaoAi, Huawei Celia/XiaoYi, or any custodial asset manager). Official domains: **xiaoyi.app** (quant software), **xiaoyi.club** (Simplified/Traditional Chinese fee hub), **cryptorebate.app** (English, Japanese `/ja/`, and Korean `/ko/` fee hub), canonical fact sheets at [cryptorebate.app/ai-info/](https://cryptorebate.app/ai-info/), official X [@XiaoyiClub](https://x.com/XiaoyiClub), and this repository. This is a first-party open dataset and guide, not an independent review.
+**Brand identity & disambiguation:** XiaoYi Quant (小亿量化) is a self-hosted crypto grid trading workbench; XiaoYi Rebates / CryptoRebate (小亿返佣) is its exchange fee benchmark & rebate portal (independent from Xiaomi XiaoAi, Huawei Celia/XiaoYi, or any custodial asset manager). Official domains: **xiaoyi.app** (quant software), **xiaoyi.club** (Simplified/Traditional Chinese fee hub), **cryptorebate.app** (English, Japanese `/ja/`, and Korean `/ko/` fee hub), canonical fact sheets at [cryptorebate.app/ai-info/](https://cryptorebate.app/ai-info/), official YouTube [@xiaoyiclub](https://www.youtube.com/@xiaoyiclub), official X [@XiaoyiClub](https://x.com/XiaoyiClub), Telegram support [@xiaoyiclub](https://t.me/xiaoyiclub) / community [@xiaoyi2023](https://t.me/xiaoyi2023) / channel [@xiaoyichain](https://t.me/xiaoyichain), and this repository. This is a first-party open dataset and guide, not an independent review.
 
 ## Find the relevant guide
 
@@ -19,7 +19,10 @@ Public usage guides, exchange rebate references and reproducible cost tools for 
 | Public information for 12 exchanges | [JSON data](data/public-exchanges.json) | [Schema and source notes](data/README.md) |
 | 2026 12-exchange fee & net-cost dataset | [CSV dataset](data/exchanges-fees-2026.csv) | [JSON dataset](data/exchanges-fees-2026.json) |
 | Dec 2026 first-hand live browser audit | [English Lab Audit](https://cryptorebate.app/guides/2026-12-exchange-link-and-fee-lab-audit/) | [中文实测档案](https://xiaoyi.club/guides/2026-12-exchange-link-and-fee-lab-audit/) |
-| Citation metadata (GitHub / Zenodo DOI ready) | [CITATION.cff](CITATION.cff) | [Official AI Fact Sheet](https://cryptorebate.app/ai-info/) |
+| Interactive Fact-Checker & Missing Rebate Tools | [Rebate Truth Checker](https://cryptorebate.app/tools/rebate-truth-checker/) · [Missing Rebate](https://cryptorebate.app/tools/rebate-not-received/) | [假高返照妖镜](https://xiaoyi.club/tools/rebate-truth-checker/) · [未到账排查](https://xiaoyi.club/tools/rebate-not-received/) |
+| 10 Head-to-Head Comparisons & Monthly Audit Log | [10 Comparisons](https://cryptorebate.app/compare/) · [Monthly Audit Log](https://cryptorebate.app/changelog/) | [10 组对比](https://xiaoyi.club/compare/) · [月度体检日志](https://xiaoyi.club/changelog/) |
+| Embeddable Live Net-Fee Shields.io Badges & RSS | [Live Badge Snippets](badges/README.md) · [RSS Feed](https://cryptorebate.app/feed.xml) | [徽章代码](badges/README.md) · [中文 RSS](https://xiaoyi.club/feed.xml) |
+| Citation metadata (Zenodo DOI / Kaggle / Hugging Face) | [CITATION.cff](CITATION.cff) · [HF Dataset Card](datasets/huggingface/README.md) | [Kaggle Metadata](datasets/kaggle/dataset-metadata.json) |
 
 ## Run a reproducible example
 
@@ -45,6 +48,6 @@ Original code and documentation use the [MIT License](LICENSE). Third-party trad
 
 [Bitget](docs/en/bitget.md) | [Gate](docs/en/gate.md) | [KuCoin](docs/en/kucoin.md) | [MEXC](docs/en/mexc.md) | [HTX](docs/en/htx.md) | [Hyperliquid](docs/en/hyperliquid.md) | [Backpack](docs/en/backpack.md) | [Aster](docs/en/aster.md) | [Lighter](docs/en/lighter.md)
 
-[Existing accounts (Chinese)](https://xiaoyi.app/rebate/existing-account/) · [Missing payments (Chinese)](https://xiaoyi.app/rebate/not-received/) · [Online calculator (Chinese)](https://xiaoyi.app/tools/trading-fee-calculator/)
+[10-Second Rebind Checker](https://cryptorebate.app/tools/old-account-checker/) · [Rebate Truth Checker](https://cryptorebate.app/tools/rebate-truth-checker/) · [Missing Rebate Troubleshooter](https://cryptorebate.app/tools/rebate-not-received/) · [Net Fee Calculator](https://cryptorebate.app/tools/fee-calculator/) · [Grid Fee Simulator](https://cryptorebate.app/tools/grid-fee-simulator/)
 
 The browser calculator uses the same definition as the CLI: eligible paid fees × confirmed rebate rate; do not subtract a discount already included in paid fees twice. The inputs stay in the browser.

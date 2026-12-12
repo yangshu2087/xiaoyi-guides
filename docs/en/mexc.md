@@ -2,9 +2,9 @@
 
 [English](../en/mexc.md) · [简体中文](../zh-CN/mexc.md)
 
-XiaoYi Quant (小亿量化) maintains this public summary for XiaoYi Rebates (小亿返佣). [Full website guide (Chinese)](https://xiaoyi.app/rebate/mexc/).
+XiaoYi Quant (小亿量化) maintains this public summary for XiaoYi Rebates / CryptoRebate. [English Rebate Guide](https://cryptorebate.app/exchanges/mexc/) · [Chinese Guide](https://xiaoyi.club/exchanges/mexc/).
 
-Document updated: 2026-12-06. Source-specific review dates appear below; unchanged December 2 references have not been relabeled.
+Entry updated: 2026-12-12 (live browser verified). The XiaoYi new-account code is **XIAOYI** (**20%** main-account self-rebate; 70% applies strictly to inviting sub-users, never inflated in our fee calculator). [Open Global MEXC registration](https://www.mexc.com/acquisition/custom-sign-up?shareCode=mexc-xiaoyi) (China mirror: [mexc.com/zh-MY](https://www.mexc.com/zh-MY/acquisition/custom-sign-up?shareCode=mexc-xiaoyi)). Source-specific review dates appear below; unchanged December 2 references have not been relabeled.
 
 ## Before applying
 
@@ -26,4 +26,4 @@ The account’s actual plan, region, product and offer settings determine eligib
 - [MEXC Referral Help Center / Affiliate FAQ](https://www.mexc.com/support/referral) — 2026-12-02 · `rechecked_official_primary`
 - [Refer Friends to Trade with the Lowest Fees](https://www.mexc.com/support/article/refer-friends-to-trade-with-the-lowest-fees-13022292167065) — 2026-12-02 · `rechecked_official_primary`
 
-[Existing-account checklist (Chinese)](https://xiaoyi.app/rebate/existing-account/) · [Missing-rebate checks (Chinese)](https://xiaoyi.app/rebate/not-received/) · [Online fee calculator (Chinese)](https://xiaoyi.app/tools/trading-fee-calculator/)
+[Existing-account checker](https://cryptorebate.app/tools/old-account-checker/) · [Missing-rebate troubleshooter](https://cryptorebate.app/tools/rebate-not-received/) · [Net fee calculator](https://cryptorebate.app/tools/fee-calculator/)

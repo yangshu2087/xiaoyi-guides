@@ -2,14 +2,15 @@
 
 [English](../en/htx.md) · [简体中文](../zh-CN/htx.md)
 
-XiaoYi Quant (小亿量化) maintains this public summary for XiaoYi Rebates (小亿返佣). [Full website guide (Chinese)](https://xiaoyi.app/rebate/htx/).
+XiaoYi Quant (小亿量化) maintains this public summary for XiaoYi Rebates / CryptoRebate. [English Rebate Guide](https://cryptorebate.app/exchanges/htx/) · [Chinese Guide](https://xiaoyi.club/exchanges/htx/).
 
-Document updated: 2026-12-10. Updated to the live-verified registration URL (code `XIAOYI`, automatic main-account rebate: 50% Spot / 60% Futures).
+Document updated: 2026-12-12. Live-verified global and China registration URLs (code `XIAOYI`, automatic main-account rebate: 50% Spot / 60% Futures).
 
-## Verified Signup Entry (Live-Checked 2026-12-10)
+## Verified Signup Entry (Live-Checked 2026-12-12)
 
 - **Referral code**: `XIAOYI` (prefills `xiaoyi`)
-- **Official link**: [https://www.htx.org.pl/invite/zh-cn/1h?invite_code=xiaoyi](https://www.htx.org.pl/invite/zh-cn/1h?invite_code=xiaoyi)
+- **Global English link**: [https://www.htx.com/invite/en-us/1h?invite_code=xiaoyi](https://www.htx.com/invite/en-us/1h?invite_code=xiaoyi)
+- **China direct mirror**: [https://www.htx.org.pl/invite/zh-cn/1h?invite_code=xiaoyi](https://www.htx.org.pl/invite/zh-cn/1h?invite_code=xiaoyi)
 - **Offer**: 50% Spot / 60% Futures automatic main-account fee rebate.
 
 ## Before applying
@@ -31,4 +32,4 @@ The account’s actual plan, region, product and offer settings determine eligib
 - [HTX 邀请奖励历史教程](https://square.htx.com/how-to-get-referral-rewards/) — 2026-12-02 · `historical_reference_only`
 - [HTX 当前邀请页面](https://www.htx.com/microapps/en-us/double-invite-retail/checkin) — 2026-12-02 · `login_required_public_terms_unread`
 
-[Existing-account checklist (Chinese)](https://xiaoyi.app/rebate/existing-account/) · [Missing-rebate checks (Chinese)](https://xiaoyi.app/rebate/not-received/) · [Online fee calculator (Chinese)](https://xiaoyi.app/tools/trading-fee-calculator/)
+[Existing-account checker](https://cryptorebate.app/tools/old-account-checker/) · [Missing-rebate troubleshooter](https://cryptorebate.app/tools/rebate-not-received/) · [Net fee calculator](https://cryptorebate.app/tools/fee-calculator/)

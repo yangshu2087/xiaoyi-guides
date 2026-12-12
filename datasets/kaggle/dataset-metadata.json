@@ -1,0 +1,18 @@
+{
+  "title": "Crypto Exchange VIP-0 Trading Fees & Verified Net Rebates (2026)",
+  "id": "xiaoyiclub/crypto-exchange-trading-fees-rebates-2026",
+  "licenses": [
+    {
+      "name": "MIT"
+    }
+  ],
+  "subtitle": "Open, reproducible 12-exchange Spot & Perpetual Futures Maker/Taker fee benchmark with verified referral discounts and boundary rules.",
+  "description": "Structured 2026 benchmark dataset covering 12 major centralized and decentralized crypto exchanges (Binance, OKX, Bybit, Bitget, Gate, MEXC, KuCoin, HTX, Hyperliquid, Backpack, Aster DEX, Lighter). Includes VIP-0 spot/futures Maker & Taker base rates, verified personal fee kickback percentages (never inflating affiliate pools or zero-fee tiers), volume caps (e.g., Hyperliquid $25M, Lighter $100M), and net effective taker costs.\n\nMaintained by XiaoYi Quant / CryptoRebate (https://cryptorebate.app/ · https://xiaoyi.club/ · https://github.com/yangshu2087/xiaoyi-guides).",
+  "keywords": [
+    "cryptocurrency",
+    "finance",
+    "trading",
+    "exchanges",
+    "quantitative-finance"
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "brand": "小亿量化 / XiaoYi Quant",
-  "snapshotDate": "2026-12-10",
+  "snapshotDate": "2026-12-12",
   "primaryWebsite": "https://xiaoyi.app",
   "purpose": "Public reference snapshot; account-specific eligibility and payment must be confirmed separately.",
   "rateConvention": "displayedRate is the original public display string; empty means not fixed/unknown. See rateMeaning before using a percentage.",
@@ -16,7 +16,7 @@
       "displayedRate": "20%",
       "rateMeaning": "新用户主入口自动减免 20%；老账户补绑、召回或手返方案按适用入口分别确认。",
       "catalogNote": "新用户通过专属入口注册享自动减免 20%；老账户补绑、召回或申请助力人手返方案请按对应入口办理（单月手返低于 10 USDT 不支付）。",
-      "offerSnapshotDate": "2026-12-10",
+      "offerSnapshotDate": "2026-12-12",
       "accountEligibilityVerified": false,
       "offerActivationVerified": false,
       "paymentVerified": false,
@@ -66,7 +66,8 @@
         "产品及 API 适用范围",
         "地区、VIP 和账户资格",
         "账户实际方案生效与到账"
-      ]
+      ],
+      "registrationURLGlobal": "https://www.binance.com/en/join?ref=XIAOYI20"
     },
     {
       "id": "okx",
@@ -78,7 +79,7 @@
       "displayedRate": "20%",
       "rateMeaning": "新用户主入口自动减免 20%；无邀请关系老账户专属入口（1899951）与手动减免 40% 方案分别确认。",
       "catalogNote": "新用户通过专属入口注册享自动减免 20%；无邀请关系老账户换绑及手动减免 40% 方案请查看对应入口（单月手返低于 10 USDT 不支付）。",
-      "offerSnapshotDate": "2026-12-10",
+      "offerSnapshotDate": "2026-12-12",
       "accountEligibilityVerified": false,
       "offerActivationVerified": false,
       "paymentVerified": false,
@@ -140,7 +141,7 @@
       "displayedRate": "33%",
       "rateMeaning": "按原 benefit、partner.label 与说明限定；不扩展为所有产品和账户统一比例。",
       "catalogNote": "小亿专属方案；注册后核对账户实际费率和邀请关系。",
-      "offerSnapshotDate": "2026-12-02",
+      "offerSnapshotDate": "2026-12-12",
       "accountEligibilityVerified": false,
       "offerActivationVerified": false,
       "paymentVerified": false,
@@ -210,7 +211,7 @@
       "displayedRate": "49%/59%",
       "rateMeaning": "按交易产品与合伙人设置适用（现货 49% / 合约 59%）；不扩展为所有特殊产品和账户统一比例。",
       "catalogNote": "新用户通过专属入口注册享自动减免 49%/59%（按交易产品与合伙人设置适用），自交易返佣按方案于每日 21:00 到账。",
-      "offerSnapshotDate": "2026-12-10",
+      "offerSnapshotDate": "2026-12-12",
       "accountEligibilityVerified": false,
       "offerActivationVerified": false,
       "paymentVerified": false,
@@ -273,7 +274,7 @@
       "displayedRate": "70%",
       "rateMeaning": "按原 benefit、partner.label 与说明限定；不扩展为所有产品和账户统一比例。",
       "catalogNote": "小亿合伙人方案，需完成设置；比例与到账记录以账户后台为准。",
-      "offerSnapshotDate": "2026-12-10",
+      "offerSnapshotDate": "2026-12-12",
       "accountEligibilityVerified": false,
       "offerActivationVerified": false,
       "paymentVerified": false,
@@ -316,7 +317,8 @@
         "地区、VIP 和账户资格",
         "账户实际方案生效与到账"
       ],
-      "reviewNotice": "保留共享目录，不将普通期限或最高渠道比例代入小亿方案。"
+      "reviewNotice": "保留共享目录，不将普通期限或最高渠道比例代入小亿方案。",
+      "registrationURLGlobal": "https://www.gate.com/en/share/xiaoyi"
     },
     {
       "id": "kucoin",
@@ -328,7 +330,7 @@
       "displayedRate": "65%",
       "rateMeaning": "按原 benefit、partner.label 与说明限定；不扩展为所有产品和账户统一比例。",
       "catalogNote": "小亿专属方案，需完成设置；产品及API交易适用范围先联系确认。",
-      "offerSnapshotDate": "2026-12-02",
+      "offerSnapshotDate": "2026-12-12",
       "accountEligibilityVerified": false,
       "offerActivationVerified": false,
       "paymentVerified": false,
@@ -432,7 +434,7 @@
       "displayedRate": "70%",
       "rateMeaning": "70% 为对外邀请；主账户自返见 partner.note 中的 20%。",
       "catalogNote": "主账户自返20%，对外邀请70%；需完成设置，两个比例分别核算。",
-      "offerSnapshotDate": "2026-12-02",
+      "offerSnapshotDate": "2026-12-12",
       "accountEligibilityVerified": false,
       "offerActivationVerified": false,
       "paymentVerified": false,
@@ -500,7 +502,8 @@
         "地区、VIP 和账户资格",
         "账户实际方案生效与到账"
       ],
-      "reviewNotice": "采用当前主文30天，并保留实际入口资格检查；不采用旧区域缓存覆盖当前主文。"
+      "reviewNotice": "采用当前主文30天，并保留实际入口资格检查；不采用旧区域缓存覆盖当前主文。",
+      "registrationURLGlobal": "https://www.mexc.com/acquisition/custom-sign-up?shareCode=mexc-xiaoyi"
     },
     {
       "id": "huobi",
@@ -512,7 +515,7 @@
       "displayedRate": "50%/60%",
       "rateMeaning": "主账户自动减免：现货 50% / 合约 60%（通过实测可用的 htx.org.pl 官方邀请入口注册并带入 xiaoyi 即生效）；不扩展为所有特殊产品和账户统一比例。",
       "catalogNote": "主账户自动减免 50%/60%（现货 50% / 合约 60%），注册页确认邀请码 xiaoyi 即可生效。",
-      "offerSnapshotDate": "2026-12-10",
+      "offerSnapshotDate": "2026-12-12",
       "accountEligibilityVerified": false,
       "offerActivationVerified": false,
       "paymentVerified": false,
@@ -571,7 +574,8 @@
         "地区、VIP 和账户资格",
         "账户实际方案生效与到账"
       ],
-      "reviewNotice": "2026-12-06重新检查：当前邀请页仍无可读公开结算条款；历史活动不能替代当前统一到账及老账户条件。按实际账户方案确认。"
+      "reviewNotice": "2026-12-06重新检查：当前邀请页仍无可读公开结算条款；历史活动不能替代当前统一到账及老账户条件。按实际账户方案确认。",
+      "registrationURLGlobal": "https://www.htx.com/invite/en-us/1h?invite_code=xiaoyi"
     },
     {
       "id": "hyperliquid",
@@ -583,7 +587,7 @@
       "displayedRate": "4%",
       "rateMeaning": "按原 benefit、partner.label 与说明限定；不扩展为所有产品和账户统一比例。",
       "catalogNote": "4%减免适用于前2,500万美元交易量；金库与子账户不适用。",
-      "offerSnapshotDate": "2026-12-02",
+      "offerSnapshotDate": "2026-12-12",
       "accountEligibilityVerified": false,
       "offerActivationVerified": false,
       "paymentVerified": false,
@@ -629,7 +633,7 @@
       "displayedRate": "35%",
       "rateMeaning": "按原 benefit、partner.label 与说明限定；不扩展为所有产品和账户统一比例。",
       "catalogNote": "小亿专属分佣方案；股票永续不参与返佣。",
-      "offerSnapshotDate": "2026-12-02",
+      "offerSnapshotDate": "2026-12-12",
       "accountEligibilityVerified": false,
       "offerActivationVerified": false,
       "paymentVerified": false,
@@ -726,7 +730,7 @@
       "displayedRate": "10%",
       "rateMeaning": "主账户自动减免 10%（通过实测直达链接接入并绑定邀请码 431284，通常次日到账；推荐关系默认 365 天）。",
       "catalogNote": "主账户自动减免 10%（通常次日到账；推荐关系默认 365 天），实测直达链接确保 6 位码完整带入。",
-      "offerSnapshotDate": "2026-12-10",
+      "offerSnapshotDate": "2026-12-12",
       "accountEligibilityVerified": false,
       "offerActivationVerified": false,
       "paymentVerified": false,
@@ -795,7 +799,8 @@
         "地区、VIP 和账户资格",
         "账户实际方案生效与到账"
       ],
-      "reviewNotice": "公开规则已核对；小亿目录所列10%是既有配置，是否分配至具体账户以账户页面和办理结果为准。"
+      "reviewNotice": "公开规则已核对；小亿目录所列10%是既有配置，是否分配至具体账户以账户页面和办理结果为准。",
+      "registrationURLGlobal": "https://www.asterdex.com/en/trade/pro/futures/BTCUSDT?ref=431284"
     },
     {
       "id": "lighter",
@@ -807,7 +812,7 @@
       "displayedRate": "10%",
       "rateMeaning": "标准散户常规单 0% 费率不产佣；Plus/Premium 低延迟付费档及高级委托实付手续费享 10% 返还（累计封顶 1 亿美元成交额，每周一以 LIT 发放）。",
       "catalogNote": "建号时通过专属链接绑定邀请码 XIAOYI，锁定最高 1 亿美元成交额的 10% 付费交易手续费返还（标准散户常规单为 0% 费率）。",
-      "offerSnapshotDate": "2026-12-10",
+      "offerSnapshotDate": "2026-12-12",
       "accountEligibilityVerified": false,
       "offerActivationVerified": false,
       "paymentVerified": false,

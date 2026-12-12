@@ -24,8 +24,8 @@ keywords:
   - quant-trading
   - open-dataset
 license: MIT
-version: "2026.12.10"
-date-released: "2026-12-10"
+version: "2026.12.12"
+date-released: "2026-12-12"
 identifiers:
   - type: url
     value: "https://cryptorebate.app/ai-info/"

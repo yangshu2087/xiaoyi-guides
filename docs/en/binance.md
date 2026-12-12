@@ -1,10 +1,10 @@
 # Binance: new and existing accounts
 
-[简体中文](../zh-CN/binance.md) · [Full website guide](https://xiaoyi.app/en/rebate/binance/)
+[简体中文](../zh-CN/binance.md) · [English Rebate Guide (CryptoRebate)](https://cryptorebate.app/exchanges/binance/) · [Chinese Guide (XiaoYi)](https://xiaoyi.club/exchanges/binance/)
 
-Offer updated: 2026-12-10 (official rules reviewed: 2026-12-02). The XiaoYi new-account code is **XIAOYI20** (**20%** automatic fee discount). [Open new-account registration](https://www.bsmkweb.net/join?ref=XIAOYI20). Existing-account rebinding, inactive-user reactivation (**XIAOYI**) and manual rebate setups follow separate routes; monthly manual rebates below 10 USDT are not paid.
+Offer updated: 2026-12-12 (official rules reviewed: 2026-12-02). The XiaoYi new-account code is **XIAOYI20** (**20%** automatic fee discount). [Open Global Binance registration](https://www.binance.com/en/join?ref=XIAOYI20) (China direct mirror: [bsmkweb.net](https://www.bsmkweb.net/join?ref=XIAOYI20)). Existing-account rebinding, inactive-user reactivation (**XIAOYI**) and manual rebate setups follow separate routes; monthly manual rebates below 10 USDT are not paid.
 
-After registration, verify attribution and the 20% automatic fee discount in your account, or follow [the website steps](https://xiaoyi.app/en/rebate/binance/#registration) if requesting a manual partner setup.
+After registration, verify attribution and the 20% automatic fee discount in your account, or run our [10-Second Existing-Account Rebind Checker](https://cryptorebate.app/tools/old-account-checker/) and [Rebate Truth Checker](https://cryptorebate.app/tools/rebate-truth-checker/).
 
 ## Existing-account routes
 

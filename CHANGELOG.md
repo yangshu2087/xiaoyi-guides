@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-12
+
+- Synced 12-exchange fee datasets (`data/exchanges-fees-2026.json` / `.csv`) with live-verified international official domains (`signupUrlGlobal` for Binance, Gate, MEXC, HTX, Aster) alongside China direct mirrors (`signupUrl`).
+- Updated English guides (`docs/en/binance.md`, `gate.md`, `mexc.md`, `htx.md`, `aster.md`) and `README.en.md` to link global `cryptorebate.app` guides, YouTube `@xiaoyiclub` (with EN/JA/KO captions), Telegram `@xiaoyi2023` / `@xiaoyichain`, 5 interactive tools, and 10 head-to-head exchange comparisons.
+- Added open embeddable Shields.io live net-fee badge catalog (`badges/README.md`) powered by `cryptorebate.app/badges/*.json` & `xiaoyi.club/badges/*.json`, plus turnkey Kaggle (`datasets/kaggle/dataset-metadata.json`) and Hugging Face Datasets (`datasets/huggingface/README.md`) distribution packages ready for `v2026.12.12` Zenodo DOI archiving.
+
 ## 2026-12-11
 
 - Aligned public companion links with Google Search 2026 AI Search V5 updates: added First-Hand Lab Audit report links (`xiaoyi.club/guides/2026-12-exchange-link-and-fee-lab-audit/`), Google Favorites deeplinks, and 5-locale multimodal fee comparison charts.

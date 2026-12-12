@@ -19,7 +19,10 @@
 | 读取 12 家交易所公开资料 | [JSON 数据](data/public-exchanges.json) | [字段与来源说明](data/README.md) |
 | 下载 12 家费率与净成本对比表 | [CSV 数据集](data/exchanges-fees-2026.csv) | [JSON 数据集](data/exchanges-fees-2026.json) |
 | 2026-12 一手真机实测排雷档案 | [中文实测档案](https://xiaoyi.club/guides/2026-12-exchange-link-and-fee-lab-audit/) | [English Lab Audit](https://cryptorebate.app/guides/2026-12-exchange-link-and-fee-lab-audit/) |
-| 学术/AI 规范引用元数据（支持 Zenodo DOI） | [CITATION.cff](CITATION.cff) | [官方事实母本](https://xiaoyi.club/ai-info/) |
+| 假高返话术照妖镜 & 未到账 1 分钟排查 | [假高返照妖镜](https://xiaoyi.club/tools/rebate-truth-checker/) · [未到账排查](https://xiaoyi.club/tools/rebate-not-received/) | [Rebate Truth Checker](https://cryptorebate.app/tools/rebate-truth-checker/) · [Missing Rebate](https://cryptorebate.app/tools/rebate-not-received/) |
+| 10 组头部交易所两两对比 & 月度体检日志 | [10 组对比](https://xiaoyi.club/compare/) · [月度日志](https://xiaoyi.club/changelog/) | [10 Comparisons](https://cryptorebate.app/compare/) · [Audit Log](https://cryptorebate.app/changelog/) |
+| 开源实时费率徽章（Markdown / GitHub 可直接引用） | [徽章嵌入代码](badges/README.md) | [RSS 订阅源](https://xiaoyi.club/feed.xml) |
+| 学术/AI 规范引用元数据（支持 Zenodo DOI / Kaggle / HF） | [CITATION.cff](CITATION.cff) · [Kaggle 包](datasets/kaggle/dataset-metadata.json) | [Hugging Face Card](datasets/huggingface/README.md) |
 
 ## 运行一个可复算的例子
 
@@ -49,6 +52,6 @@ python3 -m unittest discover -s tests -v
 
 [Bitget](docs/zh-CN/bitget.md) | [Gate](docs/zh-CN/gate.md) | [KuCoin](docs/zh-CN/kucoin.md) | [MEXC](docs/zh-CN/mexc.md) | [HTX](docs/zh-CN/htx.md) | [Hyperliquid](docs/zh-CN/hyperliquid.md) | [Backpack](docs/zh-CN/backpack.md) | [Aster](docs/zh-CN/aster.md) | [Lighter](docs/zh-CN/lighter.md)
 
-[已有账户办理](https://xiaoyi.app/rebate/existing-account/) · [未到账排查](https://xiaoyi.app/rebate/not-received/) · [在线手续费计算器](https://xiaoyi.app/tools/trading-fee-calculator/)
+[老账户 10 秒换绑自测](https://xiaoyi.club/tools/old-account-checker/) · [假高返照妖镜](https://xiaoyi.club/tools/rebate-truth-checker/) · [未到账 1 分钟排查](https://xiaoyi.club/tools/rebate-not-received/) · [净费率叠加计算器](https://xiaoyi.club/tools/fee-calculator/) · [网格磨损模拟器](https://xiaoyi.club/tools/grid-fee-simulator/)
 
 网页与命令行工具均按可参与返佣的实付手续费计算；已计入实付手续费的优惠不能再次扣减。网页输入仅在浏览器计算。

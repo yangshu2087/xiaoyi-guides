@@ -46,10 +46,29 @@ class PublicDatasetTests(unittest.TestCase):
             self.assertEqual(fee_item["signupUrl"], pub_entry["registrationURL"])
 
     def test_markdown_guides_have_updated_primary_links(self):
-        for rel in ["docs/zh-CN/binance.md", "docs/en/binance.md"]:
+        # Check Chinese docs keep China mirrors and English docs expose global official links
+        zh_checks = [
+            ("docs/zh-CN/binance.md", "https://www.bsmkweb.net/join?ref=XIAOYI20", "https://www.binance.com/join?ref=XIAOYI)"),
+            ("docs/zh-CN/gate.md", "https://www.gatesites.net/zh/share/xiaoyi", "gate.tv/share/xiaoyi"),
+            ("docs/zh-CN/htx.md", "https://www.htx.org.pl/invite/zh-cn/1h?invite_code=xiaoyi", "htx.com.ve"),
+            ("docs/zh-CN/aster.md", "https://www.asterdex.com/zh-CN/trade/pro/futures/BTCUSDT?ref=431284", "/referral/431284"),
+        ]
+        for rel, must_have, must_not in zh_checks:
             content = (ROOT / rel).read_text(encoding="utf-8")
-            self.assertIn("https://www.bsmkweb.net/join?ref=XIAOYI20", content)
-            self.assertNotIn("https://www.binance.com/join?ref=XIAOYI)", content)
+            self.assertIn(must_have, content)
+            self.assertNotIn(must_not, content)
+
+        en_checks = [
+            ("docs/en/binance.md", "https://www.binance.com/en/join?ref=XIAOYI20", "https://www.binance.com/join?ref=XIAOYI)"),
+            ("docs/en/gate.md", "https://www.gate.com/en/share/xiaoyi", "gate.tv/share/xiaoyi"),
+            ("docs/en/mexc.md", "https://www.mexc.com/acquisition/custom-sign-up?shareCode=mexc-xiaoyi", "gate.tv"),
+            ("docs/en/htx.md", "https://www.htx.com/invite/en-us/1h?invite_code=xiaoyi", "htx.com.ve"),
+            ("docs/en/aster.md", "https://www.asterdex.com/en/trade/pro/futures/BTCUSDT?ref=431284", "/referral/431284"),
+        ]
+        for rel, must_have, must_not in en_checks:
+            content = (ROOT / rel).read_text(encoding="utf-8")
+            self.assertIn(must_have, content)
+            self.assertNotIn(must_not, content)
 
         for rel in ["docs/zh-CN/okx.md", "docs/en/okx.md"]:
             content = (ROOT / rel).read_text(encoding="utf-8")
@@ -60,21 +79,6 @@ class PublicDatasetTests(unittest.TestCase):
             content = (ROOT / rel).read_text(encoding="utf-8")
             self.assertIn("https://partner.bitget.store/bg/XIAOYI60", content)
             self.assertNotIn("partner.bitget.com/bg/xiaoyi", content)
-
-        for rel in ["docs/zh-CN/gate.md", "docs/en/gate.md"]:
-            content = (ROOT / rel).read_text(encoding="utf-8")
-            self.assertIn("https://www.gatesites.net/zh/share/xiaoyi", content)
-            self.assertNotIn("gate.tv/share/xiaoyi", content)
-
-        for rel in ["docs/zh-CN/htx.md", "docs/en/htx.md"]:
-            content = (ROOT / rel).read_text(encoding="utf-8")
-            self.assertIn("https://www.htx.org.pl/invite/zh-cn/1h?invite_code=xiaoyi", content)
-            self.assertNotIn("htx.com.ve", content)
-
-        for rel in ["docs/zh-CN/aster.md", "docs/en/aster.md"]:
-            content = (ROOT / rel).read_text(encoding="utf-8")
-            self.assertIn("https://www.asterdex.com/zh-CN/trade/pro/futures/BTCUSDT?ref=431284", content)
-            self.assertNotIn("/referral/431284", content)
 
         for rel in ["docs/zh-CN/lighter.md", "docs/en/lighter.md"]:
             content = (ROOT / rel).read_text(encoding="utf-8")

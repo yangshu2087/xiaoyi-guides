@@ -2,9 +2,9 @@
 
 [English](../en/gate.md) · [简体中文](../zh-CN/gate.md)
 
-XiaoYi Quant (小亿量化) maintains this public summary for XiaoYi Rebates (小亿返佣). [Full website guide (Chinese)](https://xiaoyi.app/rebate/gate/).
+XiaoYi Quant (小亿量化) maintains this public summary for XiaoYi Rebates / CryptoRebate. [English Rebate Guide](https://cryptorebate.app/exchanges/gate/) · [Chinese Guide](https://xiaoyi.club/exchanges/gate/).
 
-Entry updated: 2026-12-10 (summary edited: 2026-12-06). The XiaoYi new-account code is **XIAOYIYI** (up to **70%** partner automatic rebate; partner setup confirmation required); [Open new-account registration](https://www.gatesites.net/zh/share/xiaoyi). Source-specific review dates appear below; unchanged December 2 references have not been relabeled.
+Entry updated: 2026-12-12 (live browser verified). The XiaoYi new-account code is **XIAOYIYI** (up to **70%** partner automatic rebate; 60% spot / 70% futures); [Open Global Gate registration](https://www.gate.com/en/share/xiaoyi) (China mirror: [gatesites.net](https://www.gatesites.net/zh/share/xiaoyi)). Source-specific review dates appear below; unchanged December 2 references have not been relabeled.
 
 ## Before applying
 
@@ -23,4 +23,4 @@ The account’s actual plan, region, product and offer settings determine eligib
 
 - [Gate Super Commission referral rules](https://www.gate.com/referral/super-rebate) — 2026-12-02 · `rechecked_official_primary`
 
-[Existing-account checklist (Chinese)](https://xiaoyi.app/rebate/existing-account/) · [Missing-rebate checks (Chinese)](https://xiaoyi.app/rebate/not-received/) · [Online fee calculator (Chinese)](https://xiaoyi.app/tools/trading-fee-calculator/)
+[Existing-account checker](https://cryptorebate.app/tools/old-account-checker/) · [Missing-rebate troubleshooter](https://cryptorebate.app/tools/rebate-not-received/) · [Net fee calculator](https://cryptorebate.app/tools/fee-calculator/)
