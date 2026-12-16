@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-16
+
+- Added a referral-free research layer ([CSV](data/research-fee-schedules-2026.csv), [JSON](data/research-fee-schedules-2026.json)). The channel layer ([CSV](data/exchanges-fees-2026.csv), [JSON](data/exchanges-fees-2026.json)) keeps its original columns and appends `exchangeId` and `officialFeeScheduleUrl`. Join the two layers on `exchangeId`.
+- Corrected partner setup flags for Bitget, Gate and MEXC. KuCoin still requires setup.
+- Added the research and Binance tier files to both global packages, documented all three CSV schemas for Kaggle and corrected the Hugging Face example. The [script](datasets/kaggle/binance-vip3-fee-cliff-simulation.py) and [notebook](datasets/kaggle/binance-vip3-fee-cliff-simulation.ipynb) reproduce the VIP 3 comparison.
+
 ## 2026-12-12
 
 - V9 Module 3 adds the Binance VIP 0–9 Spot, USDT-M and USDC-M [CSV](data/binance-fee-tiers-2026.csv) and [JSON](data/binance-fee-tiers-2026.json) dataset (aligned to Binance’s 2026-03-19 VIP 1/2 Futures recalibration), the `tools/costs.py binance` VIP 3 zero-savings plateau & cliff detector, and 190+ line [Chinese](docs/zh-CN/binance.md) and [English](docs/en/binance.md) handbooks distinguishing Exchange signup code `XIAOYI20` from Web3 Wallet’s 30% offer (Rewards Hub 180-day claim) and existing-account code `XIAOYI`.

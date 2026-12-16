@@ -39,6 +39,13 @@ python3 tools/costs.py binance --vip 3 --market futures --bnb --rebate-percent 2
 | Embeddable Live Net-Fee Shields.io Badges & RSS | [Live Badge Snippets](badges/README.md) · [RSS Feed](https://cryptorebate.app/feed.xml) | [徽章代码](badges/README.md) · [中文 RSS](https://xiaoyi.club/feed.xml) |
 | Public open dataset mirrors & citation metadata | [Kaggle Dataset](https://www.kaggle.com/datasets/xiaoyclub/crypto-exchange-and-binance-vip-fees-and-rebates-2026) · [Hugging Face Dataset](https://huggingface.co/datasets/xiaoyiclub/crypto-exchange-net-fees-2026) | [CITATION.cff](CITATION.cff) · [HF Card](datasets/huggingface/README.md) |
 
+## Fee data for 12 exchanges
+
+- **Layer 1 · Research fee schedules** [CSV](data/research-fee-schedules-2026.csv) · [JSON](data/research-fee-schedules-2026.json) list base rates, token discounts and official fee pages without invitation codes or signup links.
+- **Layer 2 · Channel benefits** [CSV](data/exchanges-fees-2026.csv) · [JSON](data/exchanges-fees-2026.json) retain the original filenames and column order. Join on `exchangeId` to compare base rates with conditional net rates.
+
+The [Python script](datasets/kaggle/binance-vip3-fee-cliff-simulation.py) and [notebook](datasets/kaggle/binance-vip3-fee-cliff-simulation.ipynb) demonstrate the join and compare monthly Binance futures taker costs at VIP 2, 3 and 4.
+
 ## Run a reproducible example
 
 Python 3.9+ is required. No third-party packages are needed. From the repository root:

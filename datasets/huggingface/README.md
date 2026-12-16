@@ -22,12 +22,13 @@ size_categories:
 
 # 2026 Crypto Exchange & Binance VIP 0–9 Net Trading Fee & Rebate Benchmark
 
-An open, reproducible, browser-verified 2026 dataset comparing **VIP-0 Spot & Perpetual Futures Maker/Taker fees**, **verified personal referral fee kickbacks**, **net effective trading costs**, and **strict boundary rules** across 12 centralized and decentralized crypto exchanges — plus a complete **30-row Binance Regular (VIP 0) to VIP 9** Spot, USDT-M Futures, and USDC-M Futures fee matrix.
+Compare spot and futures fees across 12 exchanges. Join the two layers on `exchangeId` to see how personal rebates affect taker costs. Rates are percentages of trade value. Lighter uses the paid Advanced tier. Standard retail regular orders cost 0%.
 
 ## Included Files
 
-1. **`exchanges-fees-2026.csv` & `exchanges-fees-2026.json`** — 12-exchange VIP-0 fee, verified personal rebate, cap, and net taker cost benchmark (Binance, OKX, Bybit, Bitget, Gate, MEXC, KuCoin, HTX, Hyperliquid, Backpack, Aster DEX, Lighter).
-2. **`binance-fee-tiers-2026.csv` & `binance-fee-tiers-2026.json`** — 30-row Binance VIP 0–9 fee matrix aligned with Binance's `2026-03-19` VIP 1/2 Futures recalibration across Spot, USDT-M Futures, and USDC-M Futures (`0.0000%` Maker), modeling BNB fee deduction (`25%` Spot / `10%` Futures) and `XIAOYI20` `20%` referral kickbacks (Regular–VIP 2; stops at VIP 3+), highlighting the **VIP 3 Futures Taker zero-savings plateau** (`0.0288%` USDT-M / `0.02304%` USDC-M despite 5x volume and 4x BNB).
+1. **`research-fee-schedules-2026.csv` & `research-fee-schedules-2026.json`** — Layer 1 contains base maker and taker fees, token discounts and official sources without referral data.
+2. **`exchanges-fees-2026.csv` & `exchanges-fees-2026.json`** — Layer 2 contains channel terms, partner setup flags, volume limits and net taker rates before token discounts.
+3. **`binance-fee-tiers-2026.csv` & `binance-fee-tiers-2026.json`** — 30-row Binance VIP 0–9 fee matrix aligned with Binance's `2026-03-19` VIP 1/2 Futures recalibration across Spot, USDT-M Futures, and USDC-M Futures (`0.0000%` Maker), modeling BNB fee deduction (`25%` Spot / `10%` Futures) and `XIAOYI20` `20%` referral kickbacks (Regular–VIP 2; stops at VIP 3+), highlighting the **VIP 3 Futures Taker zero-savings plateau** (`0.0288%` USDT-M / `0.02304%` USDC-M despite 5x volume and 4x BNB).
 
 ## Why This Dataset Exists
 
@@ -46,9 +47,11 @@ Many public affiliate comparison tables inflate headlines by mixing sub-affiliat
 ```python
 from datasets import load_dataset
 
+research = load_dataset("csv", data_files="research-fee-schedules-2026.csv")
+print(research["train"].to_pandas()[["exchangeId", "feeTierLabel", "spotTakerPct", "futuresTakerPct"]])
 exchanges = load_dataset("csv", data_files="exchanges-fees-2026.csv")
 binance_tiers = load_dataset("csv", data_files="binance-fee-tiers-2026.csv")
-print(binance_tiers["train"].to_pandas()[["market", "vipLevel", "baseTakerPercent", "netTakerPercent", "rebateCliffWarning"]])
+print(binance_tiers["train"].to_pandas()[["market", "vipLevel", "baseTakerPct", "netBnbRebateTakerPct", "rebateCliffWarning"]])
 ```
 
 ## License

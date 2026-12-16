@@ -1,5 +1,7 @@
 {
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-16",
+  "layer": "channel_benefits",
+  "researchLayerFile": "research-fee-schedules-2026.json",
   "exchanges": [
     {
       "id": "binance",
@@ -21,7 +23,9 @@
       "futuresMakerPct": 0.02,
       "futuresTakerPct": 0.05,
       "netFuturesTakerPct": 0.04,
-      "checkedAt": "2026-12-12"
+      "checkedAt": "2026-12-12",
+      "exchangeId": "binance",
+      "officialFeeScheduleUrl": "https://www.binance.com/en/fee/trading"
     },
     {
       "id": "okx",
@@ -43,7 +47,9 @@
       "futuresMakerPct": 0.02,
       "futuresTakerPct": 0.05,
       "netFuturesTakerPct": 0.04,
-      "checkedAt": "2026-12-12"
+      "checkedAt": "2026-12-12",
+      "exchangeId": "okx",
+      "officialFeeScheduleUrl": "https://www.okx.com/fees"
     },
     {
       "id": "bybit",
@@ -65,7 +71,9 @@
       "futuresMakerPct": 0.02,
       "futuresTakerPct": 0.055,
       "netFuturesTakerPct": 0.03685,
-      "checkedAt": "2026-12-12"
+      "checkedAt": "2026-12-12",
+      "exchangeId": "bybit",
+      "officialFeeScheduleUrl": "https://www.bybit.com/en/help-center/article/Bybit-Trading-Fee-Structure"
     },
     {
       "id": "bitget",
@@ -79,7 +87,7 @@
       "listedBenefitZh": "自动减免 49%/59%",
       "personalSpotRebatePct": 49,
       "personalFuturesRebatePct": 59,
-      "requiresPartnerSetup": false,
+      "requiresPartnerSetup": true,
       "maxEligibleVolumeUsd": null,
       "spotMakerPct": 0.1,
       "spotTakerPct": 0.1,
@@ -87,7 +95,9 @@
       "futuresMakerPct": 0.02,
       "futuresTakerPct": 0.06,
       "netFuturesTakerPct": 0.0246,
-      "checkedAt": "2026-12-12"
+      "checkedAt": "2026-12-12",
+      "exchangeId": "bitget",
+      "officialFeeScheduleUrl": "https://www.bitget.com/fee"
     },
     {
       "id": "gate",
@@ -101,7 +111,7 @@
       "listedBenefitZh": "合伙人自动减免 70%",
       "personalSpotRebatePct": 60,
       "personalFuturesRebatePct": 70,
-      "requiresPartnerSetup": false,
+      "requiresPartnerSetup": true,
       "maxEligibleVolumeUsd": null,
       "spotMakerPct": 0.1,
       "spotTakerPct": 0.1,
@@ -109,7 +119,9 @@
       "futuresMakerPct": 0.02,
       "futuresTakerPct": 0.05,
       "netFuturesTakerPct": 0.015,
-      "checkedAt": "2026-12-12"
+      "checkedAt": "2026-12-12",
+      "exchangeId": "gate",
+      "officialFeeScheduleUrl": "https://www.gate.com/fee"
     },
     {
       "id": "mexc",
@@ -123,7 +135,7 @@
       "listedBenefitZh": "主号自返 20% / 对外邀请 70%",
       "personalSpotRebatePct": 20,
       "personalFuturesRebatePct": 20,
-      "requiresPartnerSetup": false,
+      "requiresPartnerSetup": true,
       "maxEligibleVolumeUsd": null,
       "spotMakerPct": 0.05,
       "spotTakerPct": 0.05,
@@ -131,7 +143,9 @@
       "futuresMakerPct": 0.01,
       "futuresTakerPct": 0.04,
       "netFuturesTakerPct": 0.032,
-      "checkedAt": "2026-12-12"
+      "checkedAt": "2026-12-12",
+      "exchangeId": "mexc",
+      "officialFeeScheduleUrl": "https://www.mexc.com/fee"
     },
     {
       "id": "kucoin",
@@ -153,7 +167,9 @@
       "futuresMakerPct": 0.02,
       "futuresTakerPct": 0.06,
       "netFuturesTakerPct": 0.021,
-      "checkedAt": "2026-12-12"
+      "checkedAt": "2026-12-12",
+      "exchangeId": "kucoin",
+      "officialFeeScheduleUrl": "https://www.kucoin.com/vip/privilege"
     },
     {
       "id": "htx",
@@ -175,7 +191,9 @@
       "futuresMakerPct": 0.02,
       "futuresTakerPct": 0.06,
       "netFuturesTakerPct": 0.024,
-      "checkedAt": "2026-12-12"
+      "checkedAt": "2026-12-12",
+      "exchangeId": "htx",
+      "officialFeeScheduleUrl": "https://www.htx.com/fee/"
     },
     {
       "id": "hyperliquid",
@@ -197,7 +215,9 @@
       "futuresMakerPct": 0.015,
       "futuresTakerPct": 0.045,
       "netFuturesTakerPct": 0.0432,
-      "checkedAt": "2026-12-12"
+      "checkedAt": "2026-12-12",
+      "exchangeId": "hyperliquid",
+      "officialFeeScheduleUrl": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees"
     },
     {
       "id": "backpack",
@@ -219,7 +239,9 @@
       "futuresMakerPct": 0.02,
       "futuresTakerPct": 0.05,
       "netFuturesTakerPct": 0.0325,
-      "checkedAt": "2026-12-12"
+      "checkedAt": "2026-12-12",
+      "exchangeId": "backpack",
+      "officialFeeScheduleUrl": "https://support.backpack.exchange/exchange/trading/trading-fees"
     },
     {
       "id": "aster",
@@ -241,7 +263,9 @@
       "futuresMakerPct": 0,
       "futuresTakerPct": 0.04,
       "netFuturesTakerPct": 0.036,
-      "checkedAt": "2026-12-12"
+      "checkedAt": "2026-12-12",
+      "exchangeId": "aster",
+      "officialFeeScheduleUrl": "https://docs.asterdex.com/"
     },
     {
       "id": "lighter",
@@ -263,7 +287,9 @@
       "futuresMakerPct": 0.004,
       "futuresTakerPct": 0.028,
       "netFuturesTakerPct": 0.0252,
-      "checkedAt": "2026-12-12"
+      "checkedAt": "2026-12-12",
+      "exchangeId": "lighter",
+      "officialFeeScheduleUrl": "https://docs.lighter.xyz/trading/trading-fees"
     }
   ]
 }

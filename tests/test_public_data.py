@@ -1,6 +1,8 @@
 import csv
 import json
 from pathlib import Path
+import subprocess
+import sys
 import unittest
 
 from tools.costs import binance
@@ -8,6 +10,181 @@ from tools.generate_binance_fees import dataset
 
 
 ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / "data"
+KAGGLE = ROOT / "datasets/kaggle"
+RESEARCH = "research-fee-schedules-2026"
+CHANNEL = "exchanges-fees-2026"
+TIERS = "binance-fee-tiers-2026"
+BASE_FEES = ("spotMakerPct", "spotTakerPct", "futuresMakerPct", "futuresTakerPct")
+MIRRORS = ("bsmkweb.net", "gatesites.net", "htx.org.pl")
+RESEARCH_COLUMNS = (
+    "exchangeId,exchangeName,tier,venueType,feeTierLabel,spotMakerPct,spotTakerPct,futuresMakerPct,"
+    "futuresTakerPct,nativeTokenSymbol,nativeTokenSpotDiscountPct,nativeTokenFuturesDiscountPct,"
+    "officialFeeScheduleUrl,officialFuturesFeeUrl,effectiveDate,reviewedAt,changelogNote"
+).split(",")
+CHANNEL_COLUMNS = (
+    "id,name,nameZh,tier,referralCode,signupUrl,signupUrlGlobal,listedBenefitEn,listedBenefitZh,"
+    "personalSpotRebatePct,personalFuturesRebatePct,requiresPartnerSetup,maxEligibleVolumeUsd,"
+    "spotMakerPct,spotTakerPct,netSpotTakerPct,futuresMakerPct,futuresTakerPct,netFuturesTakerPct,"
+    "checkedAt,exchangeId,officialFeeScheduleUrl"
+).split(",")
+
+
+def load_json(path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+class FeeLayerTests(unittest.TestCase):
+    def setUp(self):
+        self.research = load_json(DATA / f"{RESEARCH}.json")
+        self.channel = load_json(DATA / f"{CHANNEL}.json")
+        self.by_id = {r["exchangeId"]: r for r in self.research["exchanges"]}
+
+    def assert_csv_matches(self, path, columns, rows):
+        with path.open(encoding="utf-8", newline="") as handle:
+            reader = csv.DictReader(handle)
+            self.assertEqual(reader.fieldnames, columns)
+            actual = list(reader)
+        self.assertEqual(len(actual), len(rows))
+        for row, record in zip(rows, actual):
+            self.assertEqual(list(row), columns)
+            expected = {k: v if isinstance(v, str) else json.dumps(v) for k, v in row.items()}
+            if row.get("effectiveDate", "") is None:
+                expected["effectiveDate"] = ""
+            self.assertEqual(record, expected)
+
+    def test_partner_setup(self):
+        partners = {"bitget", "gate", "mexc", "kucoin"}
+        rows = self.channel["exchanges"]
+        self.assertEqual({r["id"] for r in rows if r["requiresPartnerSetup"]}, partners)
+        for row in rows:
+            self.assertIs(row["requiresPartnerSetup"], row["id"] in partners)
+
+        path = ROOT.parent / "rebate-sites/data/exchanges.json"
+        if path.exists():
+            self.check_source(path)
+
+    def check_source(self, path):
+        source = load_json(path)["exchanges"]
+        self.assertCountEqual([r["id"] for r in source], self.by_id.keys())
+        channels = {r["id"]: r for r in self.channel["exchanges"]}
+        for item in source:
+            key = item["id"]
+            base, channel = self.by_id[key], channels[key]
+            self.assertIs(channel["requiresPartnerSetup"], item.get("requiresPartnerSetup", False))
+            self.assertEqual(channel["referralCode"], item["code"])
+            for field in BASE_FEES:
+                self.assertEqual(base[field], item["fees"][field])
+                self.assertEqual(channel[field], item["fees"][field])
+            for suffix in ("Symbol", "SpotDiscountPct", "FuturesDiscountPct"):
+                self.assertEqual(base["nativeToken" + suffix], item["fees"]["token" + suffix])
+
+    def test_research(self):
+        rows = self.research["exchanges"]
+        self.assertEqual(len(rows), 12)
+        self.assertEqual(len(self.by_id), 12)
+        self.assertEqual(self.research["schemaVersion"], "2.0")
+        self.assertEqual(self.research["layer"], "research_fee_schedules")
+        self.assertIs(self.research["containsReferralData"], False)
+        self.assertEqual(self.research["updatedAt"], "2026-12-16")
+        self.assertEqual(self.research["license"], "MIT")
+        self.assertTrue(self.research["methodology"])
+        self.assert_csv_matches(DATA / f"{RESEARCH}.csv", RESEARCH_COLUMNS, rows)
+        schedules = {
+            "binance": "https://www.binance.com/en/fee/trading",
+            "okx": "https://www.okx.com/fees",
+            "bybit": "https://www.bybit.com/en/help-center/article/Bybit-Trading-Fee-Structure",
+            "bitget": "https://www.bitget.com/fee",
+            "gate": "https://www.gate.com/fee",
+            "mexc": "https://www.mexc.com/fee",
+            "kucoin": "https://www.kucoin.com/vip/privilege",
+            "htx": "https://www.htx.com/fee/",
+            "hyperliquid": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees",
+            "backpack": "https://support.backpack.exchange/exchange/trading/trading-fees",
+            "aster": "https://docs.asterdex.com/",
+            "lighter": "https://docs.lighter.xyz/trading/trading-fees",
+        }
+        futures = {
+            "binance": "https://www.binance.com/en/fee/futureFee",
+            "backpack": "https://support.backpack.exchange/exchange/trading/futures/fees",
+        }
+        self.assertEqual(self.by_id.keys(), schedules.keys())
+        for key, row in self.by_id.items():
+            self.assertEqual(row["reviewedAt"], "2026-12-16")
+            self.assertTrue(row["changelogNote"])
+            self.assertEqual(row["officialFeeScheduleUrl"], schedules[key])
+            self.assertEqual(row["officialFuturesFeeUrl"], futures.get(key, schedules[key]))
+        self.assertEqual(self.by_id["binance"]["effectiveDate"], "2026-03-19")
+        forbidden = MIRRORS + ("xiaoyi", "431284", "ref=", "/join/", "/share/", "sharecode=",
+                               "invite_code=", "referral=")
+        for ext in ("csv", "json"):
+            content = (DATA / f"{RESEARCH}.{ext}").read_text(encoding="utf-8").lower()
+            for term in forbidden:
+                self.assertNotIn(term, content)
+
+    def test_channel_join(self):
+        rows = self.channel["exchanges"]
+        self.assertEqual(self.channel["updatedAt"], "2026-12-16")
+        self.assertEqual(self.channel["layer"], "channel_benefits")
+        self.assertEqual(self.channel["researchLayerFile"], f"{RESEARCH}.json")
+        self.assert_csv_matches(DATA / f"{CHANNEL}.csv", CHANNEL_COLUMNS, rows)
+        self.assertCountEqual([r["exchangeId"] for r in rows], self.by_id.keys())
+        for row in rows:
+            self.assertEqual(row["exchangeId"], row["id"])
+            for field in (*BASE_FEES, "officialFeeScheduleUrl"):
+                self.assertEqual(row[field], self.by_id[row["id"]][field])
+
+    def test_global_packages(self):
+        tiers = load_json(DATA / f"{TIERS}.json")
+        del tiers["officialSignupUrlChina"]
+        for row in self.channel["exchanges"]:
+            row["signupUrl"] = row["signupUrlGlobal"]
+        for folder in (KAGGLE, ROOT / "datasets/huggingface"):
+            with self.subTest(package=folder.name):
+                for name in (f"{RESEARCH}.csv", f"{RESEARCH}.json", f"{TIERS}.csv"):
+                    self.assertEqual((folder / name).read_bytes(), (DATA / name).read_bytes())
+                self.assertEqual(load_json(folder / f"{TIERS}.json"), tiers)
+                self.assertEqual(load_json(folder / f"{CHANNEL}.json"), self.channel)
+                self.assert_csv_matches(folder / f"{CHANNEL}.csv", CHANNEL_COLUMNS, self.channel["exchanges"])
+                for path in folder.rglob("*"):
+                    if path.is_file():
+                        content = path.read_bytes().lower()
+                        for term in (*MIRRORS, "basetakerpercent", "nettakerpercent"):
+                            self.assertNotIn(term.encode(), content, str(path))
+
+    def test_kaggle_metadata(self):
+        metadata = load_json(KAGGLE / "dataset-metadata.json")
+        self.assertEqual(metadata["licenses"], [{"name": "MIT"}])
+        resources = metadata["resources"]
+        self.assertCountEqual([r["path"] for r in resources], [f"{name}.csv" for name in (RESEARCH, CHANNEL, TIERS)])
+        for resource in resources:
+            fields = resource["schema"]["fields"]
+            with (KAGGLE / resource["path"]).open(encoding="utf-8", newline="") as handle:
+                self.assertEqual([f["name"] for f in fields], next(csv.reader(handle)))
+            for field in fields:
+                self.assertTrue(field["description"])
+                self.assertTrue(field["type"])
+
+    def test_kaggle_simulation(self):
+        stem = KAGGLE / "binance-vip3-fee-cliff-simulation"
+        output = subprocess.check_output([sys.executable, str(stem.with_suffix(".py"))], cwd=ROOT, text=True)
+        notebook = load_json(stem.with_suffix(".ipynb"))
+        self.assertEqual(notebook["nbformat"], 4)
+        cells = ["".join(cell["source"]) for cell in notebook["cells"] if cell["cell_type"] == "code"]
+        program = "\n".join(f"exec({code!r})" for code in cells)
+        for package_dir in (KAGGLE, ROOT / "datasets/huggingface"):
+            with self.subTest(package=package_dir.name):
+                result = subprocess.check_output([sys.executable, "-c", program], cwd=package_dir, text=True)
+                self.assertEqual(result, output)
+        hf_readme = (ROOT / "datasets/huggingface/README.md").read_text(encoding="utf-8")
+        for col in ("exchangeId", "feeTierLabel", "spotTakerPct", "futuresTakerPct",
+                    "baseTakerPct", "netBnbRebateTakerPct", "rebateCliffWarning"):
+            self.assertIn(f'"{col}"', hf_readme)
+        for value in ("VIP 2 = VIP 3 = 0.0288%", "VIP 2 = VIP 3 = 0.02304%", "-6.25%",
+                      "1,000,000 | 288.00 | 288.00 | 270.00"):
+            self.assertIn(value, output)
+        for key in self.by_id:
+            self.assertIn(f"\n{key} |", output)
 
 
 class PublicDatasetTests(unittest.TestCase):

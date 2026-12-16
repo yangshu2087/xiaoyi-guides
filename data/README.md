@@ -1,6 +1,19 @@
 # 公开数据字段 / Public data fields
 
-[public-exchanges.json](public-exchanges.json) 是 2026-12-10 更新的 12 家交易所公开规则与返佣方案快照；[exchanges-fees-2026.csv](exchanges-fees-2026.csv) 与 [exchanges-fees-2026.json](exchanges-fees-2026.json) 提供标准 VIP0 现货/合约挂吃单费率与折后净吃单费率对照表。官网（`xiaoyi.app` / `xiaoyi.club` / `cryptorebate.app`）为主要办理入口，数据文件供复用与核对；不含账户实际归属或到账数据。
+## 12 家交易所的两层数据（2026-12-16）
+
+每层每家交易所一行，按 `exchangeId` 一一关联。`tier` 沿用目录分组，实际费率档位见 `feeTierLabel`。所有 `Pct` 值均为百分数，`0.05` 表示 0.05%。
+
+1. **纯研究费率** [CSV](research-fee-schedules-2026.csv) · [JSON](research-fee-schedules-2026.json) 记录现货和合约的基础挂单、吃单费率，单列平台币抵扣比例，不含邀请码或注册链接。`officialFeeScheduleUrl` 与 `officialFuturesFeeUrl` 指向全球官方来源，共用费率页时两列相同。`effectiveDate` 未知时 CSV 留空、JSON 写 `null`。`reviewedAt` 为快照核对日期。
+2. **渠道权益** [CSV](exchanges-fees-2026.csv) · [JSON](exchanges-fees-2026.json) 保留原有 20 列，末尾追加 `exchangeId`（等于 `id`）和 `officialFeeScheduleUrl`。净吃单费率 = 基础吃单费率 ×（1 − 对应个人返还比例 ÷ 100），未叠加平台币抵扣。Bitget、Gate、MEXC、KuCoin 的 `requiresPartnerSetup` 为真，其余 8 家为假。`checkedAt` 保留渠道快照日期。
+
+[Lighter 标准账户普通订单](https://docs.lighter.xyz/trading/trading-fees)费率为 0%，表中使用付费 Advanced 档的 0.004% 挂单和 0.028% 吃单。[MEXC 的 MX 合约抵扣](https://www.mexc.com/learn/article/how-to-use-mx-for-trading-fee-discounts/1)不适用于 API 订单。交易对和地区可能影响实际费率。
+
+从仓库根目录运行 `python3 tools/sync_datasets.py` 可重建 Kaggle 和 Hugging Face 的六份全球版文件。渠道层的 `signupUrl` 统一使用 `signupUrlGlobal`，币安分档 JSON 仅移除 `officialSignupUrlChina`。运行 `python3 datasets/kaggle/binance-vip3-fee-cliff-simulation.py` 可比较两层费率并复算合约费用。
+
+## 公开规则快照
+
+[public-exchanges.json](public-exchanges.json) 是 12 家交易所公开规则与返佣方案快照。官网（`xiaoyi.app` / `xiaoyi.club` / `cryptorebate.app`）为主要办理入口，数据文件不含账户实际归属或到账数据。
 
 | 字段 | 含义 / Meaning |
 | --- | --- |
@@ -60,4 +73,4 @@ JSON 顶层 `updatedAt` 和 `exchange` 标明快照日期与平台。`officialRe
 
 2026-12-06：补齐 11 家交易所独立官网指南地址与统一品牌身份；只为本次实际复核来源更新日期。KuCoin 补 Broker 协议及普通 Referral 范围，Backpack 补领取时间说明；HTX 与股票永续未确认事项继续保留。`snapshotDate` / `offerSnapshotDate` 保留原方案日期，`updatedAt` 是数据文件编辑日期。
 
-2026-12-10：同步 Binance（`XIAOYI20` 自动减免 20%）、OKX（`XIAOYI20` 自动减免 20%，老账户 `1899951` 路径单独保留）、Bitget（`XIAOYI60` 合伙人自动减免 49%/59%）三组新用户主入口方案，并新增 `exchanges-fees-2026.csv` / `exchanges-fees-2026.json` 公开费率对比数据集（明确标记 KuCoin / HTX 的 `requiresPartnerSetup` 与 Hyperliquid 前 2,500 万美元累计交易量封顶 `maxEligibleVolumeUsd`）。
+2026-12-10：同步 Binance（`XIAOYI20` 自动减免 20%）、OKX（`XIAOYI20` 自动减免 20%，老账户 `1899951` 路径单独保留）、Bitget（`XIAOYI60` 合伙人自动减免 49%/59%）三组新用户主入口方案，并新增 `exchanges-fees-2026.csv` / `exchanges-fees-2026.json` 公开费率对比数据集（记录 `requiresPartnerSetup` 与 Hyperliquid 前 2,500 万美元累计交易量封顶 `maxEligibleVolumeUsd`）。

@@ -1,18 +1,318 @@
 {
-  "title": "Crypto Exchange & Binance VIP Fees and Rebates (2026)",
+  "title": "Crypto Exchange Fees and Binance VIP Tiers 2026",
   "id": "xiaoyclub/crypto-exchange-and-binance-vip-fees-and-rebates-2026",
   "licenses": [
     {
       "name": "MIT"
     }
   ],
-  "subtitle": "Open, reproducible 12-exchange Spot & Perpetual Futures Maker/Taker fee benchmark with verified referral discounts and boundary rules.",
-  "description": "Structured 2026 benchmark dataset covering 12 major centralized and decentralized crypto exchanges (Binance, OKX, Bybit, Bitget, Gate, MEXC, KuCoin, HTX, Hyperliquid, Backpack, Aster DEX, Lighter). Includes VIP-0 spot/futures Maker & Taker base rates, verified personal fee kickback percentages (never inflating affiliate pools or zero-fee tiers), volume caps (e.g., Hyperliquid $25M, Lighter $100M), and net effective taker costs.\n\nMaintained by XiaoYi Quant / CryptoRebate (https://cryptorebate.app/ · https://xiaoyi.club/ · https://github.com/yangshu2087/xiaoyi-guides).",
+  "subtitle": "12 spot and futures benchmarks, channel rebates and a Binance VIP 0–9 simulation",
+  "description": "## What changes at Binance VIP 3?\n\nWith BNB payment and a 20% rebate through VIP 2, the lower VIP 3 futures taker fee exactly offsets the loss of the rebate. VIP 2 and VIP 3 both cost 0.0288% on USDT-M and 0.02304% on USDC-M. On $1 million of USDT-M taker volume, that is $288 at either tier. VIP 4 costs $270, a 6.25% reduction.\n\n## Two layers, one join key\n\n* **Layer 1 — research_fee_schedules** (12 rows). Use research-fee-schedules-2026.csv for reference maker and taker rates, native token discounts and official fee pages. No referral data. Lighter uses paid Advanced rates. Standard retail regular orders cost 0%.\n* **Layer 2 — channel_benefits** (12 rows). Join exchanges-fees-2026.csv on exchangeId to compare base fees with personal channel rebates. Check partner setup and volume limits before applying a rate. The figures model eligibility and do not verify individual accounts.\n* **Binance detail** (30 rows). binance-fee-tiers-2026.csv covers VIP 0–9 for spot, USDT-M and USDC-M. Run binance-vip3-fee-cliff-simulation.py or the companion notebook locally to reproduce the comparison. Each CSV has a JSON companion.\n\n## Method and sources\n\nRates use percent units. A value of 0.05 means 0.05% of traded notional. Channel net taker rate = base rate × (1 − personal rebate / 100). The Binance model applies the BNB reduction first, then the applicable rebate. Fee in USD = monthly taker volume × net rate / 100. Scenarios hold volume fixed and exclude funding and slippage.\n\nFollow officialFeeScheduleUrl and officialFuturesFeeUrl in Layer 1 for venue sources. The Binance JSON lists officialSources including the [spot](https://www.binance.com/en/fee/trading) and [futures](https://www.binance.com/en/fee/futureFee) schedules. Product, region and account rules can differ.\n\n## Maintenance and license\n\nUpdated when fee or channel changes are reviewed. See reviewedAt and checkedAt for snapshot dates. Released under MIT by [XiaoYi Quant / CryptoRebate](https://github.com/yangshu2087/xiaoyi-guides).",
   "keywords": [
-    "cryptocurrency",
     "finance",
+    "cryptocurrency",
     "trading",
-    "exchanges",
-    "quantitative-finance"
+    "tabular"
+  ],
+  "resources": [
+    {
+      "path": "research-fee-schedules-2026.csv",
+      "description": "Layer 1. Base rates and official sources for 12 venues, without channel data.",
+      "schema": {
+        "fields": [
+          {
+            "name": "exchangeId",
+            "description": "Unique venue key shared by the research and channel tables.",
+            "type": "string"
+          },
+          {
+            "name": "exchangeName",
+            "description": "Display name of the exchange.",
+            "type": "string"
+          },
+          {
+            "name": "tier",
+            "description": "Editorial grouping from 1 to 3, independent of the account fee tier.",
+            "type": "integer"
+          },
+          {
+            "name": "venueType",
+            "description": "CEX for a centralized exchange or DEX for a decentralized exchange.",
+            "type": "string"
+          },
+          {
+            "name": "feeTierLabel",
+            "description": "Reference account level used for the four base rates.",
+            "type": "string"
+          },
+          {
+            "name": "spotMakerPct",
+            "description": "Base spot fee for adding liquidity, in percent of trade value.",
+            "type": "decimal"
+          },
+          {
+            "name": "spotTakerPct",
+            "description": "Base spot fee for removing liquidity, in percent of trade value.",
+            "type": "decimal"
+          },
+          {
+            "name": "futuresMakerPct",
+            "description": "Base futures maker fee, in percent of notional.",
+            "type": "decimal"
+          },
+          {
+            "name": "futuresTakerPct",
+            "description": "Base futures taker fee, in percent of notional.",
+            "type": "decimal"
+          },
+          {
+            "name": "nativeTokenSymbol",
+            "description": "Ticker used for token discounts, blank if none is modeled.",
+            "type": "string"
+          },
+          {
+            "name": "nativeTokenSpotDiscountPct",
+            "description": "Percentage reduction in eligible spot fees using the venue token.",
+            "type": "decimal"
+          },
+          {
+            "name": "nativeTokenFuturesDiscountPct",
+            "description": "Percentage reduction in eligible futures fees using the venue token.",
+            "type": "decimal"
+          },
+          {
+            "name": "officialFeeScheduleUrl",
+            "description": "Global exchange page for the base fee schedule.",
+            "type": "url"
+          },
+          {
+            "name": "officialFuturesFeeUrl",
+            "description": "Official futures fee source, shared with spot where applicable.",
+            "type": "url"
+          },
+          {
+            "name": "effectiveDate",
+            "description": "Known schedule start date, blank when unspecified.",
+            "type": "datetime"
+          },
+          {
+            "name": "reviewedAt",
+            "description": "Date the research snapshot was checked.",
+            "type": "datetime"
+          },
+          {
+            "name": "changelogNote",
+            "description": "Rate changes, product scope or restrictions affecting interpretation.",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "path": "exchanges-fees-2026.csv",
+      "description": "Layer 2. Personal rebates, setup requirements and conditional net fees for the same 12 venues.",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "description": "Legacy venue identifier, equal to exchangeId.",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "description": "Exchange display name in English.",
+            "type": "string"
+          },
+          {
+            "name": "nameZh",
+            "description": "Exchange display name in Chinese.",
+            "type": "string"
+          },
+          {
+            "name": "tier",
+            "description": "Editorial grouping from 1 to 3, independent of the account fee tier.",
+            "type": "integer"
+          },
+          {
+            "name": "referralCode",
+            "description": "Channel invitation code, including numeric codes stored as text.",
+            "type": "string"
+          },
+          {
+            "name": "signupUrl",
+            "description": "Registration link, identical to signupUrlGlobal in this distribution.",
+            "type": "url"
+          },
+          {
+            "name": "signupUrlGlobal",
+            "description": "Global channel registration link.",
+            "type": "url"
+          },
+          {
+            "name": "listedBenefitEn",
+            "description": "English offer summary, which may include partner terms.",
+            "type": "string"
+          },
+          {
+            "name": "listedBenefitZh",
+            "description": "Chinese offer summary, which may include partner terms.",
+            "type": "string"
+          },
+          {
+            "name": "personalSpotRebatePct",
+            "description": "Share of the spot fee returned to an eligible user, in percent.",
+            "type": "decimal"
+          },
+          {
+            "name": "personalFuturesRebatePct",
+            "description": "Share of the futures fee returned to an eligible user, in percent.",
+            "type": "decimal"
+          },
+          {
+            "name": "requiresPartnerSetup",
+            "description": "True if the listed channel arrangement requires partner setup.",
+            "type": "boolean"
+          },
+          {
+            "name": "maxEligibleVolumeUsd",
+            "description": "Cumulative eligible volume limit in USD. Null means no cap recorded.",
+            "type": "integer"
+          },
+          {
+            "name": "spotMakerPct",
+            "description": "Base spot fee for adding liquidity, in percent of trade value.",
+            "type": "decimal"
+          },
+          {
+            "name": "spotTakerPct",
+            "description": "Base spot fee for removing liquidity, in percent of trade value.",
+            "type": "decimal"
+          },
+          {
+            "name": "netSpotTakerPct",
+            "description": "Spot taker rate after personal rebate, before token discounts, in percent.",
+            "type": "decimal"
+          },
+          {
+            "name": "futuresMakerPct",
+            "description": "Base futures maker fee, in percent of notional.",
+            "type": "decimal"
+          },
+          {
+            "name": "futuresTakerPct",
+            "description": "Base futures taker fee, in percent of notional.",
+            "type": "decimal"
+          },
+          {
+            "name": "netFuturesTakerPct",
+            "description": "Futures taker rate after personal rebate, before token discounts, in percent.",
+            "type": "decimal"
+          },
+          {
+            "name": "checkedAt",
+            "description": "Channel offer snapshot date.",
+            "type": "datetime"
+          },
+          {
+            "name": "exchangeId",
+            "description": "Unique venue key shared by the research and channel tables.",
+            "type": "string"
+          },
+          {
+            "name": "officialFeeScheduleUrl",
+            "description": "Global exchange page for the base fee schedule.",
+            "type": "url"
+          }
+        ]
+      }
+    },
+    {
+      "path": "binance-fee-tiers-2026.csv",
+      "description": "Binance spot and futures fees at 10 VIP levels across three markets.",
+      "schema": {
+        "fields": [
+          {
+            "name": "vipLevel",
+            "description": "Binance account level from 0 (Regular) to 9.",
+            "type": "integer"
+          },
+          {
+            "name": "tierLabel",
+            "description": "Human-readable name of the Binance account level.",
+            "type": "string"
+          },
+          {
+            "name": "market",
+            "description": "Market identifier for spot, USDT-M futures or USDC-M futures.",
+            "type": "string"
+          },
+          {
+            "name": "bnbDiscountPct",
+            "description": "Fee reduction from BNB payment, in percent of fees.",
+            "type": "decimal"
+          },
+          {
+            "name": "referralEligible",
+            "description": "True for levels below VIP 3 in this model.",
+            "type": "boolean"
+          },
+          {
+            "name": "xiaoyi20RebatePct",
+            "description": "Effective rebate on fees, 20 percent through VIP 2 and zero thereafter.",
+            "type": "decimal"
+          },
+          {
+            "name": "baseMakerPct",
+            "description": "Maker rate before any reductions, in percent of notional.",
+            "type": "decimal"
+          },
+          {
+            "name": "baseTakerPct",
+            "description": "Taker rate before any reductions, in percent of notional.",
+            "type": "decimal"
+          },
+          {
+            "name": "bnbMakerPct",
+            "description": "Maker rate after BNB payment only, in percent of notional.",
+            "type": "decimal"
+          },
+          {
+            "name": "bnbTakerPct",
+            "description": "Taker rate after BNB payment only, in percent of notional.",
+            "type": "decimal"
+          },
+          {
+            "name": "netNoBnbMakerPct",
+            "description": "Maker rate after the applicable rebate without BNB, in percent of notional.",
+            "type": "decimal"
+          },
+          {
+            "name": "netNoBnbTakerPct",
+            "description": "Taker rate after the applicable rebate without BNB, in percent of notional.",
+            "type": "decimal"
+          },
+          {
+            "name": "netBnbRebateMakerPct",
+            "description": "Maker rate after BNB payment and the applicable rebate, in percent of notional.",
+            "type": "decimal"
+          },
+          {
+            "name": "netBnbRebateTakerPct",
+            "description": "Taker rate after BNB payment and the applicable rebate, in percent of notional.",
+            "type": "decimal"
+          },
+          {
+            "name": "vsVip2NetTakerDeltaPct",
+            "description": "Relative percent change in net taker rate versus VIP 2 in this market, with BNB.",
+            "type": "decimal"
+          },
+          {
+            "name": "rebateCliffWarning",
+            "description": "True when VIP 3 or above has a net taker rate at least as high as VIP 2 with BNB.",
+            "type": "boolean"
+          }
+        ]
+      }
+    }
   ]
 }

@@ -39,6 +39,13 @@ python3 tools/costs.py binance --vip 3 --market futures --bnb --rebate-percent 2
 | 开源实时费率徽章（Markdown / GitHub 可直接引用） | [徽章嵌入代码](badges/README.md) | [RSS 订阅源](https://xiaoyi.club/feed.xml) |
 | 公开开放数据集镜像 & 学术引用元数据 | [Kaggle 公开数据集](https://www.kaggle.com/datasets/xiaoyclub/crypto-exchange-and-binance-vip-fees-and-rebates-2026) · [CITATION.cff](CITATION.cff) | [Hugging Face 公开数据集](https://huggingface.co/datasets/xiaoyiclub/crypto-exchange-net-fees-2026) |
 
+## 12 家交易所费率数据
+
+- **第一层 · 纯研究费率**　[CSV](data/research-fee-schedules-2026.csv) · [JSON](data/research-fee-schedules-2026.json) 包含基础费率、平台币抵扣和官方费率页，不含邀请码或注册链接。
+- **第二层 · 渠道权益**　[CSV](data/exchanges-fees-2026.csv) · [JSON](data/exchanges-fees-2026.json) 沿用旧文件名和列顺序。按 `exchangeId` 关联两层，可比较基础费率与符合条件时的净费率。
+
+[Python 脚本](datasets/kaggle/binance-vip3-fee-cliff-simulation.py) 和 [Notebook](datasets/kaggle/binance-vip3-fee-cliff-simulation.ipynb) 演示两表关联，并按月成交额比较币安 VIP 2、3、4 的合约吃单费用。
+
 ## 运行一个可复算的例子
 
 需要 Python 3.9 或更新版本，无第三方依赖。在仓库根目录运行：

@@ -1,0 +1,31 @@
+vipLevel,tierLabel,market,bnbDiscountPct,referralEligible,xiaoyi20RebatePct,baseMakerPct,baseTakerPct,bnbMakerPct,bnbTakerPct,netNoBnbMakerPct,netNoBnbTakerPct,netBnbRebateMakerPct,netBnbRebateTakerPct,vsVip2NetTakerDeltaPct,rebateCliffWarning
+0,Regular,spot,25,true,20,0.1,0.1,0.075,0.075,0.08,0.08,0.06,0.06,0.00,false
+1,VIP 1,spot,25,true,20,0.09,0.1,0.0675,0.075,0.072,0.08,0.054,0.06,0.00,false
+2,VIP 2,spot,25,true,20,0.08,0.1,0.06,0.075,0.064,0.08,0.048,0.06,0.00,false
+3,VIP 3,spot,25,false,0,0.04,0.06,0.03,0.045,0.04,0.06,0.03,0.045,-25.00,false
+4,VIP 4,spot,25,false,0,0.04,0.052,0.03,0.039,0.04,0.052,0.03,0.039,-35.00,false
+5,VIP 5,spot,25,false,0,0.025,0.031,0.01875,0.02325,0.025,0.031,0.01875,0.02325,-61.25,false
+6,VIP 6,spot,25,false,0,0.02,0.029,0.015,0.02175,0.02,0.029,0.015,0.02175,-63.75,false
+7,VIP 7,spot,25,false,0,0.019,0.028,0.01425,0.021,0.019,0.028,0.01425,0.021,-65.00,false
+8,VIP 8,spot,25,false,0,0.016,0.025,0.012,0.01875,0.016,0.025,0.012,0.01875,-68.75,false
+9,VIP 9,spot,25,false,0,0.011,0.023,0.00825,0.01725,0.011,0.023,0.00825,0.01725,-71.25,false
+0,Regular,usdt_m_futures,10,true,20,0.02,0.05,0.018,0.045,0.016,0.04,0.0144,0.036,+25.00,false
+1,VIP 1,usdt_m_futures,10,true,20,0.018,0.05,0.0162,0.045,0.0144,0.04,0.01296,0.036,+25.00,false
+2,VIP 2,usdt_m_futures,10,true,20,0.016,0.04,0.0144,0.036,0.0128,0.032,0.01152,0.0288,0.00,false
+3,VIP 3,usdt_m_futures,10,false,0,0.012,0.032,0.0108,0.0288,0.012,0.032,0.0108,0.0288,0.00,true
+4,VIP 4,usdt_m_futures,10,false,0,0.01,0.03,0.009,0.027,0.01,0.03,0.009,0.027,-6.25,false
+5,VIP 5,usdt_m_futures,10,false,0,0.008,0.027,0.0072,0.0243,0.008,0.027,0.0072,0.0243,-15.63,false
+6,VIP 6,usdt_m_futures,10,false,0,0.006,0.025,0.0054,0.0225,0.006,0.025,0.0054,0.0225,-21.88,false
+7,VIP 7,usdt_m_futures,10,false,0,0.004,0.022,0.0036,0.0198,0.004,0.022,0.0036,0.0198,-31.25,false
+8,VIP 8,usdt_m_futures,10,false,0,0.002,0.02,0.0018,0.018,0.002,0.02,0.0018,0.018,-37.50,false
+9,VIP 9,usdt_m_futures,10,false,0,0,0.017,0,0.0153,0,0.017,0,0.0153,-46.88,false
+0,Regular,usdc_m_futures,10,true,20,0,0.04,0,0.036,0,0.032,0,0.0288,+25.00,false
+1,VIP 1,usdc_m_futures,10,true,20,0,0.04,0,0.036,0,0.032,0,0.0288,+25.00,false
+2,VIP 2,usdc_m_futures,10,true,20,0,0.032,0,0.0288,0,0.0256,0,0.02304,0.00,false
+3,VIP 3,usdc_m_futures,10,false,0,0,0.0256,0,0.02304,0,0.0256,0,0.02304,0.00,true
+4,VIP 4,usdc_m_futures,10,false,0,0,0.0165,0,0.01485,0,0.0165,0,0.01485,-35.55,false
+5,VIP 5,usdc_m_futures,10,false,0,0,0.0149,0,0.01341,0,0.0149,0,0.01341,-41.80,false
+6,VIP 6,usdc_m_futures,10,false,0,0,0.0138,0,0.01242,0,0.0138,0,0.01242,-46.09,false
+7,VIP 7,usdc_m_futures,10,false,0,0,0.0121,0,0.01089,0,0.0121,0,0.01089,-52.73,false
+8,VIP 8,usdc_m_futures,10,false,0,0,0.011,0,0.0099,0,0.011,0,0.0099,-57.03,false
+9,VIP 9,usdc_m_futures,10,false,0,0,0.0094,0,0.00846,0,0.0094,0,0.00846,-63.28,false
