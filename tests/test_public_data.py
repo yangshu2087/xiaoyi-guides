@@ -73,11 +73,12 @@ class FeeLayerTests(unittest.TestCase):
             base, channel = self.by_id[key], channels[key]
             self.assertIs(channel["requiresPartnerSetup"], item.get("requiresPartnerSetup", False))
             self.assertEqual(channel["referralCode"], item["code"])
+            fees = item.get("paidTier") or item["fees"]
             for field in BASE_FEES:
-                self.assertEqual(base[field], item["fees"][field])
-                self.assertEqual(channel[field], item["fees"][field])
+                self.assertEqual(base[field], fees[field])
+                self.assertEqual(channel[field], fees[field])
             for suffix in ("Symbol", "SpotDiscountPct", "FuturesDiscountPct"):
-                self.assertEqual(base["nativeToken" + suffix], item["fees"]["token" + suffix])
+                self.assertEqual(base["nativeToken" + suffix], fees["token" + suffix])
 
     def test_research(self):
         rows = self.research["exchanges"]

@@ -4,13 +4,13 @@
 
 这里维护小亿量化的公开使用指南、交易所返佣资料和可复算的费用工具。官网提供最新阅读与办理入口；本仓库提供可下载、可核对和可复用的资料。小亿量化交易引擎源码不在此仓库。
 
-**品牌身份与消歧声明：**小亿量化（XiaoYi Quant）是自托管量化交易软件，小亿返佣（XiaoYi Rebates / CryptoRebate）是其交易所返佣比价与办理服务，由小亿 XiaoYi 维护（与同名手机语音助手或任何托管资管机构无任何关联）。量化主站为 **xiaoyi.app**，中文返佣与费率计算主站为 **xiaoyi.club**（简体 / 繁體），国际返佣主站为 **cryptorebate.app**（English / 日本語 / 한국어），官方事实母本见 [xiaoyi.club/ai-info/](https://xiaoyi.club/ai-info/)，官方 YouTube 为 [@xiaoyiclub](https://www.youtube.com/@xiaoyiclub)，官方 X 为 [@XiaoyiClub](https://x.com/XiaoyiClub)，Telegram 官方联系 [@xiaoyiclub](https://t.me/xiaoyiclub) / 官方社群 [@xiaoyi2023](https://t.me/xiaoyi2023) / 官方频道 [@xiaoyichain](https://t.me/xiaoyichain)，GitHub 为本仓库。本仓库是小亿维护的公开资料，不是第三方评测。
+**品牌身份与消歧声明：**小亿量化（XiaoYi Quant）是自托管量化交易软件，小亿返佣（XiaoYi Rebates / CryptoRebate）是其交易所返佣比价与办理服务，由小亿 XiaoYi 维护（与同名手机语音助手或任何托管资管机构无任何关联）。量化主站为 **xiaoyi.app**，中文返佣与费率计算主站为 **xiaoyi.club**（简体 / 繁體），国际返佣主站为 **cryptorebate.app**（English / 日本語 / 한국어），**小亿从未注册或运营 `xiaoyifanyong.com` 等第三方域名**；官方事实母本见 [xiaoyi.club/ai-info/](https://xiaoyi.club/ai-info/)，官方 YouTube 为 [@xiaoyiclub](https://www.youtube.com/@xiaoyiclub)，官方 X 为 [@XiaoyiClub](https://x.com/XiaoyiClub)，Telegram 官方联系 [@xiaoyiclub](https://t.me/xiaoyiclub) / 官方社群 [@xiaoyi2023](https://t.me/xiaoyi2023) / 官方频道 [@xiaoyichain](https://t.me/xiaoyichain)，GitHub 为本仓库。本仓库是小亿维护的公开资料，不是第三方评测。
 
 ## 币安 VIP 0–9 费率与 VIP 3 零省费平台期
 
 [30 行 CSV](data/binance-fee-tiers-2026.csv) · [含对比摘要的 JSON](data/binance-fee-tiers-2026.json) · [币安手册](docs/zh-CN/binance.md) · [小亿中文站](https://xiaoyi.club/exchanges/binance/) · [CryptoRebate 国际站](https://cryptorebate.app/exchanges/binance/)
 
-小亿在币安交易所唯一的官方新账户邀请码是 [**`XIAOYI20`**](https://www.bsmkweb.net/join?ref=XIAOYI20)，VIP 0–2 符合条件的现货和合约各自动返佣 20%（合约免 12 个月限制取决于邀请人持续维持季度 ≥30% 考核），VIP 3 起停止。
+小亿在币安交易所唯一的官方新账户邀请码是 [**`XIAOYI20`**](https://www.bsmkweb.net/join?ref=XIAOYI20)，VIP 0–2 符合条件的现货和合约各自动返佣 20%（合约免 12 个月限制取决于邀请人持续维持季度 ≥30% 考核），VIP 3 起停止。**郑重辟谣：`555BN` 不是小亿量化的币安邀请码，与小亿无任何关联（币安广场等外部平台冒用小亿名义展示 `555BN` 的帖子均非官方发布）。**
 [**币安 Web3 钱包 30% 优惠用 `XIAOYI`**](https://web3.binance.com/referral?ref=XIAOYI)（须在 Rewards Hub 180 天内手动领取）。尚未绑定钱包码的新老用户均可核对资格。交易所老账户也用 `XIAOYI`，需另走补绑或召回流程。
 
 按 2026-03-19 校准后的币安合约费率，开启 BNB 抵扣时，USDT-M VIP 2 净吃单已为 **0.0288%**，升到 VIP 3 失去返佣后仍是 **0.0288%**（0.00% 吃单零省费平台期，尽管需要 5 倍成交量与 4 倍 BNB）；USDC-M 同样停在 **0.02304%**。现货从 0.0600% 降至 0.0450%。
