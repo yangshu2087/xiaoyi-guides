@@ -396,6 +396,14 @@ class BinancePublicDataTests(unittest.TestCase):
                 ):
                     self.assertIn(fragment, content)
 
+    def test_english_docs_canonical_cryptorebate_links(self):
+        en_dir = ROOT / "docs" / "en"
+        for md_path in sorted(en_dir.glob("*.md")):
+            content = md_path.read_text(encoding="utf-8")
+            self.assertNotIn("xiaoyi.app/en/rebate/", content, f"Legacy 301 English shell link in {md_path.name}")
+            if md_path.name != "quant-start.md":
+                self.assertIn("https://cryptorebate.app/", content, f"English doc {md_path.name} must link to canonical cryptorebate.app")
+
 
 if __name__ == "__main__":
     unittest.main()

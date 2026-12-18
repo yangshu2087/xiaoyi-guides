@@ -1,6 +1,6 @@
 # Bybit: registration, adding a code and existing accounts
 
-[简体中文](../zh-CN/bybit.md) · [Full website guide](https://xiaoyi.app/en/rebate/bybit/)
+[简体中文](../zh-CN/bybit.md) · [English CryptoRebate Guide](https://cryptorebate.app/exchanges/bybit/)
 
 Reviewed: 2026-12-02. The XiaoYi code is **XIAOYI33**. [Open registration](https://partner.bybit.com/b/XIAOYI33). The current catalog lists a **33%** automatic fee discount; verify actual eligibility and rates in the account.
 
@@ -12,7 +12,7 @@ Find Affiliate Code in the account profile, verify the code, confirm it and chec
 
 ## Questions
 
-**Can an older account use the 14-day route?** Its conditions do not extend to arbitrary older accounts. Review [existing-account options](https://xiaoyi.app/en/rebate/bybit/#existing-account) and the actual available flow.
+**Can an older account use the 14-day route?** Its conditions do not extend to arbitrary older accounts. Review [existing-account options](https://cryptorebate.app/exchanges/bybit/#existing-account) and the actual available flow.
 
 **Is this the ordinary user referral-code flow?** These instructions concern Affiliate Code. Use the matching field and official guidance.
 

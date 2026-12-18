@@ -31,4 +31,4 @@ Verify your active fee tier (Standard vs. Plus/Premium), remaining USD 100 milli
 - [Lighter Official Referral Program Docs](https://docs.lighter.xyz/programs/referral-program) — 2026-12-10 · `current_official_read`
 - [Lighter Official Documentation](https://docs.lighter.xyz/) — 2026-12-10 · `current_official_read`
 
-[Existing-account checklist (Chinese)](https://xiaoyi.app/rebate/existing-account/) · [Missing-rebate checks (Chinese)](https://xiaoyi.app/rebate/not-received/) · [Online fee calculator (Chinese)](https://xiaoyi.app/tools/trading-fee-calculator/)
+[Existing-account checker](https://cryptorebate.app/tools/old-account-checker/) · [Missing-rebate troubleshooter](https://cryptorebate.app/tools/missing-rebate-checker/) · [Online net-fee calculator](https://cryptorebate.app/tools/fee-calculator/)

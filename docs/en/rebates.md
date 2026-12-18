@@ -1,12 +1,12 @@
 # Exchange rebates: applying and checking payments
 
-[简体中文](../zh-CN/rebates.md) · [Full website guide](https://xiaoyi.app/en/rebate/guide/) · [Contents](../../README.en.md)
+[简体中文](../zh-CN/rebates.md) · [English CryptoRebate Guide](https://cryptorebate.app/) · [Contents](../../README.en.md)
 
 Reference date: 2026-12-02. Check account eligibility before applying. Opening an invitation link or entering a code does not, by itself, confirm that a rebate is active.
 
 ## New account
 
-1. Choose the exchange in the [service catalog (Chinese)](https://xiaoyi.app/rebate/) and confirm the region, product and account scope.
+1. Choose the exchange in the [English exchange directory](https://cryptorebate.app/) (or [Chinese catalog](https://xiaoyi.club/)) and confirm the region, product and account scope.
 2. Register through its invitation entry and check the referral code when the flow displays it.
 3. Complete the exchange's identity and security requirements, then verify attribution in the account.
 4. If the offer requires additional setup, follow the website instructions to confirm payment conditions and where to check records.
@@ -25,4 +25,4 @@ Compare eligible fee records, the confirmed rate, payment timing and actual sett
 
 Example: paid fees of 100 USDT, eligible fees of 80 USDT and a confirmed 20% rebate give an estimated rebate of 16 USDT and net fees of 84 USDT. This is a calculation, not payment confirmation. Funding and slippage are separate costs. [Run the local tool](../../tools/README.en.md).
 
-The [12-exchange JSON snapshot](../../data/public-exchanges.json) retains source links and review limits. Current Aster, HTX, and Lighter signup routes have been live-verified; remaining account-specific checks are explicitly labelled. Official references are also listed in [the website guide](https://xiaoyi.app/en/rebate/guide/#official-sources).
+The [12-exchange JSON snapshot](../../data/public-exchanges.json) retains source links and review limits. Current Aster, HTX, and Lighter signup routes have been live-verified; remaining account-specific checks are explicitly labelled. Official references are also listed in [the verification hub](https://cryptorebate.app/ai-info/).

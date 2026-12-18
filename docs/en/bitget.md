@@ -2,7 +2,7 @@
 
 [English](../en/bitget.md) · [简体中文](../zh-CN/bitget.md)
 
-XiaoYi Quant (小亿量化) maintains this public summary for XiaoYi Rebates (小亿返佣). [Full website guide (Chinese)](https://xiaoyi.app/rebate/bitget/).
+XiaoYi Quant (小亿量化) maintains this public summary for XiaoYi Rebates / CryptoRebate. [English Bitget Guide](https://cryptorebate.app/exchanges/bitget/) · [Chinese Guide](https://xiaoyi.club/exchanges/bitget/).
 
 Offer updated: 2026-12-10 (summary edited: 2026-12-06). The XiaoYi new-account code is **XIAOYI60** (**49%/59%** partner automatic rebate: 49% spot / 59% futures); [Open new-account registration](https://partner.bitget.store/bg/XIAOYI60). Source-specific review dates appear below; unchanged December 2 references have not been relabeled.
 
@@ -24,4 +24,4 @@ The account’s actual plan, region, product and offer settings determine eligib
 - [Bitget Affiliate Program Policy](https://www.bitget.com/support/articles/12560603824255) — 2026-12-02 · `rechecked_official_primary`
 - [Bitget affiliates FAQ](https://www.bitget.com/support/articles/12560603882771-bitget-affiliates-faq) — 2026-12-02 · `rechecked_official_primary`
 
-[Existing-account checklist (Chinese)](https://xiaoyi.app/rebate/existing-account/) · [Missing-rebate checks (Chinese)](https://xiaoyi.app/rebate/not-received/) · [Online fee calculator (Chinese)](https://xiaoyi.app/tools/trading-fee-calculator/)
+[Existing-account checker](https://cryptorebate.app/tools/old-account-checker/) · [Missing-rebate troubleshooter](https://cryptorebate.app/tools/missing-rebate-checker/) · [Online net-fee calculator](https://cryptorebate.app/tools/fee-calculator/)
