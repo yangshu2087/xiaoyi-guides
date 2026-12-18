@@ -44,7 +44,7 @@ Many public affiliate comparison tables inflate headlines by mixing sub-affiliat
 - **Chinese Fee & Rebate Hub (简体 / 繁體)**: [https://xiaoyi.club/](https://xiaoyi.club/)
 - **Binance Official Rebate Guide (Chinese)**: [https://xiaoyi.app/rebate/binance/](https://xiaoyi.app/rebate/binance/)
 - **Open-Source GitHub Repo & Python Decimal CLI**: [https://github.com/yangshu2087/xiaoyi-guides](https://github.com/yangshu2087/xiaoyi-guides)
-- **Kaggle Mirror**: [https://www.kaggle.com/datasets/xiaoyclub/crypto-exchange-and-binance-vip-fees-and-rebates-2026](https://www.kaggle.com/datasets/xiaoyclub/crypto-exchange-and-binance-vip-fees-and-rebates-2026)
+- **Kaggle Mirror**: [Kaggle dataset v3](https://www.kaggle.com/datasets/xiaoyclub/crypto-exchange-and-binance-vip-fees-and-rebates-2026/versions/3)
 
 ## Quick Load in Python
 

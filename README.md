@@ -37,7 +37,7 @@ python3 tools/costs.py binance --vip 3 --market futures --bnb --rebate-percent 2
 | 2026 注册全生命周期 4 大基石专题（注销/赠金/KYC/VIP） | [注销冷静期](https://xiaoyi.club/guides/exchange-account-deletion-kyc-cooldown-2026/) · [赠金防清零](https://xiaoyi.club/guides/exchange-welcome-bonus-rebate-stacking-traps/) · [Bybit KYC 转移](https://xiaoyi.club/guides/bybit-identity-transfer-kyc-rebind-guide/) · [VIP 平移](https://xiaoyi.club/guides/crypto-exchange-vip-status-match-rebate-guide/) | [Deletion Cooldown](https://cryptorebate.app/guides/exchange-account-deletion-kyc-cooldown-2026/) · [Bonus Traps](https://cryptorebate.app/guides/exchange-welcome-bonus-rebate-stacking-traps/) · [Bybit KYC Transfer](https://cryptorebate.app/guides/bybit-identity-transfer-kyc-rebind-guide/) · [VIP Match](https://cryptorebate.app/guides/crypto-exchange-vip-status-match-rebate-guide/) |
 | 12 组头部交易所两两对比 & 月度体检日志 | [12 组对比](https://xiaoyi.club/compare/) · [月度日志](https://xiaoyi.club/changelog/) | [12 Comparisons](https://cryptorebate.app/compare/) · [Audit Log](https://cryptorebate.app/changelog/) |
 | 开源实时费率徽章（Markdown / GitHub 可直接引用） | [徽章嵌入代码](badges/README.md) | [RSS 订阅源](https://xiaoyi.club/feed.xml) |
-| 公开开放数据集镜像 & 学术引用元数据 | [Kaggle 公开数据集](https://www.kaggle.com/datasets/xiaoyclub/crypto-exchange-and-binance-vip-fees-and-rebates-2026) · [CITATION.cff](CITATION.cff) | [Hugging Face 公开数据集](https://huggingface.co/datasets/xiaoyiclub/crypto-exchange-net-fees-2026) |
+| 公开开放数据集镜像 & 学术引用元数据 | [Kaggle 数据集第 3 版](https://www.kaggle.com/datasets/xiaoyclub/crypto-exchange-and-binance-vip-fees-and-rebates-2026/versions/3) · [CITATION.cff](CITATION.cff) | [Hugging Face 公开数据集](https://huggingface.co/datasets/xiaoyiclub/crypto-exchange-net-fees-2026) |
 
 ## 12 家交易所费率数据
 
