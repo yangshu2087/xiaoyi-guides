@@ -29,4 +29,4 @@ The account’s actual plan, region, product and offer settings determine eligib
 - [Backpack Trading Fees](https://support.backpack.exchange/exchange/trading/trading-fees) — 2026-12-02 · `current_official_read`
 - [Backpack Futures Fees](https://support.backpack.exchange/exchange/trading/futures/fees) — 2026-12-06 · `current_official_read`
 
-[Existing-account checker](https://cryptorebate.app/tools/old-account-checker/) · [Missing-rebate troubleshooter](https://cryptorebate.app/tools/missing-rebate-checker/) · [Online net-fee calculator](https://cryptorebate.app/tools/fee-calculator/)
+[Existing-account checker](https://cryptorebate.app/tools/old-account-checker/) · [Missing-rebate troubleshooter](https://cryptorebate.app/tools/rebate-not-received/) · [Online net-fee calculator](https://cryptorebate.app/tools/fee-calculator/)
