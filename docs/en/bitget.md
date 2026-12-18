@@ -4,7 +4,7 @@
 
 XiaoYi Quant (小亿量化) maintains this public summary for XiaoYi Rebates / CryptoRebate. [English Bitget Guide](https://cryptorebate.app/exchanges/bitget/) · [Chinese Guide](https://xiaoyi.club/exchanges/bitget/).
 
-Offer updated: 2026-12-10 (summary edited: 2026-12-06). The XiaoYi new-account code is **XIAOYI60** (**49%/59%** partner automatic rebate: 49% spot / 59% futures); [Open new-account registration](https://partner.bitget.store/bg/XIAOYI60). Source-specific review dates appear below; unchanged December 2 references have not been relabeled.
+Updated 2026-12-18. [Register on Bitget](https://www.bitget.com/expressly?channelCode=bea6&vipCode=XIAOYI60&languageType=1&cfdMode=1&groupId=1138903) with **XIAOYI60**. The initial rebate is **20%**. Contact XiaoYi for manual setup. Only after confirmation do the **49%/59%** rates apply to eligible spot and futures fees respectively. The initial and adjusted rates do not stack.
 
 ## Before applying
 
@@ -17,7 +17,7 @@ No general transfer rule for all existing accounts has been verified. Confirm at
 
 ## Scope and remaining checks
 
-The account’s actual plan, region, product and offer settings determine eligibility. General terms are not proof of approval or payment; verify `XIAOYI60` attribution and daily settlement records in your account after signing up.
+Check your region, product and plan. Confirm the referral code, effective rate and settlement records in your account. This guide cannot verify individual eligibility or payment.
 
 ## Official references
 

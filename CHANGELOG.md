@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-18
+
+- Replaced the retired Bitget link with the official registration page. Added link status, fee tier and separate initial and Standard fee fields. No referral codes or rebate percentages changed.
+
 ## 2026-12-16
 
 - Added a referral-free research layer ([CSV](data/research-fee-schedules-2026.csv), [JSON](data/research-fee-schedules-2026.json)). The channel layer ([CSV](data/exchanges-fees-2026.csv), [JSON](data/exchanges-fees-2026.json)) keeps its original columns and appends `exchangeId` and `officialFeeScheduleUrl`. Join the two layers on `exchangeId`.

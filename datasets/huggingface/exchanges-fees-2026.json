@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-18",
   "layer": "channel_benefits",
   "researchLayerFile": "research-fee-schedules-2026.json",
   "exchanges": [
@@ -25,7 +25,13 @@
       "netFuturesTakerPct": 0.04,
       "checkedAt": "2026-12-12",
       "exchangeId": "binance",
-      "officialFeeScheduleUrl": "https://www.binance.com/en/fee/trading"
+      "officialFeeScheduleUrl": "https://www.binance.com/en/fee/trading",
+      "signupPaused": false,
+      "feeTierLabel": "Base (VIP 0)",
+      "initialRebatePct": null,
+      "initialNetSpotTakerPct": null,
+      "initialNetFuturesTakerPct": null,
+      "standardRegularOrderFeePct": null
     },
     {
       "id": "okx",
@@ -49,7 +55,13 @@
       "netFuturesTakerPct": 0.04,
       "checkedAt": "2026-12-12",
       "exchangeId": "okx",
-      "officialFeeScheduleUrl": "https://www.okx.com/fees"
+      "officialFeeScheduleUrl": "https://www.okx.com/fees",
+      "signupPaused": false,
+      "feeTierLabel": "Base (VIP 0)",
+      "initialRebatePct": null,
+      "initialNetSpotTakerPct": null,
+      "initialNetFuturesTakerPct": null,
+      "standardRegularOrderFeePct": null
     },
     {
       "id": "bybit",
@@ -73,7 +85,13 @@
       "netFuturesTakerPct": 0.03685,
       "checkedAt": "2026-12-12",
       "exchangeId": "bybit",
-      "officialFeeScheduleUrl": "https://www.bybit.com/en/help-center/article/Bybit-Trading-Fee-Structure"
+      "officialFeeScheduleUrl": "https://www.bybit.com/en/help-center/article/Bybit-Trading-Fee-Structure",
+      "signupPaused": false,
+      "feeTierLabel": "Base (VIP 0)",
+      "initialRebatePct": null,
+      "initialNetSpotTakerPct": null,
+      "initialNetFuturesTakerPct": null,
+      "standardRegularOrderFeePct": null
     },
     {
       "id": "bitget",
@@ -81,10 +99,10 @@
       "nameZh": "Bitget",
       "tier": 1,
       "referralCode": "XIAOYI60",
-      "signupUrl": "https://partner.bitget.store/bg/XIAOYI60",
-      "signupUrlGlobal": "https://partner.bitget.store/bg/XIAOYI60",
-      "listedBenefitEn": "49% / 59% Auto Rebate",
-      "listedBenefitZh": "自动减免 49%/59%",
+      "signupUrl": "https://www.bitget.com/expressly?channelCode=bea6&vipCode=XIAOYI60&languageType=1&cfdMode=1&groupId=1138903",
+      "signupUrlGlobal": "https://www.bitget.com/expressly?channelCode=bea6&vipCode=XIAOYI60&languageType=1&cfdMode=1&groupId=1138903",
+      "listedBenefitEn": "20% initially · 49% / 59% after manual setup",
+      "listedBenefitZh": "初始 20% · 手动调整后 49%/59%",
       "personalSpotRebatePct": 49,
       "personalFuturesRebatePct": 59,
       "requiresPartnerSetup": true,
@@ -97,7 +115,13 @@
       "netFuturesTakerPct": 0.0246,
       "checkedAt": "2026-12-12",
       "exchangeId": "bitget",
-      "officialFeeScheduleUrl": "https://www.bitget.com/fee"
+      "officialFeeScheduleUrl": "https://www.bitget.com/fee",
+      "signupPaused": false,
+      "feeTierLabel": "Base (VIP 0)",
+      "initialRebatePct": 20,
+      "initialNetSpotTakerPct": 0.08,
+      "initialNetFuturesTakerPct": 0.048,
+      "standardRegularOrderFeePct": null
     },
     {
       "id": "gate",
@@ -121,7 +145,13 @@
       "netFuturesTakerPct": 0.015,
       "checkedAt": "2026-12-12",
       "exchangeId": "gate",
-      "officialFeeScheduleUrl": "https://www.gate.com/fee"
+      "officialFeeScheduleUrl": "https://www.gate.com/fee",
+      "signupPaused": false,
+      "feeTierLabel": "Base (VIP 0)",
+      "initialRebatePct": null,
+      "initialNetSpotTakerPct": null,
+      "initialNetFuturesTakerPct": null,
+      "standardRegularOrderFeePct": null
     },
     {
       "id": "mexc",
@@ -145,7 +175,13 @@
       "netFuturesTakerPct": 0.032,
       "checkedAt": "2026-12-12",
       "exchangeId": "mexc",
-      "officialFeeScheduleUrl": "https://www.mexc.com/fee"
+      "officialFeeScheduleUrl": "https://www.mexc.com/fee",
+      "signupPaused": false,
+      "feeTierLabel": "Base (VIP 0)",
+      "initialRebatePct": null,
+      "initialNetSpotTakerPct": null,
+      "initialNetFuturesTakerPct": null,
+      "standardRegularOrderFeePct": null
     },
     {
       "id": "kucoin",
@@ -169,7 +205,13 @@
       "netFuturesTakerPct": 0.021,
       "checkedAt": "2026-12-12",
       "exchangeId": "kucoin",
-      "officialFeeScheduleUrl": "https://www.kucoin.com/vip/privilege"
+      "officialFeeScheduleUrl": "https://www.kucoin.com/vip/privilege",
+      "signupPaused": false,
+      "feeTierLabel": "Base (VIP 0)",
+      "initialRebatePct": null,
+      "initialNetSpotTakerPct": null,
+      "initialNetFuturesTakerPct": null,
+      "standardRegularOrderFeePct": null
     },
     {
       "id": "htx",
@@ -193,7 +235,13 @@
       "netFuturesTakerPct": 0.024,
       "checkedAt": "2026-12-12",
       "exchangeId": "htx",
-      "officialFeeScheduleUrl": "https://www.htx.com/fee/"
+      "officialFeeScheduleUrl": "https://www.htx.com/fee/",
+      "signupPaused": false,
+      "feeTierLabel": "Base (VIP 0)",
+      "initialRebatePct": null,
+      "initialNetSpotTakerPct": null,
+      "initialNetFuturesTakerPct": null,
+      "standardRegularOrderFeePct": null
     },
     {
       "id": "hyperliquid",
@@ -217,7 +265,13 @@
       "netFuturesTakerPct": 0.0432,
       "checkedAt": "2026-12-12",
       "exchangeId": "hyperliquid",
-      "officialFeeScheduleUrl": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees"
+      "officialFeeScheduleUrl": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees",
+      "signupPaused": false,
+      "feeTierLabel": "Base (VIP 0)",
+      "initialRebatePct": null,
+      "initialNetSpotTakerPct": null,
+      "initialNetFuturesTakerPct": null,
+      "standardRegularOrderFeePct": null
     },
     {
       "id": "backpack",
@@ -241,7 +295,13 @@
       "netFuturesTakerPct": 0.0325,
       "checkedAt": "2026-12-12",
       "exchangeId": "backpack",
-      "officialFeeScheduleUrl": "https://support.backpack.exchange/exchange/trading/trading-fees"
+      "officialFeeScheduleUrl": "https://support.backpack.exchange/exchange/trading/trading-fees",
+      "signupPaused": false,
+      "feeTierLabel": "Base (VIP 0)",
+      "initialRebatePct": null,
+      "initialNetSpotTakerPct": null,
+      "initialNetFuturesTakerPct": null,
+      "standardRegularOrderFeePct": null
     },
     {
       "id": "aster",
@@ -265,7 +325,13 @@
       "netFuturesTakerPct": 0.036,
       "checkedAt": "2026-12-12",
       "exchangeId": "aster",
-      "officialFeeScheduleUrl": "https://docs.asterdex.com/"
+      "officialFeeScheduleUrl": "https://docs.asterdex.com/",
+      "signupPaused": false,
+      "feeTierLabel": "Base (VIP 0)",
+      "initialRebatePct": null,
+      "initialNetSpotTakerPct": null,
+      "initialNetFuturesTakerPct": null,
+      "standardRegularOrderFeePct": null
     },
     {
       "id": "lighter",
@@ -275,8 +341,8 @@
       "referralCode": "XIAOYI",
       "signupUrl": "https://app.lighter.xyz/?referral=XIAOYI&source=none",
       "signupUrlGlobal": "https://app.lighter.xyz/?referral=XIAOYI&source=none",
-      "listedBenefitEn": "10% Paid-Tier Rebate (0% Retail)",
-      "listedBenefitZh": "付费档返还 10%（标准散户 0 费）",
+      "listedBenefitEn": "Standard 0% fees, paid tier 10% rebate",
+      "listedBenefitZh": "标准账户 0 费，付费档返还 10%",
       "personalSpotRebatePct": 10,
       "personalFuturesRebatePct": 10,
       "requiresPartnerSetup": false,
@@ -289,7 +355,13 @@
       "netFuturesTakerPct": 0.0252,
       "checkedAt": "2026-12-12",
       "exchangeId": "lighter",
-      "officialFeeScheduleUrl": "https://docs.lighter.xyz/trading/trading-fees"
+      "officialFeeScheduleUrl": "https://docs.lighter.xyz/trading/trading-fees",
+      "signupPaused": false,
+      "feeTierLabel": "Advanced (paid)",
+      "initialRebatePct": null,
+      "initialNetSpotTakerPct": null,
+      "initialNetFuturesTakerPct": null,
+      "standardRegularOrderFeePct": 0
     }
   ]
 }

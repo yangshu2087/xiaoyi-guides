@@ -7,7 +7,7 @@
     }
   ],
   "subtitle": "12 spot and futures benchmarks, channel rebates and a Binance VIP 0–9 simulation",
-  "description": "## What changes at Binance VIP 3?\n\nWith BNB payment and a 20% rebate through VIP 2, the lower VIP 3 futures taker fee exactly offsets the loss of the rebate. VIP 2 and VIP 3 both cost 0.0288% on USDT-M and 0.02304% on USDC-M. On $1 million of USDT-M taker volume, that is $288 at either tier. VIP 4 costs $270, a 6.25% reduction.\n\n## Two layers, one join key\n\n* **Layer 1 — research_fee_schedules** (12 rows). Use research-fee-schedules-2026.csv for reference maker and taker rates, native token discounts and official fee pages. No referral data. Lighter uses paid Advanced rates. Standard retail regular orders cost 0%.\n* **Layer 2 — channel_benefits** (12 rows). Join exchanges-fees-2026.csv on exchangeId to compare base fees with personal channel rebates. Check partner setup and volume limits before applying a rate. The figures model eligibility and do not verify individual accounts.\n* **Binance detail** (30 rows). binance-fee-tiers-2026.csv covers VIP 0–9 for spot, USDT-M and USDC-M. Run binance-vip3-fee-cliff-simulation.py or the companion notebook locally to reproduce the comparison. Each CSV has a JSON companion.\n\n## Method and sources\n\nRates use percent units. A value of 0.05 means 0.05% of traded notional. Channel net taker rate = base rate × (1 − personal rebate / 100). The Binance model applies the BNB reduction first, then the applicable rebate. Fee in USD = monthly taker volume × net rate / 100. Scenarios hold volume fixed and exclude funding and slippage.\n\nFollow officialFeeScheduleUrl and officialFuturesFeeUrl in Layer 1 for venue sources. The Binance JSON lists officialSources including the [spot](https://www.binance.com/en/fee/trading) and [futures](https://www.binance.com/en/fee/futureFee) schedules. Product, region and account rules can differ.\n\n## Maintenance and license\n\nUpdated when fee or channel changes are reviewed. See reviewedAt and checkedAt for snapshot dates. Released under MIT by [XiaoYi Quant / CryptoRebate](https://github.com/yangshu2087/xiaoyi-guides).",
+  "description": "## What changes at Binance VIP 3?\n\nWith BNB payment and a 20% rebate through VIP 2, the lower VIP 3 futures taker fee exactly offsets the loss of the rebate. VIP 2 and VIP 3 both cost 0.0288% on USDT-M and 0.02304% on USDC-M. On $1 million of USDT-M taker volume, that is $288 at either tier. VIP 4 costs $270, a 6.25% reduction.\n\n## Two layers, one join key\n\n* **Layer 1 — research_fee_schedules** (12 rows). Use research-fee-schedules-2026.csv for reference maker and taker rates, native token discounts and official fee pages. No referral data. Lighter uses paid Advanced rates. Standard retail regular orders cost 0%.\n* **Layer 2 — channel_benefits** (12 rows). Join exchanges-fees-2026.csv on exchangeId to compare base fees with personal channel rebates. Check partner setup and volume limits before applying a rate. The figures model eligibility and do not verify individual accounts.\n* **Binance detail** (30 rows). binance-fee-tiers-2026.csv covers VIP 0–9 for spot, USDT-M and USDC-M. Run binance-vip3-fee-cliff-simulation.py or the companion notebook locally to reproduce the comparison. Each CSV has a JSON companion.\n\nBitget starts at 20%. The 49% spot and 59% futures figures require confirmed manual setup by XiaoYi and replace the initial rate. The initial net taker rates are 0.08% for spot and 0.048% for futures. Lighter Standard regular orders cost 0%. The 0.0252% futures taker example uses paid Advanced. Null means no separate value is specified.\n\n## Method and sources\n\nRates use percent units. A value of 0.05 means 0.05% of traded notional. Channel net taker rate = base rate × (1 − personal rebate / 100). The Binance model applies the BNB reduction first, then the applicable rebate. Fee in USD = monthly taker volume × net rate / 100. Scenarios hold volume fixed and exclude funding and slippage.\n\nFollow officialFeeScheduleUrl and officialFuturesFeeUrl in Layer 1 for venue sources. The Binance JSON lists officialSources including the [spot](https://www.binance.com/en/fee/trading) and [futures](https://www.binance.com/en/fee/futureFee) schedules. Product, region and account rules can differ.\n\n## Maintenance and license\n\nUpdated when fee or channel changes are reviewed. See reviewedAt and checkedAt for snapshot dates. Released under MIT by [XiaoYi Quant / CryptoRebate](https://github.com/yangshu2087/xiaoyi-guides).",
   "keywords": [
     "finance",
     "cryptocurrency",
@@ -222,6 +222,36 @@
             "name": "officialFeeScheduleUrl",
             "description": "Global exchange page for the base fee schedule.",
             "type": "url"
+          },
+          {
+            "name": "signupPaused",
+            "description": "True if the registration link is paused. Account eligibility is separate.",
+            "type": "boolean"
+          },
+          {
+            "name": "feeTierLabel",
+            "description": "Fee schedule for the maker, taker and adjusted net rate columns.",
+            "type": "string"
+          },
+          {
+            "name": "initialRebatePct",
+            "description": "Initial rebate before manual setup, in percent where specified.",
+            "type": "decimal"
+          },
+          {
+            "name": "initialNetSpotTakerPct",
+            "description": "Initial spot taker fee in percent before manual setup, if specified.",
+            "type": "decimal"
+          },
+          {
+            "name": "initialNetFuturesTakerPct",
+            "description": "Initial futures taker fee in percent before manual setup, if specified.",
+            "type": "decimal"
+          },
+          {
+            "name": "standardRegularOrderFeePct",
+            "description": "Standard regular order fee in percent where a separate paid tier is modeled.",
+            "type": "decimal"
           }
         ]
       }
