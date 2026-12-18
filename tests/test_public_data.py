@@ -26,7 +26,8 @@ CHANNEL_COLUMNS = (
     "id,name,nameZh,tier,referralCode,signupUrl,signupUrlGlobal,listedBenefitEn,listedBenefitZh,"
     "personalSpotRebatePct,personalFuturesRebatePct,requiresPartnerSetup,maxEligibleVolumeUsd,"
     "spotMakerPct,spotTakerPct,netSpotTakerPct,futuresMakerPct,futuresTakerPct,netFuturesTakerPct,"
-    "checkedAt,exchangeId,officialFeeScheduleUrl"
+    "checkedAt,exchangeId,officialFeeScheduleUrl,signupPaused,feeTierLabel,initialRebatePct,"
+    "initialNetSpotTakerPct,initialNetFuturesTakerPct,standardRegularOrderFeePct"
 ).split(",")
 
 
@@ -123,9 +124,24 @@ class FeeLayerTests(unittest.TestCase):
             for term in forbidden:
                 self.assertNotIn(term, content)
 
+    def test_activation_and_account_tiers(self):
+        rows = {row["id"]: row for row in self.channel["exchanges"]}
+        for row in rows.values():
+            self.assertIsInstance(row["signupPaused"], bool)
+            self.assertEqual(bool(row["signupUrl"]), not row["signupPaused"])
+        bit = rows["bitget"]
+        self.assertEqual(bit["signupUrlGlobal"], bit["signupUrl"])
+        self.assertEqual([bit[key] for key in ("initialRebatePct", "initialNetSpotTakerPct",
+                          "initialNetFuturesTakerPct")], [20, 0.08, 0.048])
+        self.assertEqual((bit["personalSpotRebatePct"], bit["personalFuturesRebatePct"]), (49, 59))
+        self.assertIn("manual", bit["listedBenefitEn"])
+        lighter = rows["lighter"]
+        self.assertIn("Advanced", lighter["feeTierLabel"])
+        self.assertEqual((lighter["standardRegularOrderFeePct"], lighter["netFuturesTakerPct"]), (0, 0.0252))
+
     def test_channel_join(self):
         rows = self.channel["exchanges"]
-        self.assertEqual(self.channel["updatedAt"], "2026-12-16")
+        self.assertEqual(self.channel["updatedAt"], "2026-12-18")
         self.assertEqual(self.channel["layer"], "channel_benefits")
         self.assertEqual(self.channel["researchLayerFile"], f"{RESEARCH}.json")
         self.assert_csv_matches(DATA / f"{CHANNEL}.csv", CHANNEL_COLUMNS, rows)
@@ -202,7 +218,7 @@ class PublicDatasetTests(unittest.TestCase):
         expected_primary = {
             "binance": ("XIAOYI20", "https://www.bsmkweb.net/join?ref=XIAOYI20", "20%"),
             "okx": ("XIAOYI20", "https://www.okx.com/join/XIAOYI20", "20%"),
-            "bitget": ("XIAOYI60", "https://partner.bitget.store/bg/XIAOYI60", "49%/59%"),
+            "bitget": ("XIAOYI60", "https://www.bitget.com/expressly?channelCode=bea6&vipCode=XIAOYI60&languageType=1&cfdMode=1&groupId=1138903", "49%/59%"),
             "gate": ("XIAOYIYI", "https://www.gatesites.net/zh/share/xiaoyi", "70%"),
             "huobi": ("XIAOYI", "https://www.htx.org.pl/invite/zh-cn/1h?invite_code=xiaoyi", "50%/60%"),
             "aster": ("431284", "https://www.asterdex.com/zh-CN/trade/pro/futures/BTCUSDT?ref=431284", "10%"),
@@ -258,7 +274,7 @@ class PublicDatasetTests(unittest.TestCase):
 
         for rel in ["docs/zh-CN/bitget.md", "docs/en/bitget.md"]:
             content = (ROOT / rel).read_text(encoding="utf-8")
-            self.assertIn("https://partner.bitget.store/bg/XIAOYI60", content)
+            self.assertIn("https://www.bitget.com/expressly?channelCode=bea6&vipCode=XIAOYI60&languageType=1&cfdMode=1&groupId=1138903", content)
             self.assertNotIn("partner.bitget.com/bg/xiaoyi", content)
 
         for rel in ["docs/zh-CN/lighter.md", "docs/en/lighter.md"]:

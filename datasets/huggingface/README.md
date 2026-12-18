@@ -24,6 +24,10 @@ size_categories:
 
 Compare spot and futures fees across 12 exchanges. Join the two layers on `exchangeId` to see how personal rebates affect taker costs. Rates are percentages of trade value. Lighter uses the paid Advanced tier. Standard retail regular orders cost 0%.
 
+## Reading channel rates · 2026-12-18
+
+Bitget starts at 20%. The 49% spot and 59% futures figures require confirmed manual setup by XiaoYi and replace the initial rate. The initial net taker rates are 0.08% for spot and 0.048% for futures. Lighter Standard regular orders cost 0%. The 0.0252% futures taker example uses paid Advanced. Null means no separate value is specified. Use `feeTierLabel` to identify the tier, `signupPaused` for link status and the `initial*` fields before manual setup. `standardRegularOrderFeePct` records the separate Standard rate.
+
 ## Included Files
 
 1. **`research-fee-schedules-2026.csv` & `research-fee-schedules-2026.json`** — Layer 1 contains base maker and taker fees, token discounts and official sources without referral data.

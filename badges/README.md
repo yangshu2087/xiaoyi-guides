@@ -4,6 +4,8 @@ Quant developers, trading bot authors, and tutorial writers can embed **live, au
 
 All badge endpoints are served as static JSON from `https://cryptorebate.app/badges/` (English) and `https://xiaoyi.club/badges/` (Chinese), updated automatically whenever `data/exchanges-fees-2026.json` changes. Zero tracking scripts, MIT-licensed open data.
 
+The Bitget badge models 59% on eligible futures fees after confirmed manual setup. At the initial 20% rebate, the same 0.06% base taker rate gives 0.048%.
+
 ## Quick Copy-Paste Markdown Badges (English)
 
 | Exchange | Live Badge Preview | Markdown Snippet |

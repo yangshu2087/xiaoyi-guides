@@ -1,6 +1,12 @@
 # 公开数据字段 / Public data fields
 
-## 12 家交易所的两层数据（2026-12-16）
+## 12 家交易所的两层数据（2026-12-18）
+
+渠道表保留原 22 列，末尾新增 6 列。研究层沿用原核对日期。空值表示未单独列明，不能按零计算。
+
+- `signupPaused` 为注册入口是否暂停，`false` 表示入口开放，账户资格另行核实。
+- `feeTierLabel` 标明费率档位。Lighter 主列采用付费 Advanced 档，合约吃单净费率为 0.0252%。标准档普通订单的 0% 单列在 `standardRegularOrderFeePct`。
+- Bitget 的 `initialRebatePct` 为 20%，初始现货和合约吃单净费率 `initialNetSpotTakerPct`、`initialNetFuturesTakerPct` 分别为 0.08% 和 0.048%。联系小亿手动调整并确认后，才按主列的现货 49%、合约 59% 计算。两个阶段不叠加。
 
 每层每家交易所一行，按 `exchangeId` 一一关联。`tier` 沿用目录分组，实际费率档位见 `feeTierLabel`。所有 `Pct` 值均为百分数，`0.05` 表示 0.05%。
 

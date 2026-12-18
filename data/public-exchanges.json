@@ -206,12 +206,12 @@
       "name": "Bitget",
       "websiteGuide": "https://xiaoyi.app/rebate/bitget/",
       "referralCode": "XIAOYI60",
-      "registrationURL": "https://partner.bitget.store/bg/XIAOYI60",
-      "displayedBenefit": "合伙人自动减免",
+      "registrationURL": "https://www.bitget.com/expressly?channelCode=bea6&vipCode=XIAOYI60&languageType=1&cfdMode=1&groupId=1138903",
+      "displayedBenefit": "初始 20%，联系小亿手动调整后适用以下比例",
       "displayedRate": "49%/59%",
-      "rateMeaning": "按交易产品与合伙人设置适用（现货 49% / 合约 59%）；不扩展为所有特殊产品和账户统一比例。",
-      "catalogNote": "新用户通过专属入口注册享自动减免 49%/59%（按交易产品与合伙人设置适用），自交易返佣按方案于每日 21:00 到账。",
-      "offerSnapshotDate": "2026-12-12",
+      "rateMeaning": "手动调整生效后，符合条件的现货交易返佣 49%，合约交易返佣 59%。",
+      "catalogNote": "注册初始返佣为 20%。联系小亿手动调整并确认后，现货按 49%、合约按 59% 计算。两档不叠加，以账户实际结算为准。",
+      "offerSnapshotDate": "2026-12-18",
       "accountEligibilityVerified": false,
       "offerActivationVerified": false,
       "paymentVerified": false,
@@ -262,7 +262,9 @@
         "地区、VIP 和账户资格",
         "账户实际方案生效与到账"
       ],
-      "reviewNotice": "不为所有VIP交易下统一结论；页面提示按适用计划与账户明细确认。 不同方案范围，不能直接覆盖共享目录；新页不新增统一时点承诺。"
+      "reviewNotice": "不为所有VIP交易下统一结论；页面提示按适用计划与账户明细确认。 不同方案范围，不能直接覆盖共享目录；新页不新增统一时点承诺。",
+      "initialRebatePct": 20,
+      "requiresPartnerSetup": true
     },
     {
       "id": "gate",
@@ -866,7 +868,7 @@
       "reviewNotice": "2026-12-10 实测确认邀请链接弹窗显示 Invite code XIAOYI 与 10% discount on trading fees；标准散户常规单 0% 手续费本身不产佣。"
     }
   ],
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-18",
   "brandAliases": [
     "小亿量化",
     "XiaoYi Quant",
