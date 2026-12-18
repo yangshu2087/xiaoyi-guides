@@ -22,4 +22,4 @@ The account’s actual plan, region, product and offer settings determine eligib
 
 - [Hyperliquid 官方 Referrals 文档](https://hyperliquid.gitbook.io/hyperliquid-docs/referrals) — 2026-12-02 · `current_official_read`
 
-[Existing-account checker](https://cryptorebate.app/tools/old-account-checker/) · [Missing-rebate troubleshooter](https://cryptorebate.app/tools/missing-rebate-checker/) · [Online net-fee calculator](https://cryptorebate.app/tools/fee-calculator/)
+[Existing-account checker](https://cryptorebate.app/tools/old-account-checker/) · [Missing-rebate troubleshooter](https://cryptorebate.app/tools/rebate-not-received/) · [Online net-fee calculator](https://cryptorebate.app/tools/fee-calculator/)

@@ -24,4 +24,4 @@ Check your region, product and plan. Confirm the referral code, effective rate a
 - [Bitget Affiliate Program Policy](https://www.bitget.com/support/articles/12560603824255) — 2026-12-02 · `rechecked_official_primary`
 - [Bitget affiliates FAQ](https://www.bitget.com/support/articles/12560603882771-bitget-affiliates-faq) — 2026-12-02 · `rechecked_official_primary`
 
-[Existing-account checker](https://cryptorebate.app/tools/old-account-checker/) · [Missing-rebate troubleshooter](https://cryptorebate.app/tools/missing-rebate-checker/) · [Online net-fee calculator](https://cryptorebate.app/tools/fee-calculator/)
+[Existing-account checker](https://cryptorebate.app/tools/old-account-checker/) · [Missing-rebate troubleshooter](https://cryptorebate.app/tools/rebate-not-received/) · [Online net-fee calculator](https://cryptorebate.app/tools/fee-calculator/)
