@@ -4,7 +4,7 @@
 
 XiaoYi Quant (小亿量化) maintains this public summary for XiaoYi Rebates / CryptoRebate. [English Rebate Guide](https://cryptorebate.app/exchanges/mexc/) · [Chinese Guide](https://xiaoyi.club/exchanges/mexc/).
 
-Entry updated: 2026-12-12 (live browser verified). The XiaoYi new-account code is **XIAOYI** (**20%** main-account self-rebate; 70% applies strictly to inviting sub-users, never inflated in our fee calculator). [Open Global MEXC registration](https://www.mexc.com/acquisition/custom-sign-up?shareCode=mexc-xiaoyi) (China mirror: [mexc.com/zh-MY](https://www.mexc.com/zh-MY/acquisition/custom-sign-up?shareCode=mexc-xiaoyi)). Source-specific review dates appear below; unchanged December 2 references have not been relabeled.
+Entry updated: 2026-12-19 (live browser verified). The XiaoYi new-account code is **mexc-xiaoyi** (**20%** main-account self-rebate; 70% applies strictly to inviting sub-users, never inflated in our fee calculator). [Open Global MEXC registration](https://www.mexc.com/acquisition/custom-sign-up?shareCode=mexc-xiaoyi) (China mirror: [mexc.com/zh-MY](https://www.mexc.com/zh-MY/acquisition/custom-sign-up?shareCode=mexc-xiaoyi)). Source-specific review dates appear below; unchanged December 2 references have not been relabeled.
 
 ## Before applying
 
