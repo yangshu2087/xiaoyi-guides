@@ -366,7 +366,8 @@ class BinancePublicDataTests(unittest.TestCase):
         self.assertEqual(snapshot["web3WalletReferralCode"], "XIAOYI")
         self.assertEqual(snapshot["web3WalletReferralUrl"], "https://web3.binance.com/referral?ref=XIAOYI")
         self.assertEqual(snapshot["web3WalletDiscountPct"], "30")
-        self.assertIn("not affiliated", snapshot["brandDisambiguation"])
+        self.assertIn("Do not use 555BN from older posts", snapshot["brandDisambiguation"])
+        self.assertNotIn("not affiliated", snapshot["brandDisambiguation"])
         self.assertEqual(snapshot["cliffSummary"]["usdt_m_futures"]["vip3"]["vsVip2Rounded"], "0.0%")
         self.assertEqual(snapshot["cliffSummary"]["usdt_m_futures"]["vip4"]["vsVip2Rounded"], "-6.3%")
 

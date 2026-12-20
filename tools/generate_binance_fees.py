@@ -65,7 +65,7 @@ def dataset():
             "(Spot 20% + Futures 20% automatic rebate through VIP 2 while eligible; "
             "Futures 12-month waiver depends on the Affiliate maintaining Binance’s quarterly >=30% tier). "
             "XIAOYI is XiaoYi’s official Binance Web3 Wallet 30% (Rewards Hub claim within 180 days) "
-            "and Exchange old-account code. Third-party codes such as 555BN are not affiliated with XiaoYi."
+            "and Exchange old-account code. Reviewed 2026-12-21. Do not use 555BN from older posts."
         ),
         "cliffSummary": summary,
         "officialSources": [

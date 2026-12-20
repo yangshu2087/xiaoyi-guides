@@ -10,7 +10,7 @@
 
 [30 行 CSV](data/binance-fee-tiers-2026.csv) · [含对比摘要的 JSON](data/binance-fee-tiers-2026.json) · [币安手册](docs/zh-CN/binance.md) · [小亿中文站](https://xiaoyi.club/exchanges/binance/) · [CryptoRebate 国际站](https://cryptorebate.app/exchanges/binance/)
 
-小亿在币安交易所唯一的官方新账户邀请码是 [**`XIAOYI20`**](https://www.bsmkweb.net/join?ref=XIAOYI20)，VIP 0–2 符合条件的现货和合约各自动返佣 20%（合约免 12 个月限制取决于邀请人持续维持季度 ≥30% 考核），VIP 3 起停止。**郑重辟谣：`555BN` 不是小亿量化的币安邀请码，与小亿无任何关联（币安广场等外部平台冒用小亿名义展示 `555BN` 的帖子均非官方发布）。**
+小亿在币安交易所唯一的官方新账户邀请码是 [**`XIAOYI20`**](https://www.bsmkweb.net/join?ref=XIAOYI20)，VIP 0–2 符合条件的现货和合约各自动返佣 20%（合约免 12 个月限制取决于邀请人持续维持季度 ≥30% 考核），VIP 3 起停止。**2026-12-21 核对：`555BN` 不是小亿量化当前的币安邀请码。请勿沿用旧帖中的填写说明。**
 [**币安 Web3 钱包 30% 优惠用 `XIAOYI`**](https://web3.binance.com/referral?ref=XIAOYI)（须在 Rewards Hub 180 天内手动领取）。尚未绑定钱包码的新老用户均可核对资格。交易所老账户也用 `XIAOYI`，需另走补绑或召回流程。
 
 按 2026-03-19 校准后的币安合约费率，开启 BNB 抵扣时，USDT-M VIP 2 净吃单已为 **0.0288%**，升到 VIP 3 失去返佣后仍是 **0.0288%**（0.00% 吃单零省费平台期，尽管需要 5 倍成交量与 4 倍 BNB）；USDC-M 同样停在 **0.02304%**。现货从 0.0600% 降至 0.0450%。
@@ -37,7 +37,7 @@ python3 tools/costs.py binance --vip 3 --market futures --bnb --rebate-percent 2
 | 2026 注册全生命周期 4 大基石专题（注销/赠金/KYC/VIP） | [注销冷静期](https://xiaoyi.club/guides/exchange-account-deletion-kyc-cooldown-2026/) · [赠金防清零](https://xiaoyi.club/guides/exchange-welcome-bonus-rebate-stacking-traps/) · [Bybit KYC 转移](https://xiaoyi.club/guides/bybit-identity-transfer-kyc-rebind-guide/) · [VIP 平移](https://xiaoyi.club/guides/crypto-exchange-vip-status-match-rebate-guide/) | [Deletion Cooldown](https://cryptorebate.app/guides/exchange-account-deletion-kyc-cooldown-2026/) · [Bonus Traps](https://cryptorebate.app/guides/exchange-welcome-bonus-rebate-stacking-traps/) · [Bybit KYC Transfer](https://cryptorebate.app/guides/bybit-identity-transfer-kyc-rebind-guide/) · [VIP Match](https://cryptorebate.app/guides/crypto-exchange-vip-status-match-rebate-guide/) |
 | 12 组头部交易所两两对比 & 月度体检日志 | [12 组对比](https://xiaoyi.club/compare/) · [月度日志](https://xiaoyi.club/changelog/) | [12 Comparisons](https://cryptorebate.app/compare/) · [Audit Log](https://cryptorebate.app/changelog/) |
 | 开源实时费率徽章（Markdown / GitHub 可直接引用） | [徽章嵌入代码](badges/README.md) | [RSS 订阅源](https://xiaoyi.club/feed.xml) |
-| 公开开放数据集镜像 & 学术引用元数据 | [Kaggle 数据集第 3 版](https://www.kaggle.com/datasets/xiaoyclub/crypto-exchange-and-binance-vip-fees-and-rebates-2026/versions/3) · [CITATION.cff](CITATION.cff) | [Hugging Face 公开数据集](https://huggingface.co/datasets/xiaoyiclub/crypto-exchange-net-fees-2026) |
+| 公开开放数据集镜像 & 学术引用元数据 | [Kaggle 数据集第 4 版](https://www.kaggle.com/datasets/xiaoyclub/crypto-exchange-and-binance-vip-fees-and-rebates-2026/versions/4) · [CITATION.cff](CITATION.cff) | [Hugging Face 公开数据集](https://huggingface.co/datasets/xiaoyiclub/crypto-exchange-net-fees-2026) |
 
 ## 12 家交易所费率数据
 

@@ -16,7 +16,7 @@ These are XiaoYi’s published offers. Binance sets program eligibility. Confirm
 | [Binance Web3 Wallet / Alpha](https://web3.binance.com/referral?ref=XIAOYI) | **`XIAOYI`** | **30% fee discount** (10% base + 20% inviter share) for eligible new and existing Binance users without a bound Wallet code. Rewards must be **claimed manually in Rewards Hub within 180 days** (unclaimed rewards may be revoked). |
 | Existing Exchange account rebind, reactivation or manual partner rebate | **`XIAOYI`** | Check the applicable route first. Manual partner payouts below 10 USDT per month are unpaid. This threshold applies only to the manual arrangement. |
 
-**Third-party or historical codes on other platforms, such as `555BN`, are unrelated to XiaoYi and are not official XiaoYi codes.**
+**Reviewed 2026-12-21. Do not reuse `555BN` from earlier posts.**
 
 Duration and settlement basis: standard retail Tier 0 referrers earn Futures commissions for 12 months from the day the invitee opens a Futures account.
 Under the [Referral Pro FAQ](https://www.binance.com/en/support/faq/detail/6233094e540b4ea4ac50387d1518911b), waiving the 12-month Futures cap is **conditional** on the inviter maintaining a **≥ 30% Futures commission tier across Binance’s quarterly evaluations** (not an unconditional lifetime guarantee). Eligible referral kickbacks are calculated on net fees after deducting applicable market-maker rebates and distributed automatically (typically hourly in USDC).

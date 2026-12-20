@@ -6,6 +6,8 @@
 
 摘要更新：2026-12-06。各来源实际核对日期见下方；沿用的 12 月 2 日资料保留原日期。
 
+2026-12-21 核对小亿入口。手填码为 **mexc-xiaoyi**，全小写，中间有 1 个半角连字符。[中文注册页](https://www.mexc.com/zh-MY/acquisition/custom-sign-up?shareCode=mexc-xiaoyi)和[国际注册页](https://www.mexc.com/acquisition/custom-sign-up?shareCode=mexc-xiaoyi)的 shareCode 与预填值均一致。小亿可能获得佣金。预填显示不能证明邀请关系、折扣资格或到账。
+
 ## 办理前核对
 
 - 未填邀请码的主账户，可在注册30天内检查自助补绑资格；子账户不支持。
