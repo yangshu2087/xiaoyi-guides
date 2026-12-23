@@ -15,7 +15,7 @@
 
 [Lighter 标准账户普通订单](https://docs.lighter.xyz/trading/trading-fees)费率为 0%，表中使用付费 Advanced 档的 0.004% 挂单和 0.028% 吃单。[MEXC 的 MX 合约抵扣](https://www.mexc.com/learn/article/how-to-use-mx-for-trading-fee-discounts/1)不适用于 API 订单。交易对和地区可能影响实际费率。
 
-从仓库根目录运行 `python3 tools/sync_datasets.py` 可重建 Kaggle 和 Hugging Face 的六份全球版文件。渠道层的 `signupUrl` 统一使用 `signupUrlGlobal`，币安分档 JSON 仅移除 `officialSignupUrlChina`。运行 `python3 datasets/kaggle/binance-vip3-fee-cliff-simulation.py` 可比较两层费率并复算合约费用。
+从仓库根目录运行 `python3 tools/sync_datasets.py` 可重建 Kaggle 和 Hugging Face 的六份脱敏 ML 镜像文件：自动剥离 `referralCode`、`signupUrl`、`signupUrlGlobal`、`signupPaused` 及币安顶层推广字段，并将镜像中 `binance-fee-tiers-2026` 的 `xiaoyi20RebatePct` 重命名为中性列名 `tierRebatePct`。运行 `python3 datasets/kaggle/binance-vip3-fee-cliff-simulation.py` 可比较两层费率并复算合约费用。
 
 ## 公开规则快照
 

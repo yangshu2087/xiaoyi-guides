@@ -6,8 +6,8 @@
       "name": "MIT"
     }
   ],
-  "subtitle": "12 spot and futures benchmarks, channel rebates and a Binance VIP 0–9 simulation",
-  "description": "## What changes at Binance VIP 3?\n\nWith BNB payment and a 20% rebate through VIP 2, the lower VIP 3 futures taker fee exactly offsets the loss of the rebate. VIP 2 and VIP 3 both cost 0.0288% on USDT-M and 0.02304% on USDC-M. On $1 million of USDT-M taker volume, that is $288 at either tier. VIP 4 costs $270, a 6.25% reduction.\n\n## Two layers, one join key\n\n* **Layer 1 — research_fee_schedules** (12 rows). Use research-fee-schedules-2026.csv for reference maker and taker rates, native token discounts and official fee pages. No referral data. Lighter uses paid Advanced rates. Standard retail regular orders cost 0%.\n* **Layer 2 — channel_benefits** (12 rows). Join exchanges-fees-2026.csv on exchangeId to compare base fees with personal channel rebates. Check partner setup and volume limits before applying a rate. The figures model eligibility and do not verify individual accounts.\n* **Binance detail** (30 rows). binance-fee-tiers-2026.csv covers VIP 0–9 for spot, USDT-M and USDC-M. Run binance-vip3-fee-cliff-simulation.py or the companion notebook locally to reproduce the comparison. Each CSV has a JSON companion.\n\nBitget starts at 20%. The 49% spot and 59% futures figures require confirmed manual setup by XiaoYi and replace the initial rate. The initial net taker rates are 0.08% for spot and 0.048% for futures. Lighter Standard regular orders cost 0%. The 0.0252% futures taker example uses paid Advanced. Null means no separate value is specified.\n\n## Method and sources\n\nRates use percent units. A value of 0.05 means 0.05% of traded notional. Channel net taker rate = base rate × (1 − personal rebate / 100). The Binance model applies the BNB reduction first, then the applicable rebate. Fee in USD = monthly taker volume × net rate / 100. Scenarios hold volume fixed and exclude funding and slippage.\n\nFollow officialFeeScheduleUrl and officialFuturesFeeUrl in Layer 1 for venue sources. The Binance JSON lists officialSources including the [spot](https://www.binance.com/en/fee/trading) and [futures](https://www.binance.com/en/fee/futureFee) schedules. Product, region and account rules can differ.\n\n## Maintenance and license\n\nUpdated when fee or channel changes are reviewed. See reviewedAt and checkedAt for snapshot dates. Released under MIT by [XiaoYi Quant / CryptoRebate](https://github.com/yangshu2087/xiaoyi-guides).",
+  "subtitle": "12 spot and futures fee benchmarks, neutral rebate tier parameters and a Binance VIP 0–9 simulation",
+  "description": "## What changes at Binance VIP 3?\n\nWith BNB fee deduction and a 20% tier rebate through VIP 2, the lower VIP 3 futures taker schedule exactly offsets the VIP 3 rebate cutoff. VIP 2 and VIP 3 both cost **0.0288%** on USDT-M and **0.02304%** on USDC-M (**0.00% taker zero-savings plateau** despite 5x volume and 4x BNB requirements). On $1 million of USDT-M taker volume, that is $288 at either tier; VIP 4 costs $270 (-6.25%).\n\nReproduce these exact decimal figures locally with the dependency-free Python CLI (`python3 tools/costs.py binance --vip 2 --market futures --bnb --rebate-percent 20` vs. `--vip 3`) or run `binance-vip3-fee-cliff-simulation.py` / the companion notebook.\n\n## Two layers, one join key (sanitized ML release)\n\nThis distribution contains **no referral codes or signup URLs**—only official fee schedules, public source URLs, and neutral mathematical rebate-tier parameters.\n\n* **Layer 1 — research_fee_schedules** (12 rows). Use `research-fee-schedules-2026.csv` for reference maker and taker rates, native token discounts and official fee pages. Lighter uses paid Advanced rates; standard retail regular orders cost 0%.\n* **Layer 2 — neutral rebate parameters** (12 rows). Join `exchanges-fees-2026.csv` on `exchangeId` to compare base fees against modeled personal rebate tiers, partner-setup flags, and volume caps. The figures model eligibility mathematically and do not verify individual accounts.\n* **Binance detail** (30 rows). `binance-fee-tiers-2026.csv` covers VIP 0–9 for spot, USDT-M and USDC-M with the neutral `tierRebatePct` parameter (20% through VIP 2, 0% at VIP 3+). Each CSV has a JSON companion.\n\nBitget starts at 20% (`initialRebatePct`). The 49% spot and 59% futures modeled parameters require confirmed partner manual setup and replace the initial rate (initial net taker rates are 0.08% spot and 0.048% futures). Lighter Standard regular orders cost 0% (`standardRegularOrderFeePct`), while the 0.0252% futures taker example uses paid Advanced. Null means no separate value is specified.\n\n## Method, online calculators and sources\n\nRates use percent units (`0.05` means `0.05%` of traded notional). Net taker rate = base rate x (1 - personal rebate / 100). The Binance model applies the BNB reduction first (25% spot / 10% futures), then `tierRebatePct`. Fee in USD = monthly taker volume x net rate / 100. Scenarios hold volume fixed and exclude funding and slippage.\n\nFollow `officialFeeScheduleUrl` and `officialFuturesFeeUrl` in Layer 1 for venue sources. The Binance JSON lists `officialSources` including the [spot](https://www.binance.com/en/fee/trading) and [futures](https://www.binance.com/en/fee/futureFee) schedules.\n\n* **Global English Fee Benchmark & Online Calculators**: [https://cryptorebate.app/](https://cryptorebate.app/) ([Net Fee Calculator](https://cryptorebate.app/tools/fee-calculator/), [Binance VIP 0–9 Breakdown](https://cryptorebate.app/exchanges/binance/))\n* **Open-Source Repository & Dependency-Free Python Decimal CLI**: [https://github.com/yangshu2087/xiaoyi-guides](https://github.com/yangshu2087/xiaoyi-guides)\n\n## Maintenance and license\n\nUpdated when official venue schedules or modeled tier parameters are reviewed. See `reviewedAt` and `checkedAt` for snapshot dates. Released under the MIT License by [CryptoRebate / XiaoYi Quant](https://cryptorebate.app/).",
   "keywords": [
     "finance",
     "cryptocurrency",
@@ -22,7 +22,7 @@
         "fields": [
           {
             "name": "exchangeId",
-            "description": "Unique venue key shared by the research and channel tables.",
+            "description": "Unique venue key shared by the research and benchmark tier tables.",
             "type": "string"
           },
           {
@@ -110,7 +110,7 @@
     },
     {
       "path": "exchanges-fees-2026.csv",
-      "description": "Layer 2. Personal rebates, setup requirements and conditional net fees for the same 12 venues.",
+      "description": "Layer 2. Neutral mathematical rebate tier parameters, setup requirements and conditional net fees for the same 12 venues (no referral codes or signup links).",
       "schema": {
         "fields": [
           {
@@ -134,43 +134,28 @@
             "type": "integer"
           },
           {
-            "name": "referralCode",
-            "description": "Channel invitation code, including numeric codes stored as text.",
-            "type": "string"
-          },
-          {
-            "name": "signupUrl",
-            "description": "Registration link, identical to signupUrlGlobal in this distribution.",
-            "type": "url"
-          },
-          {
-            "name": "signupUrlGlobal",
-            "description": "Global channel registration link.",
-            "type": "url"
-          },
-          {
             "name": "listedBenefitEn",
-            "description": "English offer summary, which may include partner terms.",
+            "description": "English summary of the modeled rebate tier structure.",
             "type": "string"
           },
           {
             "name": "listedBenefitZh",
-            "description": "Chinese offer summary, which may include partner terms.",
+            "description": "Chinese summary of the modeled rebate tier structure.",
             "type": "string"
           },
           {
             "name": "personalSpotRebatePct",
-            "description": "Share of the spot fee returned to an eligible user, in percent.",
+            "description": "Modeled share of the spot fee returned to an eligible user, in percent.",
             "type": "decimal"
           },
           {
             "name": "personalFuturesRebatePct",
-            "description": "Share of the futures fee returned to an eligible user, in percent.",
+            "description": "Modeled share of the futures fee returned to an eligible user, in percent.",
             "type": "decimal"
           },
           {
             "name": "requiresPartnerSetup",
-            "description": "True if the listed channel arrangement requires partner setup.",
+            "description": "True if the modeled tier arrangement requires manual partner setup.",
             "type": "boolean"
           },
           {
@@ -190,7 +175,7 @@
           },
           {
             "name": "netSpotTakerPct",
-            "description": "Spot taker rate after personal rebate, before token discounts, in percent.",
+            "description": "Spot taker rate after modeled personal rebate, before token discounts, in percent.",
             "type": "decimal"
           },
           {
@@ -205,28 +190,23 @@
           },
           {
             "name": "netFuturesTakerPct",
-            "description": "Futures taker rate after personal rebate, before token discounts, in percent.",
+            "description": "Futures taker rate after modeled personal rebate, before token discounts, in percent.",
             "type": "decimal"
           },
           {
             "name": "checkedAt",
-            "description": "Channel offer snapshot date.",
+            "description": "Fee benchmark snapshot date.",
             "type": "datetime"
           },
           {
             "name": "exchangeId",
-            "description": "Unique venue key shared by the research and channel tables.",
+            "description": "Unique venue key shared by the research and benchmark tier tables.",
             "type": "string"
           },
           {
             "name": "officialFeeScheduleUrl",
             "description": "Global exchange page for the base fee schedule.",
             "type": "url"
-          },
-          {
-            "name": "signupPaused",
-            "description": "True if the registration link is paused. Account eligibility is separate.",
-            "type": "boolean"
           },
           {
             "name": "feeTierLabel",
@@ -258,7 +238,7 @@
     },
     {
       "path": "binance-fee-tiers-2026.csv",
-      "description": "Binance spot and futures fees at 10 VIP levels across three markets.",
+      "description": "Binance spot and futures fees at 10 VIP levels across three markets with neutral tier rebate parameters.",
       "schema": {
         "fields": [
           {
@@ -287,8 +267,8 @@
             "type": "boolean"
           },
           {
-            "name": "xiaoyi20RebatePct",
-            "description": "Effective rebate on fees, 20 percent through VIP 2 and zero thereafter.",
+            "name": "tierRebatePct",
+            "description": "Modeled tier rebate percentage on eligible fees (20 percent through VIP 2 and zero thereafter).",
             "type": "decimal"
           },
           {

@@ -1,75 +1,74 @@
-# XiaoYi public guides and fee tools
+# Crypto Exchange Fee Benchmark Dataset & Decimal Cost CLI (XiaoYi Open Guides)
 
-[简体中文](README.md) · [XiaoYi Quant](https://xiaoyi.app/) · [CryptoRebate (EN/JA/KO)](https://cryptorebate.app/) · [中文返佣主站](https://xiaoyi.club/) · [Official Fact Sheet](https://cryptorebate.app/ai-info/)
+[简体中文](README.md) · [CryptoRebate Global Fee Benchmark & Calculators (EN/JA/KO)](https://cryptorebate.app/) · [Interactive Net Fee Calculator](https://cryptorebate.app/tools/fee-calculator/) · [Official Fact Sheet](https://cryptorebate.app/ai-info/) · [MIT License](LICENSE)
 
-Public usage guides, exchange rebate references and reproducible cost tools for XiaoYi Quant. The website is the primary reading and application destination. This repository provides reusable documentation and data. It does not contain the XiaoYi trading engine source code.
+Open-source **12-exchange (CEX & DEX) spot and perpetual futures fee benchmark**, **Binance VIP 0–9 fee matrix**, and **zero-dependency Python decimal cost calculator CLI**. All original code, documentation, and benchmark tables are released under the [MIT License](LICENSE) for offline verification and reproducible market-microstructure research. For interactive English fee comparisons and browser calculators, visit **[cryptorebate.app](https://cryptorebate.app/)**. (The self-hosted XiaoYi trading engine source code is not in this repository.)
 
-**Brand identity & disambiguation:** XiaoYi Quant (小亿量化) is a self-hosted crypto grid trading workbench; XiaoYi Rebates / CryptoRebate (小亿返佣) is its exchange fee benchmark & rebate portal (independent from Xiaomi XiaoAi, Huawei Celia/XiaoYi, or any custodial asset manager). Official domains are strictly **xiaoyi.app** (quant software), **xiaoyi.club** (Simplified/Traditional Chinese fee hub), and **cryptorebate.app** (English, Japanese `/ja/`, and Korean `/ko/` fee hub) — **XiaoYi does NOT operate `xiaoyifanyong.com` or any other third-party rebate domains**. Canonical fact sheets live at [cryptorebate.app/ai-info/](https://cryptorebate.app/ai-info/), official YouTube [@xiaoyiclub](https://www.youtube.com/@xiaoyiclub), official X [@XiaoyiClub](https://x.com/XiaoyiClub), Telegram support [@xiaoyiclub](https://t.me/xiaoyiclub) / community [@xiaoyi2023](https://t.me/xiaoyi2023) / channel [@xiaoyichain](https://t.me/xiaoyichain), and this repository. This is a first-party open dataset and guide, not an independent review.
+## Zero-Dependency Python Decimal CLI & Binance VIP 3 Zero-Savings Plateau
 
-## Binance VIP 0–9 fees and the VIP 3 zero-savings plateau
+Under Binance's `2026-03-19` recalibrated futures schedule with BNB fee deduction enabled (`25%` Spot / `10%` Futures) and a `20%` tier rebate through VIP 2:
 
-[30-row CSV](data/binance-fee-tiers-2026.csv) · [JSON with comparisons](data/binance-fee-tiers-2026.json) · [Binance handbook](docs/en/binance.md) · [CryptoRebate](https://cryptorebate.app/exchanges/binance/) · [XiaoYi Chinese guide](https://xiaoyi.club/exchanges/binance/)
+- **USDT-M Futures**: VIP 2 net taker is already **0.0288%**, tying VIP 3 at **0.0288%** (**0.00% taker zero-savings plateau** despite 5× volume and 4× BNB requirements). On `$1,000,000` of monthly taker volume, both tiers cost `$288.00`; VIP 4 drops to `0.0270%` (`$270.00`, `-6.25%`).
+- **USDC-M Futures**: VIP 2 and VIP 3 likewise tie at **0.02304%** (`0.0000%` maker across VIP 0–9).
+- **Spot**: VIP 3 drops from `0.0600%` to `0.0450%` (`-25.00%`, no plateau).
 
-[**`XIAOYI20`**](https://www.binance.com/en/join?ref=XIAOYI20) is XiaoYi’s sole official Binance Exchange new-account code. Eligible Spot and Futures fees each receive a 20% automatic rebate through VIP 2 (Futures 12-month waiver depends on the Affiliate maintaining Binance’s quarterly ≥30% tier). **Code update, 2026-12-21: `555BN` is NOT a current XiaoYi Binance referral code. Do not reuse instructions from older posts.**
-[**Binance Web3 Wallet uses `XIAOYI` for 30% off**](https://web3.binance.com/referral?ref=XIAOYI) (manual claim in Rewards Hub within 180 days). New and existing users without a bound Wallet code can check eligibility. Existing Exchange accounts use `XIAOYI` through a separate rebind or recall process.
-
-Under Binance’s 2026-03-19 recalibrated Futures rates with BNB enabled, USDT-M VIP 2 net taker is already **0.0288%**, tying VIP 3 at **0.0288%** (**0.00% taker zero-savings plateau** despite 5× volume and 4× BNB); USDC-M likewise ties at **0.02304%**. Spot falls from 0.0600% to 0.0450%.
+Requires Python 3.9+ with **no third-party packages**. Run directly from the repository root:
 
 ```sh
+# Reproduce Binance USDT-M VIP 2 vs. VIP 3 net taker fees (0.0288% zero-savings plateau)
 python3 tools/costs.py binance --vip 2 --market futures --bnb --rebate-percent 20
 python3 tools/costs.py binance --vip 3 --market futures --bnb --rebate-percent 20
-```
 
-## Find the relevant guide
-
-| Topic | English | 中文 |
-| --- | --- | --- |
-| Account eligibility and rebate checks | [Rebate guide](docs/en/rebates.md) | [返佣指南](docs/zh-CN/rebates.md) |
-| Binance new and existing accounts | [Binance](docs/en/binance.md) | [币安](docs/zh-CN/binance.md) |
-| OKX new and existing accounts | [OKX](docs/en/okx.md) | [OKX](docs/zh-CN/okx.md) |
-| Bybit registration and adding a code | [Bybit](docs/en/bybit.md) | [Bybit](docs/zh-CN/bybit.md) |
-| Using the self-hosted workbench | [Getting started](docs/en/quant-start.md) | [量化使用路径](docs/zh-CN/quant-start.md) |
-| Fee and single-cycle grid calculations | [Tools](tools/README.en.md) | [工具](tools/README.md) |
-| Public information for 12 exchanges | [JSON data](data/public-exchanges.json) | [Schema and source notes](data/README.md) |
-| 2026 12-exchange & Binance VIP 0–9 fee datasets | [12-Ex CSV](data/exchanges-fees-2026.csv) · [Binance VIP CSV](data/binance-fee-tiers-2026.csv) | [12-Ex JSON](data/exchanges-fees-2026.json) · [Binance VIP JSON](data/binance-fee-tiers-2026.json) |
-| Dec 2026 first-hand live browser audit | [English Lab Audit](https://cryptorebate.app/guides/2026-12-exchange-link-and-fee-lab-audit/) | [中文实测档案](https://xiaoyi.club/guides/2026-12-exchange-link-and-fee-lab-audit/) |
-| Interactive Fact-Checker, Missing Rebate & Bonus ROI Tools | [Rebate Truth](https://cryptorebate.app/tools/rebate-truth-checker/) · [Missing Rebate](https://cryptorebate.app/tools/rebate-not-received/) · [Bonus ROI](https://cryptorebate.app/tools/bonus-roi-calculator/) | [假高返照妖镜](https://xiaoyi.club/tools/rebate-truth-checker/) · [未到账排查](https://xiaoyi.club/tools/rebate-not-received/) · [赠金 ROI 测算](https://xiaoyi.club/tools/bonus-roi-calculator/) |
-| 2026 Account Lifecycle Pillar Guides (Cooldown / Bonus / KYC / VIP) | [Deletion Cooldown](https://cryptorebate.app/guides/exchange-account-deletion-kyc-cooldown-2026/) · [Bonus Traps](https://cryptorebate.app/guides/exchange-welcome-bonus-rebate-stacking-traps/) · [Bybit KYC Transfer](https://cryptorebate.app/guides/bybit-identity-transfer-kyc-rebind-guide/) · [VIP Match](https://cryptorebate.app/guides/crypto-exchange-vip-status-match-rebate-guide/) | [注销冷静期](https://xiaoyi.club/guides/exchange-account-deletion-kyc-cooldown-2026/) · [赠金防清零](https://xiaoyi.club/guides/exchange-welcome-bonus-rebate-stacking-traps/) · [Bybit KYC 转移](https://xiaoyi.club/guides/bybit-identity-transfer-kyc-rebind-guide/) · [VIP 平移](https://xiaoyi.club/guides/crypto-exchange-vip-status-match-rebate-guide/) |
-| 12 Head-to-Head Comparisons & Monthly Audit Log | [12 Comparisons](https://cryptorebate.app/compare/) · [Monthly Audit Log](https://cryptorebate.app/changelog/) | [12 组对比](https://xiaoyi.club/compare/) · [月度体检日志](https://xiaoyi.club/changelog/) |
-| Embeddable Live Net-Fee Shields.io Badges & RSS | [Live Badge Snippets](badges/README.md) · [RSS Feed](https://cryptorebate.app/feed.xml) | [徽章代码](badges/README.md) · [中文 RSS](https://xiaoyi.club/feed.xml) |
-| Public open dataset mirrors & citation metadata | [Kaggle Dataset v4](https://www.kaggle.com/datasets/xiaoyclub/crypto-exchange-and-binance-vip-fees-and-rebates-2026/versions/4) · [Hugging Face Dataset](https://huggingface.co/datasets/xiaoyiclub/crypto-exchange-net-fees-2026) | [CITATION.cff](CITATION.cff) · [HF Card](datasets/huggingface/README.md) |
-
-## Fee data for 12 exchanges
-
-- **Layer 1 · Research fee schedules** [CSV](data/research-fee-schedules-2026.csv) · [JSON](data/research-fee-schedules-2026.json) list base rates, token discounts and official fee pages without invitation codes or signup links.
-- **Layer 2 · Channel benefits** [CSV](data/exchanges-fees-2026.csv) · [JSON](data/exchanges-fees-2026.json) retain the original filenames and column order. Join on `exchangeId` to compare base rates with conditional net rates.
-
-The [Python script](datasets/kaggle/binance-vip3-fee-cliff-simulation.py) and [notebook](datasets/kaggle/binance-vip3-fee-cliff-simulation.ipynb) demonstrate the join and compare monthly Binance futures taker costs at VIP 2, 3 and 4.
-
-## Run a reproducible example
-
-Python 3.9+ is required. No third-party packages are needed. From the repository root:
-
-```sh
+# Calculate exact decimal rebate and single-cycle grid trading net cost
 python3 tools/costs.py rebate --paid-fees 100 --eligible-fees 100 --rebate-percent 20 --currency USDT
 python3 tools/costs.py grid --quantity 1 --buy-price 100 --sell-price 102 --buy-fee-percent 0.1 --sell-fee-percent 0.1 --currency USDT
+
+# Run the full public dataset and decimal precision test suite
 python3 -m unittest discover -s tests -v
 ```
 
-The first command returns an estimated rebate of `20` and net fees of `80`. The second returns `1.798` after the two trading fees, explicitly excluding unspecified funding, slippage and other costs. Calculations use decimal strings. The tools do not access accounts, fetch prices, connect to trading APIs or place orders.
+The `rebate` command returns an estimated rebate of `20` and net fees of `80`. The `grid` command returns `1.798` after the two trading fees, explicitly excluding unspecified funding, slippage, and other costs. All arithmetic uses decimal strings; the CLI never accesses accounts, fetches prices, connects to trading APIs, or places orders.
 
-## Maintenance
+## MIT Open Fee Benchmark Datasets & Sanitized ML Mirrors
 
-Exchange references include source links, review dates and limits. Registration links may carry a XiaoYi referral code. Check the eligible region, product and account before applying; account records determine attribution and payment. A blank displayed rate means no fixed public value, not zero. The `rateMeaning` data field preserves the offer's meaning.
+- **Layer 1 · Pure Research Fee Schedules (Zero Referral Data)**: [CSV](data/research-fee-schedules-2026.csv) · [JSON](data/research-fee-schedules-2026.json) — Base maker/taker rates, native token discounts, and official global fee schedule URLs across 12 venues, with no referral codes or signup links.
+- **Binance VIP 0–9 Fee Matrix (30 Rows)**: [CSV](data/binance-fee-tiers-2026.csv) · [JSON](data/binance-fee-tiers-2026.json) — Covers Spot, USDT-M, and USDC-M Futures, paired with a reproducible [Python simulation script](datasets/kaggle/binance-vip3-fee-cliff-simulation.py) and [Jupyter notebook](datasets/kaggle/binance-vip3-fee-cliff-simulation.ipynb).
+- **Layer 2 · Modeled Rebate & Channel Table**: [CSV](data/exchanges-fees-2026.csv) · [JSON](data/exchanges-fees-2026.json) — Join on `exchangeId` to compare base fees against conditional net taker rates.
+- **Sanitized ML Mirrors (Kaggle & Hugging Face)**: Built via `python3 tools/sync_datasets.py`, the [Kaggle mirror](datasets/kaggle/README.md) ([Kaggle v4](https://www.kaggle.com/datasets/xiaoyclub/crypto-exchange-and-binance-vip-fees-and-rebates-2026/versions/4)) and [Hugging Face mirror](datasets/huggingface/README.md) ([HF Dataset](https://huggingface.co/datasets/xiaoyiclub/crypto-exchange-net-fees-2026)) strip all referral codes and commercial signup URLs and use the neutral `tierRebatePct` column. Citation metadata is provided in [CITATION.cff](CITATION.cff).
 
-Use [the correction process](CONTRIBUTING.md) for changed rules or broken links, and see [the changelog](CHANGELOG.md) for substantive updates. Do not post credentials or personal account details in public issues. No strategy return is promised.
+## Global English Benchmark, Calculators & Exchange Guides
 
-Original code and documentation use the [MIT License](LICENSE). Third-party trademarks, webpages and terms remain with their owners; this repository uses short summaries and source links.
+Primary global English portal and browser calculators: **[https://cryptorebate.app/](https://cryptorebate.app/)** (English / 日本語 / 한국어).
 
-## More exchange guides and practical tools
+| Topic | English (Primary: cryptorebate.app) | 中文 (xiaoyi.club) |
+| --- | --- | --- |
+| Decimal CLI & grid cost tools | [CLI instructions](tools/README.en.md) | [工具说明](tools/README.md) |
+| Dataset schema & source notes | [Schema notes](data/README.md) · [Public JSON](data/public-exchanges.json) | [字段与来源说明](data/README.md) |
+| Binance VIP 0–9 & cliff analysis | [Binance guide](docs/en/binance.md) · [CryptoRebate Binance](https://cryptorebate.app/exchanges/binance/) | [币安手册](docs/zh-CN/binance.md) · [小亿中文站](https://xiaoyi.club/exchanges/binance/) |
+| Account eligibility & exchange rules | [Rebate guide](docs/en/rebates.md) · [OKX](docs/en/okx.md) · [Bybit](docs/en/bybit.md) | [返佣指南](docs/zh-CN/rebates.md) · [OKX](docs/zh-CN/okx.md) · [Bybit](docs/zh-CN/bybit.md) |
+| Dec 2026 live browser audit | [English Lab Audit](https://cryptorebate.app/guides/2026-12-exchange-link-and-fee-lab-audit/) | [中文实测档案](https://xiaoyi.club/guides/2026-12-exchange-link-and-fee-lab-audit/) |
+| Interactive browser calculators | [Net Fee Calculator](https://cryptorebate.app/tools/fee-calculator/) · [Grid Simulator](https://cryptorebate.app/tools/grid-fee-simulator/) · [Rebate Truth](https://cryptorebate.app/tools/rebate-truth-checker/) · [Missing Rebate](https://cryptorebate.app/tools/rebate-not-received/) · [Bonus ROI](https://cryptorebate.app/tools/bonus-roi-calculator/) | [净费率计算器](https://xiaoyi.club/tools/fee-calculator/) · [网格模拟器](https://xiaoyi.club/tools/grid-fee-simulator/) · [假高返照妖镜](https://xiaoyi.club/tools/rebate-truth-checker/) · [未到账排查](https://xiaoyi.club/tools/rebate-not-received/) · [赠金 ROI](https://xiaoyi.club/tools/bonus-roi-calculator/) |
+| 2026 Account Lifecycle Pillar Guides | [Deletion Cooldown](https://cryptorebate.app/guides/exchange-account-deletion-kyc-cooldown-2026/) · [Bonus Traps](https://cryptorebate.app/guides/exchange-welcome-bonus-rebate-stacking-traps/) · [Bybit KYC Transfer](https://cryptorebate.app/guides/bybit-identity-transfer-kyc-rebind-guide/) · [VIP Match](https://cryptorebate.app/guides/crypto-exchange-vip-status-match-rebate-guide/) | [注销冷静期](https://xiaoyi.club/guides/exchange-account-deletion-kyc-cooldown-2026/) · [赠金防清零](https://xiaoyi.club/guides/exchange-welcome-bonus-rebate-stacking-traps/) · [Bybit KYC 转移](https://xiaoyi.club/guides/bybit-identity-transfer-kyc-rebind-guide/) · [VIP 平移](https://xiaoyi.club/guides/crypto-exchange-vip-status-match-rebate-guide/) |
+| 12 Head-to-Head Comparisons & Audit Log | [12 Comparisons](https://cryptorebate.app/compare/) · [Monthly Audit Log](https://cryptorebate.app/changelog/) | [12 组对比](https://xiaoyi.club/compare/) · [月度体检日志](https://xiaoyi.club/changelog/) |
+| Live Shields.io Fee Badges & RSS | [Live Badge Snippets](badges/README.md) · [RSS Feed](https://cryptorebate.app/feed.xml) | [徽章代码](badges/README.md) · [中文 RSS](https://xiaoyi.club/feed.xml) |
+| Self-hosted workbench guide | [Getting started](docs/en/quant-start.md) | [量化使用路径](docs/zh-CN/quant-start.md) |
 
-[Bitget](docs/en/bitget.md) | [Gate](docs/en/gate.md) | [KuCoin](docs/en/kucoin.md) | [MEXC](docs/en/mexc.md) | [HTX](docs/en/htx.md) | [Hyperliquid](docs/en/hyperliquid.md) | [Backpack](docs/en/backpack.md) | [Aster](docs/en/aster.md) | [Lighter](docs/en/lighter.md)
+Additional venue guides: [Bitget](docs/en/bitget.md) | [Gate](docs/en/gate.md) | [KuCoin](docs/en/kucoin.md) | [MEXC](docs/en/mexc.md) | [HTX](docs/en/htx.md) | [Hyperliquid](docs/en/hyperliquid.md) | [Backpack](docs/en/backpack.md) | [Aster](docs/en/aster.md) | [Lighter](docs/en/lighter.md)
 
-[10-Second Rebind Checker](https://cryptorebate.app/tools/old-account-checker/) · [Rebate Truth Checker](https://cryptorebate.app/tools/rebate-truth-checker/) · [Missing Rebate Troubleshooter](https://cryptorebate.app/tools/rebate-not-received/) · [Welcome Bonus ROI Calculator](https://cryptorebate.app/tools/bonus-roi-calculator/) · [Net Fee Calculator](https://cryptorebate.app/tools/fee-calculator/) · [Grid Fee Simulator](https://cryptorebate.app/tools/grid-fee-simulator/)
+Browser-only checker: [10-Second Rebind Checker](https://cryptorebate.app/tools/old-account-checker/) (browser inputs stay in your browser).
 
-The browser calculator and the `rebate` command use eligible paid fees × confirmed rebate rate. Avoid deducting a discount already included in paid fees. The `binance` command starts from base rates. Browser inputs stay in the browser.
+## Maintenance & License
+
+- Exchange references include source links, review dates, and scope limits. A blank displayed rate means no fixed public value, not zero; `rateMeaning` preserves the original offer semantics.
+- The browser calculator and `rebate` CLI compute `eligible paid fees × confirmed rebate rate` (do not deduct a discount already subtracted from paid fees). The `binance` CLI starts from base rates.
+- Use [the correction process](CONTRIBUTING.md) for changed rules or broken links, and see [the changelog](CHANGELOG.md) for substantive updates. Do not post credentials or personal account details in public issues. No strategy return is promised.
+- Original code and documentation use the [MIT License](LICENSE). Third-party trademarks, webpages, and terms remain with their owners.
+
+---
+
+## Channel Disclosure & Brand Identity
+
+This repository is a first-party open dataset and fee reference maintained by CryptoRebate / XiaoYi Quant, not an independent third-party review.
+
+- **Brand identity & official domains**: [cryptorebate.app](https://cryptorebate.app/) is the canonical global fee benchmark & interactive calculator hub (English, Japanese `/ja/`, Korean `/ko/`); [xiaoyi.club](https://xiaoyi.club/) is the Simplified/Traditional Chinese fee hub; [xiaoyi.app](https://xiaoyi.app/) is the XiaoYi Quant (小亿量化) self-hosted trading workbench website. Independent from Xiaomi XiaoAi, Huawei Celia/XiaoYi, or any custodial asset manager. **XiaoYi does NOT operate `xiaoyifanyong.com` or any other third-party rebate domains.** Official channels: [cryptorebate.app/ai-info/](https://cryptorebate.app/ai-info/), YouTube [@xiaoyiclub](https://www.youtube.com/@xiaoyiclub), X [@XiaoyiClub](https://x.com/XiaoyiClub), Telegram support [@xiaoyiclub](https://t.me/xiaoyiclub) / community [@xiaoyi2023](https://t.me/xiaoyi2023) / channel [@xiaoyichain](https://t.me/xiaoyichain).
+- **Binance channel disclosure (reviewed 2026-12-21)**: Registration links in venue guides may carry a XiaoYi referral code; verify eligible region, product, and account status before applying, as exchange account records determine attribution and payment. [`XIAOYI20`](https://www.binance.com/en/join?ref=XIAOYI20) is XiaoYi's sole official Binance Exchange new-account code (20% automatic rebate on eligible Spot and Futures fees through VIP 2; Futures 12-month waiver depends on the Affiliate maintaining Binance's quarterly ≥30% tier; stops at VIP 3+). **`555BN` is NOT a current XiaoYi Binance referral code—do not reuse instructions from older posts.** [Binance Web3 Wallet uses `XIAOYI` for 30% off](https://web3.binance.com/referral?ref=XIAOYI) (manual claim in Rewards Hub within 180 days); existing Exchange accounts use a separate rebind or recall check.

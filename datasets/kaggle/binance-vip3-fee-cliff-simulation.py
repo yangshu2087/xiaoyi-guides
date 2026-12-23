@@ -18,7 +18,7 @@ rates = {}
 for row in read_rows("binance-fee-tiers-2026.csv"):
     if row["market"] == "spot":
         continue
-    factor = (1 - Decimal(row["bnbDiscountPct"]) / 100) * (1 - Decimal(row["xiaoyi20RebatePct"]) / 100)
+    factor = (1 - Decimal(row["bnbDiscountPct"]) / 100) * (1 - Decimal(row["tierRebatePct"]) / 100)
     maker = Decimal(row["baseMakerPct"]) * factor
     taker = Decimal(row["baseTakerPct"]) * factor
     rates.setdefault(row["market"], {})[int(row["vipLevel"])] = (maker, taker)

@@ -7,6 +7,12 @@ import unittest
 
 from tools.costs import binance
 from tools.generate_binance_fees import dataset
+from tools.sync_datasets import (
+    STRIPPED_BINANCE_METADATA,
+    STRIPPED_EXCHANGE_FIELDS,
+    sanitize_binance_snapshot,
+    sanitize_channel_snapshot,
+)
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -29,6 +35,55 @@ CHANNEL_COLUMNS = (
     "checkedAt,exchangeId,officialFeeScheduleUrl,signupPaused,feeTierLabel,initialRebatePct,"
     "initialNetSpotTakerPct,initialNetFuturesTakerPct,standardRegularOrderFeePct"
 ).split(",")
+ML_CHANNEL_COLUMNS = [col for col in CHANNEL_COLUMNS if col not in STRIPPED_EXCHANGE_FIELDS]
+ML_BINANCE_COLUMNS = (
+    "vipLevel,tierLabel,market,bnbDiscountPct,referralEligible,tierRebatePct,"
+    "baseMakerPct,baseTakerPct,bnbMakerPct,bnbTakerPct,netNoBnbMakerPct,netNoBnbTakerPct,"
+    "netBnbRebateMakerPct,netBnbRebateTakerPct,vsVip2NetTakerDeltaPct,rebateCliffWarning"
+).split(",")
+ML_FORBIDDEN_KEYS = frozenset({
+    *STRIPPED_EXCHANGE_FIELDS,
+    *STRIPPED_BINANCE_METADATA,
+    "xiaoyi20RebatePct",
+})
+ML_FORBIDDEN_DATA_TERMS = (
+    *MIRRORS,
+    "xiaoyi20rebatepct",
+    "referralcode",
+    "signupurl",
+    "signupurlglobal",
+    "signuppaused",
+    "officialreferralcode",
+    "web3walletreferral",
+    "xiaoyi20",
+    "xiaoyi33",
+    "xiaoyi60",
+    "xiaoyiyi",
+    "mexc-xiaoyi",
+    "xiaoyiclub",
+    "431284",
+    "ref=",
+    "/join/",
+    "/share/",
+    "sharecode=",
+    "invite_code=",
+    "referral=",
+    "vipcode=",
+    "partner.bybit.com",
+    "kucoin.com/r/",
+    "web3.binance.com/referral",
+    "555bn",
+)
+
+
+def iter_json_keys(obj):
+    if isinstance(obj, dict):
+        for key, value in obj.items():
+            yield key
+            yield from iter_json_keys(value)
+    elif isinstance(obj, list):
+        for item in obj:
+            yield from iter_json_keys(item)
 
 
 def load_json(path):
@@ -152,22 +207,78 @@ class FeeLayerTests(unittest.TestCase):
                 self.assertEqual(row[field], self.by_id[row["id"]][field])
 
     def test_global_packages(self):
-        tiers = load_json(DATA / f"{TIERS}.json")
-        del tiers["officialSignupUrlChina"]
-        for row in self.channel["exchanges"]:
-            row["signupUrl"] = row["signupUrlGlobal"]
+        tiers = sanitize_binance_snapshot(load_json(DATA / f"{TIERS}.json"))
+        channel = sanitize_channel_snapshot(self.channel)
         for folder in (KAGGLE, ROOT / "datasets/huggingface"):
             with self.subTest(package=folder.name):
-                for name in (f"{RESEARCH}.csv", f"{RESEARCH}.json", f"{TIERS}.csv"):
+                for name in (f"{RESEARCH}.csv", f"{RESEARCH}.json"):
                     self.assertEqual((folder / name).read_bytes(), (DATA / name).read_bytes())
                 self.assertEqual(load_json(folder / f"{TIERS}.json"), tiers)
-                self.assertEqual(load_json(folder / f"{CHANNEL}.json"), self.channel)
-                self.assert_csv_matches(folder / f"{CHANNEL}.csv", CHANNEL_COLUMNS, self.channel["exchanges"])
+                self.assertEqual(load_json(folder / f"{CHANNEL}.json"), channel)
+                self.assert_csv_matches(folder / f"{CHANNEL}.csv", ML_CHANNEL_COLUMNS, channel["exchanges"])
+                with (folder / f"{TIERS}.csv").open(encoding="utf-8", newline="") as handle:
+                    reader = csv.DictReader(handle)
+                    self.assertEqual(reader.fieldnames, ML_BINANCE_COLUMNS)
+                    actual_tiers = list(reader)
+                expected_tiers = [
+                    {k: json.dumps(v) if not isinstance(v, str) else v for k, v in row.items()}
+                    for row in tiers["rows"]
+                ]
+                self.assertEqual(actual_tiers, expected_tiers)
                 for path in folder.rglob("*"):
                     if path.is_file():
                         content = path.read_bytes().lower()
                         for term in (*MIRRORS, "basetakerpercent", "nettakerpercent"):
                             self.assertNotIn(term.encode(), content, str(path))
+
+    def test_ml_mirrors_sanitized_no_promotional_leaks(self):
+        data_stems = (RESEARCH, CHANNEL, TIERS)
+        for folder in (KAGGLE, ROOT / "datasets/huggingface"):
+            for csv_path in sorted(folder.glob("*.csv")):
+                with self.subTest(file=str(csv_path.relative_to(ROOT))):
+                    with csv_path.open(encoding="utf-8", newline="") as handle:
+                        fieldnames = next(csv.reader(handle))
+                    for col in fieldnames:
+                        self.assertNotIn(col, ML_FORBIDDEN_KEYS)
+                        col_low = col.lower()
+                        for banned in ("xiaoyi", "signup", "referralcode"):
+                            self.assertNotIn(banned, col_low)
+                    raw_low = csv_path.read_text(encoding="utf-8").lower()
+                    for term in ML_FORBIDDEN_DATA_TERMS:
+                        self.assertNotIn(term, raw_low, f"{term!r} leaked into {csv_path}")
+
+            for stem in data_stems:
+                json_path = folder / f"{stem}.json"
+                with self.subTest(file=str(json_path.relative_to(ROOT))):
+                    payload = load_json(json_path)
+                    for key in iter_json_keys(payload):
+                        self.assertNotIn(key, ML_FORBIDDEN_KEYS)
+                        key_low = key.lower()
+                        for banned in ("xiaoyi", "signupurl", "referralcode"):
+                            self.assertNotIn(banned, key_low)
+                    raw_low = json_path.read_text(encoding="utf-8").lower()
+                    for term in ML_FORBIDDEN_DATA_TERMS:
+                        self.assertNotIn(term, raw_low, f"{term!r} leaked into {json_path}")
+
+            readme_path = folder / "README.md"
+            with self.subTest(file=str(readme_path.relative_to(ROOT))):
+                readme_text = readme_path.read_text(encoding="utf-8")
+                self.assertIn("https://cryptorebate.app/", readme_text)
+                self.assertIn("tierRebatePct", readme_text)
+                self.assertIn("tools/costs.py binance --vip 2", readme_text)
+                readme_low = readme_text.lower()
+                for term in (*MIRRORS, "xiaoyi20rebatepct", "xiaoyi20", "555bn", "ref=",
+                             "/join/", "/share/", "sharecode=", "invite_code=", "referral=",
+                             "xiaoyi.app/rebate/"):
+                    self.assertNotIn(term, readme_low, f"{term!r} leaked into {readme_path}")
+
+        metadata_text = (KAGGLE / "dataset-metadata.json").read_text(encoding="utf-8")
+        self.assertIn("https://cryptorebate.app/", metadata_text)
+        self.assertIn("tierRebatePct", metadata_text)
+        metadata_low = metadata_text.lower()
+        for term in (*MIRRORS, "xiaoyi20rebatepct", "referralcode", "signupurl", "signuppaused",
+                     "xiaoyi20", "555bn", "ref=", "/join/", "/share/", "xiaoyi.app/rebate/"):
+            self.assertNotIn(term, metadata_low, f"{term!r} leaked into dataset-metadata.json")
 
     def test_kaggle_metadata(self):
         metadata = load_json(KAGGLE / "dataset-metadata.json")
@@ -412,6 +523,19 @@ class BinancePublicDataTests(unittest.TestCase):
                     "https://xiaoyi.club/exchanges/binance/", "https://cryptorebate.app/exchanges/binance/",
                 ):
                     self.assertIn(fragment, content)
+                above_fold = "\n".join(content.splitlines()[:25])
+                self.assertIn("0.0288%", above_fold)
+                self.assertIn("tools/costs.py binance --vip 2", above_fold)
+                self.assertIn("MIT", above_fold)
+                for promo in ("join?ref=", "bsmkweb.net", "referral?ref=", "XIAOYI20", "555BN"):
+                    self.assertNotIn(promo, above_fold, f"{promo!r} must not appear above the fold in {filename}")
+
+        en_readme = (ROOT / "README.en.md").read_text(encoding="utf-8")
+        self.assertLess(
+            en_readme.index("https://cryptorebate.app/"),
+            en_readme.index("https://xiaoyi.app/"),
+            "README.en.md must prioritize https://cryptorebate.app/ over https://xiaoyi.app/",
+        )
 
     def test_english_docs_canonical_cryptorebate_links(self):
         en_dir = ROOT / "docs" / "en"

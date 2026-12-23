@@ -1,4 +1,4 @@
-"""Build both global distribution packages from the public data snapshots."""
+"""Build sanitized ML distribution packages (Kaggle & Hugging Face) from public snapshots."""
 
 import csv
 import json
@@ -9,18 +9,61 @@ from shutil import copyfile
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 
+STRIPPED_EXCHANGE_FIELDS = (
+    "referralCode",
+    "signupUrl",
+    "signupUrlGlobal",
+    "signupPaused",
+)
+
+STRIPPED_BINANCE_METADATA = (
+    "officialReferralCode",
+    "officialSignupUrlChina",
+    "officialSignupUrlGlobal",
+    "web3WalletReferralCode",
+    "web3WalletReferralUrl",
+    "web3WalletDiscountPct",
+    "brandDisambiguation",
+)
+
+
+def sanitize_channel_snapshot(raw_channel):
+    """Strip promotional referral codes and signup links, keeping Layer 1 fees and neutral rebate parameters."""
+    cleaned_rows = [
+        {k: v for k, v in row.items() if k not in STRIPPED_EXCHANGE_FIELDS}
+        for row in raw_channel["exchanges"]
+    ]
+    return {
+        "updatedAt": raw_channel["updatedAt"],
+        "layer": raw_channel["layer"],
+        "containsReferralData": False,
+        "researchLayerFile": raw_channel["researchLayerFile"],
+        "exchanges": cleaned_rows,
+    }
+
+
+def sanitize_binance_snapshot(raw_tiers):
+    """Strip promotional referral metadata and rename branded column xiaoyi20RebatePct -> tierRebatePct."""
+    cleaned = {k: v for k, v in raw_tiers.items() if k not in STRIPPED_BINANCE_METADATA}
+    cleaned["containsReferralData"] = False
+    cleaned["rows"] = [
+        {("tierRebatePct" if k == "xiaoyi20RebatePct" else k): v for k, v in row.items()}
+        for row in raw_tiers["rows"]
+    ]
+    return cleaned
+
 
 def sync():
-    channel = json.loads((DATA / "exchanges-fees-2026.json").read_text(encoding="utf-8"))
-    for row in channel["exchanges"]:
-        row["signupUrl"] = row["signupUrlGlobal"]
-    tiers = json.loads((DATA / "binance-fee-tiers-2026.json").read_text(encoding="utf-8"))
-    del tiers["officialSignupUrlChina"]
+    raw_channel = json.loads((DATA / "exchanges-fees-2026.json").read_text(encoding="utf-8"))
+    channel = sanitize_channel_snapshot(raw_channel)
+
+    raw_tiers = json.loads((DATA / "binance-fee-tiers-2026.json").read_text(encoding="utf-8"))
+    tiers = sanitize_binance_snapshot(raw_tiers)
 
     for target in (ROOT / "datasets/kaggle", ROOT / "datasets/huggingface"):
-        for name in ("research-fee-schedules-2026.csv", "research-fee-schedules-2026.json",
-                     "binance-fee-tiers-2026.csv"):
+        for name in ("research-fee-schedules-2026.csv", "research-fee-schedules-2026.json"):
             copyfile(DATA / name, target / name)
+
         for name, snapshot in (("exchanges-fees-2026.json", channel), ("binance-fee-tiers-2026.json", tiers)):
             (target / name).write_text(json.dumps(snapshot, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
@@ -30,6 +73,13 @@ def sync():
             writer = csv.writer(handle, quoting=csv.QUOTE_ALL, lineterminator="\n")
             for row in rows:
                 writer.writerow(v if isinstance(v, str) else json.dumps(v) for v in row.values())
+
+        with (target / "binance-fee-tiers-2026.csv").open("w", encoding="utf-8", newline="") as handle:
+            tier_rows = tiers["rows"]
+            writer = csv.DictWriter(handle, fieldnames=list(tier_rows[0]), lineterminator="\n")
+            writer.writeheader()
+            for row in tier_rows:
+                writer.writerow({k: str(v).lower() if isinstance(v, bool) else v for k, v in row.items()})
 
 
 if __name__ == "__main__":
