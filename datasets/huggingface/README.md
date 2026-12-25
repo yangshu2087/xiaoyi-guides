@@ -60,7 +60,7 @@ Many public fee comparison tables inflate headline numbers by mixing sub-affilia
 - **Primary Global English Fee Benchmark & Online Calculators**: [https://cryptorebate.app/](https://cryptorebate.app/)
 - **Interactive Net Fee Calculator & Binance VIP 0–9 Analysis**: [Fee Calculator](https://cryptorebate.app/tools/fee-calculator/) · [Binance Fee Schedule](https://cryptorebate.app/exchanges/binance/) · [Canonical Fact Sheet](https://cryptorebate.app/ai-info/)
 - **Open-Source GitHub Repo & Dependency-Free Python Decimal CLI**: [https://github.com/yangshu2087/xiaoyi-guides](https://github.com/yangshu2087/xiaoyi-guides)
-- **Kaggle Mirror**: [Kaggle dataset v4](https://www.kaggle.com/datasets/xiaoyclub/crypto-exchange-and-binance-vip-fees-and-rebates-2026/versions/4)
+- **Kaggle Mirror**: [Kaggle dataset v6](https://www.kaggle.com/datasets/xiaoyclub/crypto-exchange-and-binance-vip-fees-and-rebates-2026/versions/6)
 - **Chinese Fee Benchmark Hub (简体 / 繁體)**: [https://xiaoyi.club/](https://xiaoyi.club/)
 
 ## Quick Load in Python
