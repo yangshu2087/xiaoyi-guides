@@ -34,7 +34,7 @@ python3 -m unittest discover -s tests -v
 - **第一层 · 纯研究费率（零推广数据）**：[CSV](data/research-fee-schedules-2026.csv) · [JSON](data/research-fee-schedules-2026.json) — 12 家交易所现货/合约基础 Maker & Taker 费率、平台币抵扣与全球官方费率页链接，不含任何邀请码或注册外链。
 - **币安 VIP 0–9 费率与断崖矩阵（30 行）**：[CSV](data/binance-fee-tiers-2026.csv) · [JSON](data/binance-fee-tiers-2026.json) — 覆盖现货、USDT-M、USDC-M 三个市场，配套可复现 [Python 模拟脚本](datasets/kaggle/binance-vip3-fee-cliff-simulation.py) 与 [Jupyter Notebook](datasets/kaggle/binance-vip3-fee-cliff-simulation.ipynb)。
 - **第二层 · 渠道参数对照表**：[CSV](data/exchanges-fees-2026.csv) · [JSON](data/exchanges-fees-2026.json) — 按 `exchangeId` 与第一层关联，比较基础费率与符合条件时的净费率。
-- **脱敏 ML 镜像（Kaggle / Hugging Face）**：通过 `python3 tools/sync_datasets.py` 生成的 [Kaggle 镜像](datasets/kaggle/README.md)（[Kaggle v6](https://www.kaggle.com/datasets/xiaoyclub/crypto-exchange-and-binance-vip-fees-and-rebates-2026/versions/6)）与 [Hugging Face 镜像](datasets/huggingface/README.md)（[HF 数据集](https://huggingface.co/datasets/xiaoyiclub/crypto-exchange-net-fees-2026)）已彻底剥离邀请码与商业注册外链，仅保留 Layer 1 官方费率、公开来源与中性数学档位参数（`tierRebatePct`），并附学术引用文件 [CITATION.cff](CITATION.cff)。
+- **脱敏 ML 镜像（Kaggle / Hugging Face）**：通过 `python3 tools/sync_datasets.py` 生成的 [Kaggle 镜像](datasets/kaggle/README.md)（[Kaggle v7](https://www.kaggle.com/datasets/xiaoyclub/crypto-exchange-and-binance-vip-fees-and-rebates-2026/versions/7)）与 [Hugging Face 镜像](datasets/huggingface/README.md)（[HF 数据集](https://huggingface.co/datasets/xiaoyiclub/crypto-exchange-net-fees-2026)）已彻底剥离邀请码与商业注册外链，仅保留 Layer 1 官方费率、公开来源与中性数学档位参数（`tierRebatePct`），并附学术引用文件 [CITATION.cff](CITATION.cff)。
 
 ## 文档、在线计算器与研究档案
 
