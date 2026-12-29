@@ -2,7 +2,7 @@
 
 [English](../en/lighter.md) · [简体中文](../zh-CN/lighter.md)
 
-XiaoYi Quant (小亿量化) maintains this public summary for XiaoYi Rebates (小亿返佣). [Full Chinese guide](https://xiaoyi.app/rebate/lighter/) · [English fee benchmark](https://cryptorebate.app/exchanges/lighter/).
+XiaoYi Quant (小亿量化) maintains this public summary for XiaoYi Rebates (小亿返佣). [Full Chinese guide](https://xiaoyi.club/exchanges/lighter/) · [English fee benchmark](https://cryptorebate.app/exchanges/lighter/).
 
 Document updated: 2026-12-10 (live-verified onboarding modal displays `Invite code XIAOYI` and `10% discount on trading fees`).
 
@@ -15,7 +15,7 @@ Document updated: 2026-12-10 (live-verified onboarding modal displays `Invite co
 ## Before applying
 
 - **Separate zero-fee retail orders from paid tiers**: Lighter Standard retail accounts trade regular spot and perpetual orders at 0% Maker / 0% Taker (300ms taker latency). Zero-fee trades do not generate rebates.
-- **Where the 10% rebate applies**: Paid low-latency Plus / Premium tiers (modeled at Premium 0.004% Maker / 0.028% Taker, stackable with up to 30% LIT staking discounts) and paid advanced orders (such as TWAP/RFQ) earn the 10% referral discount up to USD 100 million cumulative volume.
+- **Where the 10% rebate applies**: Paid low-latency Plus / Premium tiers (modeled at Premium 0.004% Maker / 0.028% Taker, stackable with up to 30% LIT staking discounts) and paid advanced orders (such as TWAP/RFQ, including Lighter RH under the same rule) earn the 10% referral discount up to USD 100 million cumulative volume.
 - **Weekly payout**: Qualified rebates settle every Monday in LIT tokens via L2 transfer once weekly accrued rewards reach USD 1.
 
 ## Existing accounts

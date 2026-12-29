@@ -2,7 +2,7 @@
 
 [简体中文](../zh-CN/bybit.md) · [English CryptoRebate Guide](https://cryptorebate.app/exchanges/bybit/)
 
-Reviewed: 2026-12-02. The XiaoYi code is **XIAOYI33**. [Open registration](https://partner.bybit.com/b/XIAOYI33). The current catalog lists a **33%** automatic fee discount; verify actual eligibility and rates in the account.
+Reviewed: 2026-12-28. The XiaoYi code is **XIAOYI33**. [Open registration](https://partner.bybit.com/b/XIAOYI33). The current catalog lists a **33%** automatic fee discount (also covers **BybitFi** TradFi under the same main account); verify actual eligibility and rates in the account.
 
 ## Registration and code addition
 

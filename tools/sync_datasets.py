@@ -18,6 +18,7 @@ STRIPPED_EXCHANGE_FIELDS = (
 
 STRIPPED_BINANCE_METADATA = (
     "officialReferralCode",
+    "legacyOfficialReferralCode",
     "officialSignupUrlChina",
     "officialSignupUrlGlobal",
     "web3WalletReferralCode",

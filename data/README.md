@@ -6,7 +6,7 @@
 
 - `signupPaused` 为注册入口是否暂停，`false` 表示入口开放，账户资格另行核实。
 - `feeTierLabel` 标明费率档位。Lighter 主列采用付费 Advanced 档，合约吃单净费率为 0.0252%。标准档普通订单的 0% 单列在 `standardRegularOrderFeePct`。
-- Bitget 的 `initialRebatePct` 为 20%，初始现货和合约吃单净费率 `initialNetSpotTakerPct`、`initialNetFuturesTakerPct` 分别为 0.08% 和 0.048%。联系小亿手动调整并确认后，才按主列的现货 49%、合约 59% 计算。两个阶段不叠加。
+- Bitget 的 `initialRebatePct` 为 20%，初始现货和合约吃单净费率 `initialNetSpotTakerPct`、`initialNetFuturesTakerPct` 分别为 0.08% 和 0.048%。联系小亿手动调整并确认后，才按主列的现货 50%、合约 60% 计算。两个阶段不叠加。
 
 每层每家交易所一行，按 `exchangeId` 一一关联。`tier` 沿用目录分组，实际费率档位见 `feeTierLabel`。所有 `Pct` 值均为百分数，`0.05` 表示 0.05%。
 
@@ -79,4 +79,4 @@ JSON 顶层 `updatedAt` 和 `exchange` 标明快照日期与平台。`officialRe
 
 2026-12-06：补齐 11 家交易所独立官网指南地址与统一品牌身份；只为本次实际复核来源更新日期。KuCoin 补 Broker 协议及普通 Referral 范围，Backpack 补领取时间说明；HTX 与股票永续未确认事项继续保留。`snapshotDate` / `offerSnapshotDate` 保留原方案日期，`updatedAt` 是数据文件编辑日期。
 
-2026-12-10：同步 Binance（`XIAOYI20` 自动减免 20%）、OKX（`XIAOYI20` 自动减免 20%，老账户 `1899951` 路径单独保留）、Bitget（`XIAOYI60` 原文为自动减免，已于 12 月 18 日更正为初始 20%，手动调整生效后 49%/59%）三组新用户主入口方案，并新增 `exchanges-fees-2026.csv` / `exchanges-fees-2026.json` 公开费率对比数据集（记录 `requiresPartnerSetup` 与 Hyperliquid 前 2,500 万美元累计交易量封顶 `maxEligibleVolumeUsd`）。
+2026-12-10：同步 Binance（`XIAOYI50`，早期官方码 `XIAOYI20` 仍有效，自动减免 20%）、OKX（`XIAOYI20` 自动减免 20%，老账户 `1899951` 路径单独保留）、Bitget（`XIAOYI60` 原文为自动减免，已于 12 月 18 日更正为初始 20%，手动调整生效后 50%/60%）三组新用户主入口方案，并新增 `exchanges-fees-2026.csv` / `exchanges-fees-2026.json` 公开费率对比数据集（记录 `requiresPartnerSetup` 与 Hyperliquid 前 2,500 万美元累计交易量封顶 `maxEligibleVolumeUsd`）。

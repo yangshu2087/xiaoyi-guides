@@ -2,7 +2,7 @@
 
 [English](../en/lighter.md) · [简体中文](../zh-CN/lighter.md)
 
-本摘要由小亿量化维护，用于小亿返佣办理前核对。[官网完整指南](https://xiaoyi.app/rebate/lighter/) · [小亿返佣比价页](https://xiaoyi.club/exchanges/lighter/)。
+本摘要由小亿量化维护，用于小亿返佣办理前核对。[官网完整指南](https://xiaoyi.club/exchanges/lighter/) · [小亿返佣比价页](https://xiaoyi.club/exchanges/lighter/)。
 
 摘要更新：2026-12-10（实测确认邀请弹窗显示 `Invite code XIAOYI` 与 `10% discount on trading fees`）。
 
@@ -15,7 +15,7 @@
 ## 办理前核对
 
 - **双轨费率不要混为一谈**：Lighter 默认 Standard 标准散户做常规现货与永续单 0% 挂单 / 0% 吃单（约 300ms 延迟）；零手续费交易本身不产生返佣。
-- **哪些交易享受 10% 返还**：切换至低延迟 Plus / Premium 付费档（如 Premium 0.004% 挂单 / 0.028% 吃单，并可叠加质押 LIT 最高 30% 折扣）以及 TWAP / RFQ 等产生实付手续费的高级委托时，10% 邀请减免自动生效。
+- **哪些交易享受 10% 返还**：切换至低延迟 Plus / Premium 付费档（如 Premium 0.004% 挂单 / 0.028% 吃单，并可叠加质押 LIT 最高 30% 折扣）以及 TWAP / RFQ 等产生实付手续费的高级委托（含 **Lighter RH** 同规则）时，10% 邀请减免自动生效。
 - **每周结算**：符合条件的返还每周一通过 L2 转账以 LIT 代币发放，单周最低发放门槛为 1 美元。
 
 ## 已有账户
@@ -31,4 +31,4 @@
 - [Lighter 官方 Referral Program 文档](https://docs.lighter.xyz/programs/referral-program) — 2026-12-10 · `current_official_read`
 - [Lighter 官方文档首页](https://docs.lighter.xyz/) — 2026-12-10 · `current_official_read`
 
-[已有账户办理](https://xiaoyi.app/rebate/existing-account/) · [未到账排查](https://xiaoyi.app/rebate/not-received/) · [在线手续费计算器](https://xiaoyi.app/tools/trading-fee-calculator/)
+[已有账户办理](https://xiaoyi.club/tools/old-account-checker/) · [未到账排查](https://xiaoyi.club/tools/rebate-not-received/) · [在线手续费计算器](https://xiaoyi.club/tools/fee-calculator/)

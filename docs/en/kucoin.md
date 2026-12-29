@@ -2,9 +2,9 @@
 
 [English](../en/kucoin.md) · [简体中文](../zh-CN/kucoin.md)
 
-XiaoYi Quant (小亿量化) maintains this public summary for XiaoYi Rebates / CryptoRebate. [English KuCoin Net-Fee & Lifecycle Guide](https://cryptorebate.app/exchanges/kucoin/) · [Chinese Guide](https://xiaoyi.app/rebate/kucoin/).
+XiaoYi Quant (小亿量化) maintains this public summary for XiaoYi Rebates / CryptoRebate. [English KuCoin Net-Fee & Lifecycle Guide](https://cryptorebate.app/exchanges/kucoin/) · [Chinese Guide](https://xiaoyi.club/exchanges/kucoin/).
 
-Document updated: 2026-12-12. Source-specific review dates appear below; unchanged December 2 and December 6 references have not been relabeled.
+Document updated: 2026-12-28. Direct registration: [Register on KuCoin](https://www.kucoin.com/r/af/xiaoyiclub) with code **XIAOYICLUB** (up to **65%** partner fee rebate after UID setup confirmation). Source-specific review dates appear below; unchanged December 2 and December 6 references have not been relabeled.
 
 ## Before applying
 

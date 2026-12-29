@@ -1,6 +1,7 @@
 import csv
 import json
 from pathlib import Path
+import re
 import subprocess
 import sys
 import unittest
@@ -55,6 +56,7 @@ ML_FORBIDDEN_DATA_TERMS = (
     "signuppaused",
     "officialreferralcode",
     "web3walletreferral",
+    "xiaoyi50",
     "xiaoyi20",
     "xiaoyi33",
     "xiaoyi60",
@@ -185,10 +187,11 @@ class FeeLayerTests(unittest.TestCase):
             self.assertIsInstance(row["signupPaused"], bool)
             self.assertEqual(bool(row["signupUrl"]), not row["signupPaused"])
         bit = rows["bitget"]
-        self.assertEqual(bit["signupUrlGlobal"], bit["signupUrl"])
+        self.assertIn("languageType=1", bit["signupUrl"])
+        self.assertNotIn("languageType=1", bit["signupUrlGlobal"])
         self.assertEqual([bit[key] for key in ("initialRebatePct", "initialNetSpotTakerPct",
                           "initialNetFuturesTakerPct")], [20, 0.08, 0.048])
-        self.assertEqual((bit["personalSpotRebatePct"], bit["personalFuturesRebatePct"]), (49, 59))
+        self.assertEqual((bit["personalSpotRebatePct"], bit["personalFuturesRebatePct"]), (50, 60))
         self.assertIn("manual", bit["listedBenefitEn"])
         lighter = rows["lighter"]
         self.assertIn("Advanced", lighter["feeTierLabel"])
@@ -196,7 +199,7 @@ class FeeLayerTests(unittest.TestCase):
 
     def test_channel_join(self):
         rows = self.channel["exchanges"]
-        self.assertEqual(self.channel["updatedAt"], "2026-12-18")
+        self.assertEqual(self.channel["updatedAt"], "2026-12-28")
         self.assertEqual(self.channel["layer"], "channel_benefits")
         self.assertEqual(self.channel["researchLayerFile"], f"{RESEARCH}.json")
         self.assert_csv_matches(DATA / f"{CHANNEL}.csv", CHANNEL_COLUMNS, rows)
@@ -267,7 +270,7 @@ class FeeLayerTests(unittest.TestCase):
                 self.assertIn("tierRebatePct", readme_text)
                 self.assertIn("tools/costs.py binance --vip 2", readme_text)
                 readme_low = readme_text.lower()
-                for term in (*MIRRORS, "xiaoyi20rebatepct", "xiaoyi20", "555bn", "ref=",
+                for term in (*MIRRORS, "xiaoyi20rebatepct", "xiaoyi50", "xiaoyi20", "555bn", "ref=",
                              "/join/", "/share/", "sharecode=", "invite_code=", "referral=",
                              "xiaoyi.app/rebate/"):
                     self.assertNotIn(term, readme_low, f"{term!r} leaked into {readme_path}")
@@ -277,7 +280,7 @@ class FeeLayerTests(unittest.TestCase):
         self.assertIn("tierRebatePct", metadata_text)
         metadata_low = metadata_text.lower()
         for term in (*MIRRORS, "xiaoyi20rebatepct", "referralcode", "signupurl", "signuppaused",
-                     "xiaoyi20", "555bn", "ref=", "/join/", "/share/", "xiaoyi.app/rebate/"):
+                     "xiaoyi50", "xiaoyi20", "555bn", "ref=", "/join/", "/share/", "xiaoyi.app/rebate/"):
             self.assertNotIn(term, metadata_low, f"{term!r} leaked into dataset-metadata.json")
 
     def test_kaggle_metadata(self):
@@ -327,39 +330,42 @@ class PublicDatasetTests(unittest.TestCase):
         self.assertEqual(len(fees_csv), 12)
 
         expected_primary = {
-            "binance": ("XIAOYI20", "https://www.bsmkweb.net/join?ref=XIAOYI20", "20%"),
+            "binance": ("XIAOYI50", "https://www.bsmkweb.net/join?ref=XIAOYI50", "20%"),
             "okx": ("XIAOYI20", "https://www.okx.com/join/XIAOYI20", "20%"),
-            "bitget": ("XIAOYI60", "https://www.bitget.com/expressly?channelCode=bea6&vipCode=XIAOYI60&languageType=1&cfdMode=1&groupId=1138903", "49%/59%"),
-            "gate": ("XIAOYIYI", "https://www.gatesites.net/zh/share/xiaoyi", "70%"),
-            "huobi": ("XIAOYI", "https://www.htx.org.pl/invite/zh-cn/1h?invite_code=xiaoyi", "50%/60%"),
+            "bitget": ("XIAOYI60", "https://www.bitget.com/expressly?channelCode=bea6&vipCode=XIAOYI60&languageType=1&cfdMode=1&groupId=1138903", "50%/60%"),
+            "gate": ("XIAOYIYI", "https://www.gatesites.net/zh/share/xiaoyi", "50%/70%"),
+            "mexc": ("mexc-xiaoyi", "https://www.mexc.com/zh-MY/acquisition/custom-sign-up?shareCode=mexc-xiaoyi", "70%"),
+            "htx": ("XIAOYI", "https://www.htx.org.pl/invite/zh-cn/1h?invite_code=xiaoyi", "50%/60%"),
             "aster": ("431284", "https://www.asterdex.com/zh-CN/trade/pro/futures/BTCUSDT?ref=431284", "10%"),
             "lighter": ("XIAOYI", "https://app.lighter.xyz/?referral=XIAOYI&source=none", "10%"),
         }
 
         public_by_id = {item["id"]: item for item in public_data["exchanges"]}
+        self.assertNotIn("huobi", public_by_id)
         for ex_id, (code, url, rate) in expected_primary.items():
             entry = public_by_id[ex_id]
             self.assertEqual(entry["referralCode"], code)
             self.assertEqual(entry["registrationURL"], url)
             self.assertEqual(entry["displayedRate"], rate)
 
-        # Note: HTX uses id "huobi" in public-exchanges.json and "htx" in exchanges-fees-2026
-        id_map = {"htx": "huobi"}
         for fee_item, csv_row in zip(fees_json["exchanges"], fees_csv):
             self.assertEqual(fee_item["id"], csv_row["id"])
             self.assertEqual(fee_item["referralCode"], csv_row["referralCode"])
             self.assertEqual(fee_item["signupUrl"], csv_row["signupUrl"])
-            pub_entry = public_by_id[id_map.get(fee_item["id"], fee_item["id"])]
+            pub_entry = public_by_id[fee_item["id"]]
             self.assertEqual(fee_item["referralCode"], pub_entry["referralCode"])
             self.assertEqual(fee_item["signupUrl"], pub_entry["registrationURL"])
 
     def test_markdown_guides_have_updated_primary_links(self):
         # Check Chinese docs keep China mirrors and English docs expose global official links
         zh_checks = [
-            ("docs/zh-CN/binance.md", "https://www.bsmkweb.net/join?ref=XIAOYI20", "https://www.binance.com/join?ref=XIAOYI)"),
+            ("docs/zh-CN/binance.md", "https://www.bsmkweb.net/join?ref=XIAOYI50", "https://www.binance.com/join?ref=XIAOYI)"),
             ("docs/zh-CN/gate.md", "https://www.gatesites.net/zh/share/xiaoyi", "gate.tv/share/xiaoyi"),
             ("docs/zh-CN/htx.md", "https://www.htx.org.pl/invite/zh-cn/1h?invite_code=xiaoyi", "htx.com.ve"),
             ("docs/zh-CN/aster.md", "https://www.asterdex.com/zh-CN/trade/pro/futures/BTCUSDT?ref=431284", "/referral/431284"),
+            ("docs/zh-CN/backpack.md", "https://backpack.exchange/join/xiaoyi", "xiaoyi.app/rebate/"),
+            ("docs/zh-CN/hyperliquid.md", "https://app.hyperliquid.xyz/join/XIAOYI", "xiaoyi.app/rebate/"),
+            ("docs/zh-CN/kucoin.md", "https://www.kucoin.com/r/af/xiaoyiclub", "xiaoyi.app/rebate/"),
         ]
         for rel, must_have, must_not in zh_checks:
             content = (ROOT / rel).read_text(encoding="utf-8")
@@ -367,11 +373,14 @@ class PublicDatasetTests(unittest.TestCase):
             self.assertNotIn(must_not, content)
 
         en_checks = [
-            ("docs/en/binance.md", "https://www.binance.com/en/join?ref=XIAOYI20", "https://www.binance.com/join?ref=XIAOYI)"),
+            ("docs/en/binance.md", "https://www.binance.com/en/join?ref=XIAOYI50", "https://www.binance.com/join?ref=XIAOYI)"),
             ("docs/en/gate.md", "https://www.gate.com/en/share/xiaoyi", "gate.tv/share/xiaoyi"),
             ("docs/en/mexc.md", "https://www.mexc.com/acquisition/custom-sign-up?shareCode=mexc-xiaoyi", "gate.tv"),
             ("docs/en/htx.md", "https://www.htx.com/invite/en-us/1h?invite_code=xiaoyi", "htx.com.ve"),
             ("docs/en/aster.md", "https://www.asterdex.com/en/trade/pro/futures/BTCUSDT?ref=431284", "/referral/431284"),
+            ("docs/en/backpack.md", "https://backpack.exchange/join/xiaoyi", "xiaoyi.app/rebate/"),
+            ("docs/en/hyperliquid.md", "https://app.hyperliquid.xyz/join/XIAOYI", "xiaoyi.app/rebate/"),
+            ("docs/en/kucoin.md", "https://www.kucoin.com/r/af/xiaoyiclub", "xiaoyi.app/rebate/"),
         ]
         for rel, must_have, must_not in en_checks:
             content = (ROOT / rel).read_text(encoding="utf-8")
@@ -381,17 +390,35 @@ class PublicDatasetTests(unittest.TestCase):
         for rel in ["docs/zh-CN/okx.md", "docs/en/okx.md"]:
             content = (ROOT / rel).read_text(encoding="utf-8")
             self.assertIn("https://www.okx.com/join/XIAOYI20", content)
+            self.assertIn("https://web3.okx.com/join/XIAOYIYI", content)
             self.assertNotIn("XIAOYICLUB", content)
 
-        for rel in ["docs/zh-CN/bitget.md", "docs/en/bitget.md"]:
-            content = (ROOT / rel).read_text(encoding="utf-8")
-            self.assertIn("https://www.bitget.com/expressly?channelCode=bea6&vipCode=XIAOYI60&languageType=1&cfdMode=1&groupId=1138903", content)
-            self.assertNotIn("partner.bitget.com/bg/xiaoyi", content)
+        zh_bitget = (ROOT / "docs/zh-CN/bitget.md").read_text(encoding="utf-8")
+        self.assertIn("https://www.bitget.com/expressly?channelCode=bea6&vipCode=XIAOYI60&languageType=1&cfdMode=1&groupId=1138903", zh_bitget)
+        self.assertIn("50%/60%", zh_bitget)
+        self.assertNotIn("partner.bitget.com/bg/xiaoyi", zh_bitget)
+
+        en_bitget = (ROOT / "docs/en/bitget.md").read_text(encoding="utf-8")
+        self.assertIn("https://www.bitget.com/expressly?channelCode=bea6&vipCode=XIAOYI60&cfdMode=1&groupId=1138903", en_bitget)
+        self.assertNotIn("languageType=1", en_bitget)
+        self.assertIn("50%/60%", en_bitget)
+        self.assertNotIn("partner.bitget.com/bg/xiaoyi", en_bitget)
 
         for rel in ["docs/zh-CN/lighter.md", "docs/en/lighter.md"]:
             content = (ROOT / rel).read_text(encoding="utf-8")
             self.assertIn("https://app.lighter.xyz/?referral=XIAOYI&source=none", content)
             self.assertIn("XIAOYI", content)
+
+        zh_binance = (ROOT / "docs/zh-CN/binance.md").read_text(encoding="utf-8")
+        self.assertIn("| [交易所新账户注册](https://www.bsmkweb.net/join?ref=XIAOYI50) | **`XIAOYI50`** |", zh_binance)
+        self.assertIn("早期官方码 `XIAOYI20` 仍有效", zh_binance)
+
+        public_data = json.loads((ROOT / "data" / "public-exchanges.json").read_text(encoding="utf-8"))
+        mexc_pub = next(item for item in public_data["exchanges"] if item["id"] == "mexc")
+        self.assertNotIn("20%", mexc_pub["rateMeaning"])
+        self.assertNotIn("20%", mexc_pub["catalogNote"])
+        self.assertIn("70%", mexc_pub["rateMeaning"])
+        self.assertIn("70%", mexc_pub["catalogNote"])
 
 
 class BinancePublicDataTests(unittest.TestCase):
@@ -467,13 +494,14 @@ class BinancePublicDataTests(unittest.TestCase):
 
     def test_binance_metadata(self):
         snapshot = json.loads((ROOT / "data/binance-fee-tiers-2026.json").read_text(encoding="utf-8"))
-        self.assertEqual(snapshot["updatedAt"], "2026-12-12")
+        self.assertEqual(snapshot["updatedAt"], "2026-12-28")
         self.assertEqual(snapshot["feeScheduleEffectiveDate"], "2026-03-19")
         self.assertEqual(snapshot["exchange"], "Binance")
         self.assertEqual(snapshot["referralVipCutoff"], 3)
-        self.assertEqual(snapshot["officialReferralCode"], "XIAOYI20")
-        self.assertEqual(snapshot["officialSignupUrlChina"], "https://www.bsmkweb.net/join?ref=XIAOYI20")
-        self.assertEqual(snapshot["officialSignupUrlGlobal"], "https://www.binance.com/en/join?ref=XIAOYI20")
+        self.assertEqual(snapshot["officialReferralCode"], "XIAOYI50")
+        self.assertEqual(snapshot["legacyOfficialReferralCode"], "XIAOYI20")
+        self.assertEqual(snapshot["officialSignupUrlChina"], "https://www.bsmkweb.net/join?ref=XIAOYI50")
+        self.assertEqual(snapshot["officialSignupUrlGlobal"], "https://www.binance.com/en/join?ref=XIAOYI50")
         self.assertEqual(snapshot["web3WalletReferralCode"], "XIAOYI")
         self.assertEqual(snapshot["web3WalletReferralUrl"], "https://web3.binance.com/referral?ref=XIAOYI")
         self.assertEqual(snapshot["web3WalletDiscountPct"], "30")
@@ -495,12 +523,12 @@ class BinancePublicDataTests(unittest.TestCase):
                 content = (ROOT / "docs" / lang / "binance.md").read_text(encoding="utf-8")
                 self.assertGreaterEqual(len(content.splitlines()), 140)
                 for fragment in (
-                    "XIAOYI20", "https://web3.binance.com/referral?ref=XIAOYI", "EEA", "Binance Japan",
+                    "XIAOYI50", "XIAOYI20", "https://web3.binance.com/referral?ref=XIAOYI", "EEA", "Binance Japan",
                     "2025-08-01", "2025-10-25", "2025-12-10", "2026-03-19", "2026-03-24", "2026-07-01", "2026-09-28",
                     "0.01296%", "0.01152%", "0.0288%", "0.02304%", "0.0450%", "-6.25%", "0.0400%",
                     "Rewards Hub", "180", "> 90", "87cbb1ca0df34a348eaecb73c26167d7", "68e304ad69744396a4cd0cfe64b2ba53",
                     "https://xiaoyi.club/exchanges/binance/", "https://cryptorebate.app/exchanges/binance/",
-                    "https://xiaoyi.app/rebate/binance/", "../../data/binance-fee-tiers-2026.csv",
+                    "../../data/binance-fee-tiers-2026.csv",
                     "../../data/binance-fee-tiers-2026.json", "tools/costs.py binance --vip 2",
                     "tools/costs.py binance --vip 3",
                 ):
@@ -509,7 +537,7 @@ class BinancePublicDataTests(unittest.TestCase):
                     self.assertIn(f"https://{host}/guides/{slug}/", content)
                 for tool in ("old-account-checker", "rebate-truth-checker", "fee-calculator"):
                     self.assertIn(f"https://{host}/tools/{tool}/", content)
-                for forbidden in ("ref=555BN", 'data-copy="555BN"', "&lt;", "&gt;"):
+                for forbidden in ("ref=555BN", 'data-copy="555BN"', "&lt;", "&gt;", "xiaoyi.app/rebate/"):
                     self.assertNotIn(forbidden, content)
 
     def test_binance_readme_links(self):
@@ -519,7 +547,7 @@ class BinancePublicDataTests(unittest.TestCase):
                 for fragment in (
                     "data/binance-fee-tiers-2026.csv", "data/binance-fee-tiers-2026.json",
                     "tools/costs.py binance --vip 2", "tools/costs.py binance --vip 3",
-                    "https://web3.binance.com/referral?ref=XIAOYI", "XIAOYI20",
+                    "https://web3.binance.com/referral?ref=XIAOYI", "XIAOYI50", "XIAOYI20",
                     "https://xiaoyi.club/exchanges/binance/", "https://cryptorebate.app/exchanges/binance/",
                 ):
                     self.assertIn(fragment, content)
@@ -527,7 +555,7 @@ class BinancePublicDataTests(unittest.TestCase):
                 self.assertIn("0.0288%", above_fold)
                 self.assertIn("tools/costs.py binance --vip 2", above_fold)
                 self.assertIn("MIT", above_fold)
-                for promo in ("join?ref=", "bsmkweb.net", "referral?ref=", "XIAOYI20", "555BN"):
+                for promo in ("join?ref=", "bsmkweb.net", "referral?ref=", "XIAOYI50", "XIAOYI20", "555BN"):
                     self.assertNotIn(promo, above_fold, f"{promo!r} must not appear above the fold in {filename}")
 
         en_readme = (ROOT / "README.en.md").read_text(encoding="utf-8")
@@ -542,6 +570,16 @@ class BinancePublicDataTests(unittest.TestCase):
         for md_path in sorted(en_dir.glob("*.md")):
             content = md_path.read_text(encoding="utf-8")
             self.assertNotIn("xiaoyi.app/en/rebate/", content, f"Legacy 301 English shell link in {md_path.name}")
+            self.assertNotIn("xiaoyi.app/rebate/", content, f"Legacy xiaoyi.app/rebate/ link in {md_path.name}")
+            self.assertNotIn("docs.asterdexcorp.com", content, f"Stale docs.asterdexcorp.com link in {md_path.name}")
+            for leak in (*MIRRORS, "ouydl.org", "languageType=1"):
+                self.assertNotIn(leak, content, f"China mirror / CN locale leak {leak!r} in docs/en/{md_path.name}")
+            self.assertIsNone(
+                re.search(r"https?://[^\s)\]]+/zh-cn/", content, re.IGNORECASE),
+                f"External /zh-CN/ URL leak in docs/en/{md_path.name}",
+            )
+            if md_path.name == "lighter.md":
+                self.assertIn("[Full Chinese guide](https://xiaoyi.club/exchanges/lighter/)", content)
             if md_path.name != "quant-start.md":
                 self.assertIn("https://cryptorebate.app/", content, f"English doc {md_path.name} must link to canonical cryptorebate.app")
 

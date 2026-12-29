@@ -2,7 +2,7 @@
 
 [English](../en/aster.md) · [简体中文](../zh-CN/aster.md)
 
-本摘要由小亿量化维护，用于小亿返佣办理前核对。[官网完整指南](https://xiaoyi.app/rebate/aster/)。
+本摘要由小亿量化维护，用于小亿返佣办理前核对。[官网完整指南](https://xiaoyi.club/exchanges/aster/)。
 
 摘要更新：2026-12-10。主账户自动减免 10%（邀请码 `431284`），已切换为实测可完整填入 6 位邀请码的直达入口。
 
@@ -30,6 +30,6 @@
 ## 官方依据
 
 - [Aster 当前 Referral 页面](https://www.asterdex.com/en/referral) — 2026-12-02 · `current_official_read`
-- [Aster 当前 Referral Program](https://docs.asterdexcorp.com/program-and-rewards/referral-program) — 2026-12-02 · `current_official_read`
+- [Aster 当前 Referral Program](https://docs.asterdex.com/program-and-rewards/referral-program) — 2026-12-02 · `current_official_read`
 
-[已有账户办理](https://xiaoyi.app/rebate/existing-account/) · [未到账排查](https://xiaoyi.app/rebate/not-received/) · [在线手续费计算器](https://xiaoyi.app/tools/trading-fee-calculator/)
+[已有账户办理](https://xiaoyi.club/tools/old-account-checker/) · [未到账排查](https://xiaoyi.club/tools/rebate-not-received/) · [在线手续费计算器](https://xiaoyi.club/tools/fee-calculator/)

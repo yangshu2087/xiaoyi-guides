@@ -9,4 +9,4 @@ For a correction, provide the public page URL, affected statement, current offic
 - 只有实质内容变更才更新修改日期；单纯复核记录在核对日期。 / Record actual edits separately from review dates.
 - 费用工具变更应附可复算输入、预期输出和必要边界测试。 / Include reproducible inputs, expected outputs and relevant tests for calculation changes.
 
-账户办理与核对请通过 [官网公开联系入口](https://xiaoyi.app/about/) 继续，不在公共 Issue 处理账户材料。
+账户办理与核对请通过 [官网公开联系入口](https://xiaoyi.app/) 继续，不在公共 Issue 处理账户材料。

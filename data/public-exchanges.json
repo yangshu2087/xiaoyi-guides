@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "brand": "小亿量化 / XiaoYi Quant",
-  "snapshotDate": "2026-12-12",
+  "snapshotDate": "2026-12-28",
   "primaryWebsite": "https://xiaoyi.app",
   "purpose": "Public reference snapshot; account-specific eligibility and payment must be confirmed separately.",
   "rateConvention": "displayedRate is the original public display string; empty means not fixed/unknown. See rateMeaning before using a percentage.",
@@ -9,9 +9,9 @@
     {
       "id": "binance",
       "name": "Binance 币安",
-      "websiteGuide": "https://xiaoyi.app/rebate/binance/",
-      "referralCode": "XIAOYI20",
-      "registrationURL": "https://www.bsmkweb.net/join?ref=XIAOYI20",
+      "websiteGuide": "https://xiaoyi.club/exchanges/binance/",
+      "referralCode": "XIAOYI50",
+      "registrationURL": "https://www.bsmkweb.net/join?ref=XIAOYI50",
       "displayedBenefit": "自动减免",
       "displayedRate": "20%",
       "rateMeaning": "新用户主入口自动减免 20%；老账户补绑、召回或手返方案按适用入口分别确认。",
@@ -67,12 +67,13 @@
         "地区、VIP 和账户资格",
         "账户实际方案生效与到账"
       ],
-      "registrationURLGlobal": "https://www.binance.com/en/join?ref=XIAOYI20"
+      "registrationURLGlobal": "https://www.binance.com/en/join?ref=XIAOYI50",
+      "legacyOfficialReferralCode": "XIAOYI20"
     },
     {
       "id": "okx",
       "name": "OKX 欧易",
-      "websiteGuide": "https://xiaoyi.app/rebate/okx/",
+      "websiteGuide": "https://xiaoyi.club/exchanges/okx/",
       "referralCode": "XIAOYI20",
       "registrationURL": "https://www.okx.com/join/XIAOYI20",
       "displayedBenefit": "自动减免",
@@ -129,12 +130,17 @@
         "产品及 API 适用范围",
         "地区、VIP 和账户资格",
         "账户实际方案生效与到账"
-      ]
+      ],
+      "okxDex": {
+        "referralCode": "XIAOYIYI",
+        "registrationURL": "https://web3.okx.com/join/XIAOYIYI",
+        "displayedRate": "10%"
+      }
     },
     {
       "id": "bybit",
       "name": "Bybit",
-      "websiteGuide": "https://xiaoyi.app/rebate/bybit/",
+      "websiteGuide": "https://xiaoyi.club/exchanges/bybit/",
       "referralCode": "XIAOYI33",
       "registrationURL": "https://partner.bybit.com/b/XIAOYI33",
       "displayedBenefit": "自动减免",
@@ -204,13 +210,13 @@
     {
       "id": "bitget",
       "name": "Bitget",
-      "websiteGuide": "https://xiaoyi.app/rebate/bitget/",
+      "websiteGuide": "https://xiaoyi.club/exchanges/bitget/",
       "referralCode": "XIAOYI60",
       "registrationURL": "https://www.bitget.com/expressly?channelCode=bea6&vipCode=XIAOYI60&languageType=1&cfdMode=1&groupId=1138903",
       "displayedBenefit": "初始 20%，联系小亿手动调整后适用以下比例",
-      "displayedRate": "49%/59%",
-      "rateMeaning": "手动调整生效后，符合条件的现货交易返佣 49%，合约交易返佣 59%。",
-      "catalogNote": "注册初始返佣为 20%。联系小亿手动调整并确认后，现货按 49%、合约按 59% 计算。两档不叠加，以账户实际结算为准。",
+      "displayedRate": "50%/60%",
+      "rateMeaning": "手动调整生效后，符合条件的现货交易返佣 50%，合约交易返佣 60%。",
+      "catalogNote": "注册初始返佣为 20%。联系小亿手动调整并确认后，现货按 50%、合约按 60% 计算。两档不叠加，以账户实际结算为准。",
       "offerSnapshotDate": "2026-12-18",
       "accountEligibilityVerified": false,
       "offerActivationVerified": false,
@@ -264,16 +270,17 @@
       ],
       "reviewNotice": "不为所有VIP交易下统一结论；页面提示按适用计划与账户明细确认。 不同方案范围，不能直接覆盖共享目录；新页不新增统一时点承诺。",
       "initialRebatePct": 20,
-      "requiresPartnerSetup": true
+      "requiresPartnerSetup": true,
+      "registrationURLGlobal": "https://www.bitget.com/expressly?channelCode=bea6&vipCode=XIAOYI60&cfdMode=1&groupId=1138903"
     },
     {
       "id": "gate",
       "name": "Gate",
-      "websiteGuide": "https://xiaoyi.app/rebate/gate/",
+      "websiteGuide": "https://xiaoyi.club/exchanges/gate/",
       "referralCode": "XIAOYIYI",
       "registrationURL": "https://www.gatesites.net/zh/share/xiaoyi",
       "displayedBenefit": "合伙人自动减免",
-      "displayedRate": "70%",
+      "displayedRate": "50%/70%",
       "rateMeaning": "按原 benefit、partner.label 与说明限定；不扩展为所有产品和账户统一比例。",
       "catalogNote": "小亿合伙人方案，需完成设置；比例与到账记录以账户后台为准。",
       "offerSnapshotDate": "2026-12-12",
@@ -325,7 +332,7 @@
     {
       "id": "kucoin",
       "name": "KuCoin",
-      "websiteGuide": "https://xiaoyi.app/rebate/kucoin/",
+      "websiteGuide": "https://xiaoyi.club/exchanges/kucoin/",
       "referralCode": "XIAOYICLUB",
       "registrationURL": "https://www.kucoin.com/r/af/xiaoyiclub",
       "displayedBenefit": "合伙人自动减免",
@@ -429,14 +436,14 @@
     {
       "id": "mexc",
       "name": "MEXC",
-      "websiteGuide": "https://xiaoyi.app/rebate/mexc/",
+      "websiteGuide": "https://xiaoyi.club/exchanges/mexc/",
       "referralCode": "mexc-xiaoyi",
       "registrationURL": "https://www.mexc.com/zh-MY/acquisition/custom-sign-up?shareCode=mexc-xiaoyi",
       "displayedBenefit": "合伙人邀请返佣",
       "displayedRate": "70%",
-      "rateMeaning": "70% 为对外邀请；主账户自返见 partner.note 中的 20%。",
-      "catalogNote": "主账户自返20%，对外邀请70%；需完成设置，两个比例分别核算。",
-      "offerSnapshotDate": "2026-12-12",
+      "rateMeaning": "通过小亿合伙人通道注册并完成 UID 确认激活后，符合条件的现货与合约交易最高按 70% 返佣口径估算。",
+      "catalogNote": "合伙人返佣最高 70%（现货/合约）；注册实名后须提交 UID 经小亿确认激活，零费活动币对不产佣，以账户实际结算为准。",
+      "offerSnapshotDate": "2026-12-28",
       "accountEligibilityVerified": false,
       "offerActivationVerified": false,
       "paymentVerified": false,
@@ -508,9 +515,9 @@
       "registrationURLGlobal": "https://www.mexc.com/acquisition/custom-sign-up?shareCode=mexc-xiaoyi"
     },
     {
-      "id": "huobi",
+      "id": "htx",
       "name": "HTX 火币",
-      "websiteGuide": "https://xiaoyi.app/rebate/htx/",
+      "websiteGuide": "https://xiaoyi.club/exchanges/htx/",
       "referralCode": "XIAOYI",
       "registrationURL": "https://www.htx.org.pl/invite/zh-cn/1h?invite_code=xiaoyi",
       "displayedBenefit": "主账户自动减免",
@@ -582,7 +589,7 @@
     {
       "id": "hyperliquid",
       "name": "Hyperliquid",
-      "websiteGuide": "https://xiaoyi.app/rebate/hyperliquid/",
+      "websiteGuide": "https://xiaoyi.club/exchanges/hyperliquid/",
       "referralCode": "XIAOYI",
       "registrationURL": "https://app.hyperliquid.xyz/join/XIAOYI",
       "displayedBenefit": "自动减免",
@@ -628,7 +635,7 @@
     {
       "id": "backpack",
       "name": "Backpack",
-      "websiteGuide": "https://xiaoyi.app/rebate/backpack/",
+      "websiteGuide": "https://xiaoyi.club/exchanges/backpack/",
       "referralCode": "XIAOYI",
       "registrationURL": "https://backpack.exchange/join/xiaoyi",
       "displayedBenefit": "自动减免",
@@ -725,7 +732,7 @@
     {
       "id": "aster",
       "name": "Aster",
-      "websiteGuide": "https://xiaoyi.app/rebate/aster/",
+      "websiteGuide": "https://xiaoyi.club/exchanges/aster/",
       "referralCode": "431284",
       "registrationURL": "https://www.asterdex.com/zh-CN/trade/pro/futures/BTCUSDT?ref=431284",
       "displayedBenefit": "主账户自动减免",
@@ -790,7 +797,7 @@
         {
           "title": "Aster 当前 Referral Program",
           "titleEn": "Aster 当前 Referral Program",
-          "url": "https://docs.asterdexcorp.com/program-and-rewards/referral-program",
+          "url": "https://docs.asterdex.com/program-and-rewards/referral-program",
           "reviewStatus": "current_official_read",
           "reviewedAt": "2026-12-02T22:57:00.813900+08:00",
           "scope": "Read with the associated summary and review notice."
@@ -807,7 +814,7 @@
     {
       "id": "lighter",
       "name": "Lighter",
-      "websiteGuide": "https://xiaoyi.app/rebate/lighter/",
+      "websiteGuide": "https://xiaoyi.club/exchanges/lighter/",
       "referralCode": "XIAOYI",
       "registrationURL": "https://app.lighter.xyz/?referral=XIAOYI&source=none",
       "displayedBenefit": "付费档返还",
@@ -868,7 +875,7 @@
       "reviewNotice": "2026-12-10 实测确认邀请链接弹窗显示 Invite code XIAOYI 与 10% discount on trading fees；标准散户常规单 0% 手续费本身不产佣。"
     }
   ],
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-28",
   "brandAliases": [
     "小亿量化",
     "XiaoYi Quant",

@@ -1,12 +1,12 @@
 # 交易所返佣办理与到账核对
 
-[English](../en/rebates.md) · [官网完整指南](https://xiaoyi.app/rebate/guide/) · [返回目录](../../README.md)
+[English](../en/rebates.md) · [官网完整指南](https://xiaoyi.club/guides/) · [返回目录](../../README.md)
 
 资料日期：2026-12-02。先确认账户是否适用，再按正确入口办理。打开邀请链接或填写邀请码，都不等于返佣已经生效。
 
 ## 新账户怎么做
 
-1. 在 [官网交易所目录](https://xiaoyi.app/rebate/) 选择交易所，核对所在地、产品和账户范围。
+1. 在 [官网交易所目录](https://xiaoyi.club/) 选择交易所，核对所在地、产品和账户范围。
 2. 使用该交易所的专属入口注册；注册流程显示邀请码时，核对与目录一致。
 3. 完成平台要求的身份与安全设置，再查看邀请关系是否建立。
 4. 如方案要求联系开通，按官网步骤确认设置、结算条件与查询方式。
@@ -29,4 +29,4 @@
 
 [12 家交易所公开 JSON](../../data/public-exchanges.json) 提供邀请码、原方案说明和官方资料。Aster、HTX 与 Lighter 的最新官方入口已实测核对，仍未确认的个别账户条件保留相应状态，不把资料缺口填成确定结论。
 
-详细的官方链接集中在 [官网指南的官方来源段落](https://xiaoyi.app/rebate/guide/#official-sources)。账户材料通过 [小亿公开联系入口](https://xiaoyi.app/about/) 继续，公共 Issue 仅用于公开内容更正。
+详细的官方链接集中在 [官网指南的官方来源段落](https://xiaoyi.club/ai-info/)。账户材料通过 [小亿公开联系入口](https://xiaoyi.club/ai-info/) 继续，公共 Issue 仅用于公开内容更正。

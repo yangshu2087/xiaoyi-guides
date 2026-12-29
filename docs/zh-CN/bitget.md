@@ -2,9 +2,9 @@
 
 [English](../en/bitget.md) · [简体中文](../zh-CN/bitget.md)
 
-本摘要由小亿量化维护，用于小亿返佣办理前核对。[官网完整指南](https://xiaoyi.app/rebate/bitget/)。
+本摘要由小亿量化维护，用于小亿返佣办理前核对。[官网完整指南](https://xiaoyi.club/exchanges/bitget/)。
 
-2026-12-18 更新。通过 [Bitget 官网注册](https://www.bitget.com/expressly?channelCode=bea6&vipCode=XIAOYI60&languageType=1&cfdMode=1&groupId=1138903)，核对邀请码 **XIAOYI60**。初始返佣为 **20%**。联系小亿手动调整并确认生效后，符合条件的现货交易返佣 49%，合约交易返佣 59%（**49%/59%**）。初始比例和调整后比例不叠加。
+2026-12-28 更新。通过 [Bitget 官网注册](https://www.bitget.com/expressly?channelCode=bea6&vipCode=XIAOYI60&languageType=1&cfdMode=1&groupId=1138903)，核对邀请码 **XIAOYI60**。初始返佣为 **20%**。联系小亿手动调整并确认生效后，符合条件的现货交易返佣 50%，合约交易返佣 60%（**50%/60%**）。初始比例和调整后比例不叠加。
 
 ## 办理前核对
 
@@ -24,4 +24,4 @@
 - [Bitget Affiliate Program Policy](https://www.bitget.com/support/articles/12560603824255) — 2026-12-02 · `rechecked_official_primary`
 - [Bitget affiliates FAQ](https://www.bitget.com/support/articles/12560603882771-bitget-affiliates-faq) — 2026-12-02 · `rechecked_official_primary`
 
-[已有账户办理](https://xiaoyi.app/rebate/existing-account/) · [未到账排查](https://xiaoyi.app/rebate/not-received/) · [在线手续费计算器](https://xiaoyi.app/tools/trading-fee-calculator/)
+[已有账户办理](https://xiaoyi.club/tools/old-account-checker/) · [未到账排查](https://xiaoyi.club/tools/rebate-not-received/) · [在线手续费计算器](https://xiaoyi.club/tools/fee-calculator/)

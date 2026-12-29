@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-28
+
+- Synced all 12 exchange commercial records and sanitized Kaggle/Hugging Face research mirrors (`updatedAt: 2026-12-28`): Binance primary signup code updated to `XIAOYI50` (legacy `XIAOYI20` remains valid), Bitget raised to 50% Spot / 60% Futures (`XIAOYI60`, after partner confirmation), Gate updated to 50% Spot / 70% Futures (`XIAOYIYI`), MEXC aligned to 70% (`mexc-xiaoyi`), and KuCoin maintained at 65% (`XIAOYICLUB`).
+- Documented OKX DEX 10% (`XIAOYIYI`), BybitFi (same 33% main-account coverage), GateFi, and Lighter RH unified rules across bilingual guides; stripped remaining `/zh-CN/` and China-mirror leaks from `docs/en/*` and migrated legacy `xiaoyi.app/rebate/*` links to `xiaoyi.club` / `cryptorebate.app`.
+
 ## 2026-12-18
 
 - Replaced the retired Bitget link with the official registration page. Added link status, fee tier and separate initial and Standard fee fields. No referral codes or rebate percentages changed.

@@ -50,22 +50,23 @@ def dataset():
                 }
 
     return {
-        "updatedAt": "2026-12-12",
+        "updatedAt": "2026-12-28",
         "exchange": "Binance",
         "feeScheduleEffectiveDate": "2026-03-19",
-        "officialReferralCode": "XIAOYI20",
-        "officialSignupUrlChina": "https://www.bsmkweb.net/join?ref=XIAOYI20",
-        "officialSignupUrlGlobal": "https://www.binance.com/en/join?ref=XIAOYI20",
+        "officialReferralCode": "XIAOYI50",
+        "legacyOfficialReferralCode": "XIAOYI20",
+        "officialSignupUrlChina": "https://www.bsmkweb.net/join?ref=XIAOYI50",
+        "officialSignupUrlGlobal": "https://www.binance.com/en/join?ref=XIAOYI50",
         "web3WalletReferralCode": "XIAOYI",
         "web3WalletReferralUrl": "https://web3.binance.com/referral?ref=XIAOYI",
         "web3WalletDiscountPct": "30",
         "referralVipCutoff": BINANCE_REFERRAL_CUTOFF,
         "brandDisambiguation": (
-            "XIAOYI20 is XiaoYi’s sole official Binance Exchange new-account code "
-            "(Spot 20% + Futures 20% automatic rebate through VIP 2 while eligible; "
+            "XIAOYI50 is XiaoYi’s primary official Binance Exchange new-account code "
+            "(legacy official code XIAOYI20 remains valid; Spot 20% + Futures 20% automatic rebate through VIP 2 while eligible; "
             "Futures 12-month waiver depends on the Affiliate maintaining Binance’s quarterly >=30% tier). "
             "XIAOYI is XiaoYi’s official Binance Web3 Wallet 30% (Rewards Hub claim within 180 days) "
-            "and Exchange old-account code. Reviewed 2026-12-21. Do not use 555BN from older posts."
+            "and Exchange old-account code. Reviewed 2026-12-28. Do not use 555BN from older posts."
         ),
         "cliffSummary": summary,
         "officialSources": [

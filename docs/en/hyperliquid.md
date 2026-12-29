@@ -4,7 +4,7 @@
 
 XiaoYi Quant (小亿量化) maintains this public summary for XiaoYi Rebates / CryptoRebate. [English Hyperliquid Guide](https://cryptorebate.app/exchanges/hyperliquid/) · [Chinese Guide](https://xiaoyi.club/exchanges/hyperliquid/).
 
-Document updated: 2026-12-06. Source-specific review dates appear below; unchanged December 2 references have not been relabeled.
+Document updated: 2026-12-28. Direct registration: [Open Hyperliquid with code XIAOYI](https://app.hyperliquid.xyz/join/XIAOYI) (**4%** protocol fee discount on the first $25M main-wallet volume). Source-specific review dates appear below; unchanged December 2 references have not been relabeled.
 
 ## Before applying
 
@@ -20,6 +20,6 @@ The account’s actual plan, region, product and offer settings determine eligib
 
 ## Official references
 
-- [Hyperliquid 官方 Referrals 文档](https://hyperliquid.gitbook.io/hyperliquid-docs/referrals) — 2026-12-02 · `current_official_read`
+- [Hyperliquid Official Referrals Documentation](https://hyperliquid.gitbook.io/hyperliquid-docs/referrals) — 2026-12-02 · `current_official_read`
 
 [Existing-account checker](https://cryptorebate.app/tools/old-account-checker/) · [Missing-rebate troubleshooter](https://cryptorebate.app/tools/rebate-not-received/) · [Online net-fee calculator](https://cryptorebate.app/tools/fee-calculator/)

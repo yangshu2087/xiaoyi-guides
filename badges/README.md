@@ -4,7 +4,7 @@ Quant developers, trading bot authors, and tutorial writers can embed **live, au
 
 All badge endpoints are served as static JSON from the [English](https://cryptorebate.app/badges/summary.json) and [Chinese](https://xiaoyi.club/badges/summary.json) sites, updated automatically whenever `data/exchanges-fees-2026.json` changes. Zero tracking scripts, MIT-licensed open data.
 
-The Bitget badge models 59% on eligible futures fees after confirmed manual setup. At the initial 20% rebate, the same 0.06% base taker rate gives 0.048%.
+The Bitget badge models 60% on eligible futures fees after confirmed manual setup. At the initial 20% rebate, the same 0.06% base taker rate gives 0.048%.
 
 ## Quick Copy-Paste Markdown Badges (English)
 
@@ -14,9 +14,9 @@ The Bitget badge models 59% on eligible futures fees after confirmed manual setu
 | **Binance** | `Binance Futures Net · 0.040% (-20%)` | `[![Binance Net Fee](https://img.shields.io/endpoint?url=https://cryptorebate.app/badges/binance.json)](https://cryptorebate.app/exchanges/binance/)` |
 | **OKX** | `OKX Futures Net · 0.040% (-20%)` | `[![OKX Net Fee](https://img.shields.io/endpoint?url=https://cryptorebate.app/badges/okx.json)](https://cryptorebate.app/exchanges/okx/)` |
 | **Bybit** | `Bybit Futures Net · 0.03685% (-33%)` | `[![Bybit Net Fee](https://img.shields.io/endpoint?url=https://cryptorebate.app/badges/bybit.json)](https://cryptorebate.app/exchanges/bybit/)` |
-| **Bitget** | `Bitget · 0.048% initial · 0.0246% after manual setup` | `[![Bitget Net Fee](https://img.shields.io/endpoint?url=https://cryptorebate.app/badges/bitget.json)](https://cryptorebate.app/exchanges/bitget/)` |
-| **Gate** | `Gate Futures Net · 0.015% (-70%)` | `[![Gate Net Fee](https://img.shields.io/endpoint?url=https://cryptorebate.app/badges/gate.json)](https://cryptorebate.app/exchanges/gate/)` |
-| **MEXC** | `MEXC Futures Net · 0.032% (-20% self)` | `[![MEXC Net Fee](https://img.shields.io/endpoint?url=https://cryptorebate.app/badges/mexc.json)](https://cryptorebate.app/exchanges/mexc/)` |
+| **Bitget** | `Bitget · 0.048% initial · 0.024% after manual setup` | `[![Bitget Net Fee](https://img.shields.io/endpoint?url=https://cryptorebate.app/badges/bitget.json)](https://cryptorebate.app/exchanges/bitget/)` |
+| **Gate** | `Gate Futures Net · ≥0.015% (-70%)` | `[![Gate Net Fee](https://img.shields.io/endpoint?url=https://cryptorebate.app/badges/gate.json)](https://cryptorebate.app/exchanges/gate/)` |
+| **MEXC** | `MEXC Futures Net · ≥0.012% (-70%)` | `[![MEXC Net Fee](https://img.shields.io/endpoint?url=https://cryptorebate.app/badges/mexc.json)](https://cryptorebate.app/exchanges/mexc/)` |
 | **KuCoin** | `KuCoin Futures Net · ≥0.021% (-65%)` | `[![KuCoin Net Fee](https://img.shields.io/endpoint?url=https://cryptorebate.app/badges/kucoin.json)](https://cryptorebate.app/exchanges/kucoin/)` |
 | **HTX** | `HTX Futures Net · 0.024% (-60%)` | `[![HTX Net Fee](https://img.shields.io/endpoint?url=https://cryptorebate.app/badges/htx.json)](https://cryptorebate.app/exchanges/htx/)` |
 | **Hyperliquid** | `Hyperliquid Perp Net · 0.0432% (-4%)` | `[![Hyperliquid Net Fee](https://img.shields.io/endpoint?url=https://cryptorebate.app/badges/hyperliquid.json)](https://cryptorebate.app/exchanges/hyperliquid/)` |

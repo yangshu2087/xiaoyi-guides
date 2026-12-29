@@ -2,7 +2,7 @@
 
 [English](../en/htx.md) · [简体中文](../zh-CN/htx.md)
 
-本摘要由小亿量化维护，用于小亿返佣办理前核对。[官网完整指南](https://xiaoyi.app/rebate/htx/)。
+本摘要由小亿量化维护，用于小亿返佣办理前核对。[官网完整指南](https://xiaoyi.club/exchanges/htx/)。
 
 摘要更新：2026-12-10。已切换至最新实测可用官方注册入口（邀请码 `XIAOYI`，主账户自动减免现货 50% / 合约 60%）。
 
@@ -31,4 +31,4 @@
 - [HTX 邀请奖励历史教程](https://square.htx.com/how-to-get-referral-rewards/) — 2026-12-02 · `historical_reference_only`
 - [HTX 当前邀请页面](https://www.htx.com/microapps/en-us/double-invite-retail/checkin) — 2026-12-02 · `login_required_public_terms_unread`
 
-[已有账户办理](https://xiaoyi.app/rebate/existing-account/) · [未到账排查](https://xiaoyi.app/rebate/not-received/) · [在线手续费计算器](https://xiaoyi.app/tools/trading-fee-calculator/)
+[已有账户办理](https://xiaoyi.club/tools/old-account-checker/) · [未到账排查](https://xiaoyi.club/tools/rebate-not-received/) · [在线手续费计算器](https://xiaoyi.club/tools/fee-calculator/)

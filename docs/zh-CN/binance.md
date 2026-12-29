@@ -1,8 +1,8 @@
 # 币安 Binance 手续费与返佣手册
 
-[English](../en/binance.md) · [小亿中文站](https://xiaoyi.club/exchanges/binance/) · [CryptoRebate 国际站](https://cryptorebate.app/exchanges/binance/) · [小亿办理说明](https://xiaoyi.app/rebate/binance/)
+[English](../en/binance.md) · [小亿中文站](https://xiaoyi.club/exchanges/binance/) · [CryptoRebate 国际站](https://cryptorebate.app/exchanges/binance/) · [小亿办理说明](https://xiaoyi.club/exchanges/binance/)
 
-2026-12-12 费率快照 · [下载 CSV](../../data/binance-fee-tiers-2026.csv) · [下载 JSON](../../data/binance-fee-tiers-2026.json) · [字段说明](../../data/README.md)
+2026-12-28 费率快照 · [下载 CSV](../../data/binance-fee-tiers-2026.csv) · [下载 JSON](../../data/binance-fee-tiers-2026.json) · [字段说明](../../data/README.md)
 
 **升到 VIP 3 后，合约吃单陷入“零省费平台期”。** 按 2026-03-19 起生效的币安合约费率，同样用 BNB 抵扣，享受 20% 返佣的 USDT-M VIP 2 净吃单已是 **0.0288%**，升到 VIP 3 失去返佣后仍是 **0.0288%**（0.00% 吃单降幅），却要多出 5 倍成交量（5,000 万 vs 1,000 万美元）和 4 倍 BNB 持仓（100 vs 25 BNB）；USDC-M 同样停在 **0.02304%**。只有现货从 0.0600% 降到 0.0450%（-25.00%）。
 
@@ -12,11 +12,11 @@
 
 | 办理事项 | 小亿官方代码 | 适用范围 |
 | --- | --- | --- |
-| [交易所新账户注册](https://www.bsmkweb.net/join?ref=XIAOYI20) | **`XIAOYI20`** | 小亿在币安交易所唯一的官方新账户邀请码，走 Binance Affiliate 官方渠道，**现货 20% + 合约 20% 自动返佣**（VIP 0–2 适用，按合格净手续费结算；默认按小时折算 USDC 自动入账，不受小亿手返 10 USDT 门槛限制）。 |
+| [交易所新账户注册](https://www.bsmkweb.net/join?ref=XIAOYI50) | **`XIAOYI50`** | 小亿在币安交易所的主官方新账户邀请码（早期官方码 `XIAOYI20` 仍有效），走 Binance Affiliate 官方渠道，**现货 20% + 合约 20% 自动返佣**（VIP 0–2 适用，按合格净手续费结算；默认按小时折算 USDC 自动入账，不受小亿手返 10 USDT 门槛限制）。 |
 | [币安 Web3 钱包 / Alpha](https://web3.binance.com/referral?ref=XIAOYI) | **`XIAOYI`** | 符合条件且尚未绑定钱包邀请码的新老用户，**减免 30%**（含基础 10% + 邀请人分享 20%，须在 Binance Wallet Rewards Hub 于 **180 天内手动领取**，逾期可能被撤销）。 |
 | 交易所老账户补绑、召回或合作方手返 | **`XIAOYI`** | 先确认适用路径。合作方手返单月 < 10 USDT 不支付，该门槛仅适用于手返，不影响新账户自动返现。 |
 
-**2026-12-21 核对。请勿沿用旧帖中的 `555BN`。**
+**2026-12-28 核对。请勿沿用旧帖中的 `555BN`。**
 
 关于期限与结算口径：普通邀请人 Tier 0 的合约佣金自受邀人开通合约起限 12 个月。
 依据 [Referral Pro 官方规则](https://www.binance.com/en/support/faq/detail/6233094e540b4ea4ac50387d1518911b)，免除 12 个月合约返佣期限并非无条件永久，而是要求邀请人在每季度考核中持续维持 **≥ 30% 的合约佣金等级**；同时自 2026 年起币安按扣除适用做市商返佣后的**合格净手续费**计算返佣，常规自动返现按小时折算为 USDC 发放。
@@ -44,7 +44,7 @@
 
 | 市场 | 逐步计算 | 净费率 |
 | --- | --- | --- |
-| 现货挂单或吃单 | 0.10% × 0.75（BNB 25%）× 0.80（XIAOYI20 20%） | 0.0600% |
+| 现货挂单或吃单 | 0.10% × 0.75（BNB 25%）× 0.80（XIAOYI50 20%） | 0.0600% |
 | USDT-M 合约挂单 / 吃单 | 0.02% / 0.05% 各乘 0.90（BNB 10%）再乘 0.80（返佣 20%） | 0.0144% / 0.0360% |
 | USDC-M 永续挂单 | 0.0000% × 0.90 × 0.80 | 0.0000% |
 | USDC-M 永续吃单 | 0.0400% × 0.90 × 0.80 | 0.0288% |

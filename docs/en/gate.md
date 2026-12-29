@@ -4,7 +4,7 @@
 
 XiaoYi Quant (小亿量化) maintains this public summary for XiaoYi Rebates / CryptoRebate. [English Rebate Guide](https://cryptorebate.app/exchanges/gate/) · [Chinese Guide](https://xiaoyi.club/exchanges/gate/).
 
-Entry updated: 2026-12-12 (live browser verified). The XiaoYi new-account code is **XIAOYIYI** (up to **70%** partner automatic rebate; 60% spot / 70% futures); [Open Global Gate registration](https://www.gate.com/en/share/xiaoyi) (China mirror: [gatesites.net](https://www.gatesites.net/zh/share/xiaoyi)). Source-specific review dates appear below; unchanged December 2 references have not been relabeled.
+Entry updated: 2026-12-28 (live browser verified). The XiaoYi new-account code is **XIAOYIYI** (up to **50%/70%** partner automatic rebate: 50% Spot / 70% Futures, also covering GateFi eligible products); [Open Global Gate registration](https://www.gate.com/en/share/xiaoyi). Source-specific review dates appear below; unchanged December 2 references have not been relabeled.
 
 ## Before applying
 

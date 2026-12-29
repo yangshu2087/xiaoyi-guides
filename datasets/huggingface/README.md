@@ -41,9 +41,9 @@ python3 tools/costs.py binance --vip 2 --market futures --bnb --rebate-percent 2
 python3 tools/costs.py binance --vip 3 --market futures --bnb --rebate-percent 20
 ```
 
-## Reading Modeled Tier Parameters · 2026-12-18
+## Reading Modeled Tier Parameters · 2026-12-28
 
-Join Layer 1 and Layer 2 on `exchangeId` to compare base fees against modeled personal rebate tiers. Rates are percentages of traded notional (`0.05` means `0.05%`). Bitget starts at `20%` (`initialRebatePct`, giving `0.08%` spot and `0.048%` futures initial net taker rates); the `49%` spot and `59%` futures parameters require confirmed partner manual setup and replace the initial rate. Lighter Standard regular orders cost `0%` (`standardRegularOrderFeePct`), while the `0.0252%` futures taker example uses the paid `Advanced` tier (`feeTierLabel`). `null` means no separate value is specified.
+Join Layer 1 and Layer 2 on `exchangeId` to compare base fees against modeled personal rebate tiers. Rates are percentages of traded notional (`0.05` means `0.05%`). Bitget starts at `20%` (`initialRebatePct`, giving `0.08%` spot and `0.048%` futures initial net taker rates); the `50%` spot and `60%` futures parameters require confirmed partner manual setup and replace the initial rate. Lighter Standard regular orders cost `0%` (`standardRegularOrderFeePct`), while the `0.0252%` futures taker example uses the paid `Advanced` tier (`feeTierLabel`). `null` means no separate value is specified.
 
 ## Included Files
 
@@ -53,7 +53,7 @@ Join Layer 1 and Layer 2 on `exchangeId` to compare base fees against modeled pe
 
 ## Why This Dataset Exists
 
-Many public fee comparison tables inflate headline numbers by mixing sub-affiliate commission pools (e.g., MEXC 70% sub-affiliate rate vs. 20% personal self-rebate), ignoring volume caps (Hyperliquid `$25M` USD, Lighter `$100M` USD), or omitting 0%-fee retail tiers (Lighter Standard). This benchmark models **verifiable net trading costs** for quantitative researchers and algorithmic traders.
+Many public fee comparison tables inflate headline numbers by omitting partner manual-setup prerequisites (`requiresPartnerSetup`), ignoring cumulative volume caps (Hyperliquid `$25M` USD, Lighter `$100M` USD), or omitting 0%-fee retail tiers (Lighter Standard). This benchmark models **verifiable net trading costs** for quantitative researchers and algorithmic traders.
 
 ## Global English Benchmark, Online Calculators & Mirrors
 

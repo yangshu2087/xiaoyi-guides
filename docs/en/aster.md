@@ -10,7 +10,6 @@ Document updated: 2026-12-12. Main-account automatic 10% fee rebate (code `43128
 
 - **Referral code**: `431284`
 - **Global English direct link**: [https://www.asterdex.com/en/trade/pro/futures/BTCUSDT?ref=431284](https://www.asterdex.com/en/trade/pro/futures/BTCUSDT?ref=431284)
-- **China direct link**: [https://www.asterdex.com/zh-CN/trade/pro/futures/BTCUSDT?ref=431284](https://www.asterdex.com/zh-CN/trade/pro/futures/BTCUSDT?ref=431284)
 - **Offer**: 10% main-account automatic fee rebate (typically settles next day; 365-day referral term).
 
 ## Before applying
@@ -30,7 +29,7 @@ The account’s actual plan, region, product and offer settings determine eligib
 
 ## Official references
 
-- [Aster 当前 Referral 页面](https://www.asterdex.com/en/referral) — 2026-12-02 · `current_official_read`
-- [Aster 当前 Referral Program](https://docs.asterdexcorp.com/program-and-rewards/referral-program) — 2026-12-02 · `current_official_read`
+- [Aster Official Referral Page](https://www.asterdex.com/en/referral) — 2026-12-02 · `current_official_read`
+- [Aster Official Referral Program](https://docs.asterdex.com/program-and-rewards/referral-program) — 2026-12-02 · `current_official_read`
 
 [Existing-account checker](https://cryptorebate.app/tools/old-account-checker/) · [Missing-rebate troubleshooter](https://cryptorebate.app/tools/rebate-not-received/) · [Net fee calculator](https://cryptorebate.app/tools/fee-calculator/)

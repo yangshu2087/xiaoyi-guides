@@ -4,7 +4,7 @@
 
 XiaoYi Quant (小亿量化) maintains this public summary for XiaoYi Rebates / CryptoRebate. [English Bitget Guide](https://cryptorebate.app/exchanges/bitget/) · [Chinese Guide](https://xiaoyi.club/exchanges/bitget/).
 
-Updated 2026-12-18. [Register on Bitget](https://www.bitget.com/expressly?channelCode=bea6&vipCode=XIAOYI60&languageType=1&cfdMode=1&groupId=1138903) with **XIAOYI60**. The initial rebate is **20%**. Contact XiaoYi for manual setup. Only after confirmation do the **49%/59%** rates apply to eligible spot and futures fees respectively. The initial and adjusted rates do not stack.
+Updated 2026-12-28. [Register on Bitget](https://www.bitget.com/expressly?channelCode=bea6&vipCode=XIAOYI60&cfdMode=1&groupId=1138903) with **XIAOYI60**. The initial rebate is **20%**. Contact XiaoYi for manual setup. Only after confirmation do the **50%/60%** rates apply to eligible spot and futures fees respectively. The initial and adjusted rates do not stack.
 
 ## Before applying
 

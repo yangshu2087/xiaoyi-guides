@@ -2,9 +2,9 @@
 
 [English](../en/backpack.md) · [简体中文](../zh-CN/backpack.md)
 
-本摘要由小亿量化维护，用于小亿返佣办理前核对。[官网完整指南](https://xiaoyi.app/rebate/backpack/)。
+本摘要由小亿量化维护，用于小亿返佣办理前核对。[官网完整指南](https://xiaoyi.club/exchanges/backpack/)。
 
-摘要更新：2026-12-06。各来源实际核对日期见下方；沿用的 12 月 2 日资料保留原日期。
+摘要更新：2026-12-28。小亿专属直达入口：[打开 Backpack 注册](https://backpack.exchange/join/xiaoyi)（邀请码 **XIAOYI**，符合条件享 **35%** 手续费返佣）。各来源实际核对日期见下方；沿用的 12 月 2 日资料保留原日期。
 
 ## 办理前核对
 
@@ -29,4 +29,4 @@
 - [Backpack Trading Fees](https://support.backpack.exchange/exchange/trading/trading-fees) — 2026-12-02 · `current_official_read`
 - [Backpack Futures Fees](https://support.backpack.exchange/exchange/trading/futures/fees) — 2026-12-06 · `current_official_read`
 
-[已有账户办理](https://xiaoyi.app/rebate/existing-account/) · [未到账排查](https://xiaoyi.app/rebate/not-received/) · [在线手续费计算器](https://xiaoyi.app/tools/trading-fee-calculator/)
+[已有账户办理](https://xiaoyi.club/tools/old-account-checker/) · [未到账排查](https://xiaoyi.club/tools/rebate-not-received/) · [在线手续费计算器](https://xiaoyi.club/tools/fee-calculator/)

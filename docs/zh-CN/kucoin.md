@@ -2,9 +2,9 @@
 
 [English](../en/kucoin.md) · [简体中文](../zh-CN/kucoin.md)
 
-本摘要由小亿量化维护，用于小亿返佣办理前核对。[官网完整指南](https://xiaoyi.app/rebate/kucoin/) · [小亿返佣 KuCoin 净费率与生命周期详情](https://xiaoyi.club/exchanges/kucoin/)。
+本摘要由小亿量化维护，用于小亿返佣办理前核对。[小亿返佣 KuCoin 净费率与生命周期详情](https://xiaoyi.club/exchanges/kucoin/)。
 
-摘要更新：2026-12-12。各来源实际核对日期见下方；沿用的 12 月 2 日 / 12 月 6 日资料保留原日期。
+摘要更新：2026-12-28。小亿专属直达入口：[打开 KuCoin 注册](https://www.kucoin.com/r/af/xiaoyiclub)（邀请码 **XIAOYICLUB**，发 UID 核对确认后最高 **65%** 返佣）。各来源实际核对日期见下方；沿用的 12 月 2 日 / 12 月 6 日资料保留原日期。
 
 ## 办理前核对
 

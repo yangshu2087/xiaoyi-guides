@@ -1,8 +1,8 @@
 # Bybit：注册、补码与已有账户核对
 
-[English](../en/bybit.md) · [官网完整说明](https://xiaoyi.app/rebate/bybit/)
+[English](../en/bybit.md) · [官网完整说明](https://xiaoyi.club/exchanges/bybit/)
 
-资料核对：2026-12-02。小亿邀请码为 **XIAOYI33**；[打开注册入口](https://partner.bybit.com/b/XIAOYI33)。当前目录展示自动减免 **33%**，个人账户实际适用范围与费率仍需在平台核对。
+资料核对：2026-12-28。小亿邀请码为 **XIAOYI33**；[打开注册入口](https://partner.bybit.com/b/XIAOYI33)。当前目录展示自动减免 **33%**（同适用于同一主账户下的 **BybitFi** TradFi 账户），个人账户实际适用范围与费率仍需在平台核对。
 
 ## 注册与补码
 
@@ -12,7 +12,7 @@
 
 ## 常见问题
 
-**超过 14 天也能按该流程补码吗？** 不能把这条新账户条件扩展到任意老账户。查看 [已有账户办理说明](https://xiaoyi.app/rebate/bybit/#existing-account) 和平台实际可用入口。
+**超过 14 天也能按该流程补码吗？** 不能把这条新账户条件扩展到任意老账户。查看 [已有账户办理说明](https://xiaoyi.club/exchanges/bybit/#existing-account) 和平台实际可用入口。
 
 **普通推荐码和 Affiliate 码可以互换吗？** 此处讲的是 Affiliate Code 流程，按对应字段和官方说明办理。
 

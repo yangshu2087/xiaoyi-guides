@@ -4,7 +4,7 @@
 
 XiaoYi Quant (小亿量化) maintains this public summary for XiaoYi Rebates / CryptoRebate. [English Backpack Guide](https://cryptorebate.app/exchanges/backpack/) · [Chinese Guide](https://xiaoyi.club/exchanges/backpack/).
 
-Document updated: 2026-12-06. Source-specific review dates appear below; unchanged December 2 references have not been relabeled.
+Document updated: 2026-12-28. Direct registration: [Register on Backpack](https://backpack.exchange/join/xiaoyi) with code **XIAOYI** (35% affiliate fee discount, subject to account eligibility). Source-specific review dates appear below; unchanged December 2 references have not been relabeled.
 
 ## Before applying
 

@@ -1,8 +1,8 @@
 # Binance fees, VIP tiers and referral rebates
 
-[简体中文](../zh-CN/binance.md) · [CryptoRebate](https://cryptorebate.app/exchanges/binance/) · [XiaoYi Chinese guide](https://xiaoyi.club/exchanges/binance/) · [XiaoYi account offers](https://xiaoyi.app/rebate/binance/)
+[简体中文](../zh-CN/binance.md) · [CryptoRebate](https://cryptorebate.app/exchanges/binance/) · [XiaoYi Chinese guide](https://xiaoyi.club/exchanges/binance/)
 
-Fee snapshot dated 2026-12-12 · [Download CSV](../../data/binance-fee-tiers-2026.csv) · [Download JSON](../../data/binance-fee-tiers-2026.json) · [Field definitions](../../data/README.md)
+Fee snapshot dated 2026-12-28 · [Download CSV](../../data/binance-fee-tiers-2026.csv) · [Download JSON](../../data/binance-fee-tiers-2026.json) · [Field definitions](../../data/README.md)
 
 **Moving from VIP 2 to VIP 3 hits a Futures taker zero-savings plateau.** Under Binance’s fee schedule effective 2026-03-19, a USDT-M VIP 2 trader with BNB and a 20% rebate already pays **0.0288%** net taker—identical to VIP 3’s **0.0288%** after referral cutoff (`0.00%` taker savings despite 5× volume `$50M vs $10M` and 4× BNB `100 vs 25`). USDC-M likewise plateaus at **0.02304%**, while Spot falls from 0.0600% to 0.0450% (-25.00%).
 
@@ -12,11 +12,11 @@ These are XiaoYi’s published offers. Binance sets program eligibility. Confirm
 
 | Where to apply | Official XiaoYi code | Offer and eligibility |
 | --- | --- | --- |
-| [New Binance Exchange account](https://www.binance.com/en/join?ref=XIAOYI20) | **`XIAOYI20`** | XiaoYi’s sole official Binance Exchange new-account code, through the official Binance Affiliate channel. **Spot 20% + Futures 20% automatic rebate** (VIP 0–2 eligible net fees; settled automatically, typically hourly in USDC, separate from XiaoYi’s 10 USDT manual-payout floor). |
+| [New Binance Exchange account](https://www.binance.com/en/join?ref=XIAOYI50) | **`XIAOYI50`** | XiaoYi’s primary official Binance Exchange new-account code (legacy official code `XIAOYI20` remains valid), through the official Binance Affiliate channel. **Spot 20% + Futures 20% automatic rebate** (VIP 0–2 eligible net fees; settled automatically, typically hourly in USDC, separate from XiaoYi’s 10 USDT manual-payout floor). |
 | [Binance Web3 Wallet / Alpha](https://web3.binance.com/referral?ref=XIAOYI) | **`XIAOYI`** | **30% fee discount** (10% base + 20% inviter share) for eligible new and existing Binance users without a bound Wallet code. Rewards must be **claimed manually in Rewards Hub within 180 days** (unclaimed rewards may be revoked). |
 | Existing Exchange account rebind, reactivation or manual partner rebate | **`XIAOYI`** | Check the applicable route first. Manual partner payouts below 10 USDT per month are unpaid. This threshold applies only to the manual arrangement. |
 
-**Reviewed 2026-12-21. Do not reuse `555BN` from earlier posts.**
+**Reviewed 2026-12-28. Do not reuse `555BN` from earlier posts.**
 
 Duration and settlement basis: standard retail Tier 0 referrers earn Futures commissions for 12 months from the day the invitee opens a Futures account.
 Under the [Referral Pro FAQ](https://www.binance.com/en/support/faq/detail/6233094e540b4ea4ac50387d1518911b), waiving the 12-month Futures cap is **conditional** on the inviter maintaining a **≥ 30% Futures commission tier across Binance’s quarterly evaluations** (not an unconditional lifetime guarantee). Eligible referral kickbacks are calculated on net fees after deducting applicable market-maker rebates and distributed automatically (typically hourly in USDC).
@@ -44,7 +44,7 @@ The Regular examples below assume sufficient BNB, an active fee-payment setting 
 
 | Market | Calculation | Net fee per side |
 | --- | --- | --- |
-| Spot maker or taker | 0.10% × 0.75 (BNB 25%) × 0.80 (XIAOYI20 20%) | 0.0600% |
+| Spot maker or taker | 0.10% × 0.75 (BNB 25%) × 0.80 (XIAOYI50 20%) | 0.0600% |
 | USDT-M Futures maker / taker | 0.02% / 0.05%, each × 0.90 (BNB 10%) × 0.80 (rebate 20%) | 0.0144% / 0.0360% |
 | USDC-M perpetual maker | 0.0000% × 0.90 × 0.80 | 0.0000% |
 | USDC-M perpetual taker | 0.0400% × 0.90 × 0.80 | 0.0288% |
