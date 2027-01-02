@@ -1,6 +1,7 @@
 """Build sanitized ML distribution packages (Kaggle & Hugging Face) from public snapshots."""
 
 import csv
+import hashlib
 import json
 from pathlib import Path
 import re
@@ -465,6 +466,7 @@ def sync():
     assert_no_cjk((DATA / "rebate-settlement-2026.csv").read_text(encoding="utf-8"), "data/rebate-settlement-2026.csv")
 
     for target in (ROOT / "datasets/kaggle", ROOT / "datasets/huggingface"):
+        checksums = []
         for name, snapshot, rows, fields, english_only in (
             ("research-fee-schedules-2026", research, research_rows, ALLOWED_R1_ROW_FIELDS, True),
             ("exchanges-fees-2026", channel, channel["exchanges"], ALLOWED_R2_CHANNEL_ROW_FIELDS, False),
@@ -487,6 +489,9 @@ def sync():
                 assert_no_cjk(csv_text, str(csv_path.relative_to(ROOT)))
             with csv_path.open(encoding="utf-8", newline="") as handle:
                 assert_clean_csv_rows(list(csv.DictReader(handle)), str(csv_path.relative_to(ROOT)))
+            for path in (csv_path, json_path):
+                checksums.append(f"{hashlib.sha256(path.read_bytes()).hexdigest()}  {path.name}\n")
+        (target / "SHA256SUMS.txt").write_text("".join(checksums), encoding="ascii")
 
 
 if __name__ == "__main__":

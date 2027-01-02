@@ -48,3 +48,19 @@ for base in read_rows("research-fee-schedules-2026.csv"):
     channel = channels[key]
     print(f"{key} | {base['feeTierLabel']} | {base['spotTakerPct']}% / {channel['netSpotTakerPct']}% | "
           f"{base['futuresTakerPct']}% / {channel['netFuturesTakerPct']}% | {channel['requiresPartnerSetup']}")
+
+# Require a complete, consistent five-table snapshot.
+rules = {r["id"]: r for r in read_rows("rebate-eligibility-2026.csv")}
+windows = {r["id"]: r for r in read_rows("rebate-settlement-2026.csv")}
+assert len(channels) == 12 and channels.keys() == rules.keys() == windows.keys()
+assert {r["exchangeId"] for r in read_rows("research-fee-schedules-2026.csv")} == channels.keys()
+print("\nMEXC futures taker cost per $100,000 (no token discount)")
+fee = channels["mexc"]
+rule = rules["mexc"]
+assert rule["apiSpotEligible"] == rule["apiFuturesEligible"] == "false"
+assert rule["manualEligible"] == "true"
+base = Decimal("100000") * Decimal(fee["futuresTakerPct"]) / 100
+manual = base * (1 - Decimal(fee["personalFuturesRebatePct"]) / 100)
+assert (manual, base) == (Decimal("16"), Decimal("20"))
+print(f"Eligible manual: ${manual:.2f} | API: ${base:.2f}")
+print("UTC+8 schedule:", windows["mexc"]["settlementScheduleUtc8"] or "not specified")

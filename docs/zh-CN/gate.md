@@ -8,7 +8,7 @@
 
 [邀请关系](https://github.com/gate/gateapi-python/blob/master/docs/RebateUserInfo.md) · [佣金字段](https://github.com/gate/gateapi-python/blob/master/docs/AgencyCommission.md) · [合约明细](https://github.com/gate/gateapi-python/blob/master/docs/MyFuturesTrade.md) · [逐题核对](https://xiaoyi.club/exchanges/gate/#faq)
 
-小亿邀请码 **XIAOYIYI** · [打开新用户注册入口](https://www.gatesites.net/zh/share/xiaoyi)。**50%/70%** 是添加“超级代理商”时可设置的现货和合约比例。表单未选择“直客”，也未显示审批结果或短链对应码。个人仅在获批后按实际比例测算。
+小亿邀请码 **XIAOYIYI** · [打开新用户注册入口](https://www.gatesites.net/share/xiaoyi)。**50%/70%** 是添加“超级代理商”时可设置的现货和合约比例。表单未选择“直客”，也未显示审批结果或短链对应码。个人仅在获批后按实际比例测算。
 
 ## 办理前核对
 

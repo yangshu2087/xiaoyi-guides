@@ -1,4 +1,5 @@
 import csv
+import hashlib
 import json
 from pathlib import Path
 import re
@@ -383,6 +384,7 @@ class FeeLayerTests(unittest.TestCase):
             "XIAOYI50", "XIAOYI33", "XIAOYI60", "XIAOYI20", "XIAOYIYI", "XIAOYICLUB",
             "mexc-xiaoyi", RETIRED_OKX_CODE, "J6l2R5", "431284", "XIAOYI",
             "https://www.bsmkweb.net/join?ref=XIAOYI50",
+            "https://www.gatesites.net/share/xiaoyi",
             "https://www.gatesites.net/zh/share/xiaoyi",
             "https://www.htx.org.pl/invite/zh-cn/1h?invite_code=xiaoyi",
             "https://gate.tv/share/foo",
@@ -629,6 +631,14 @@ class FeeLayerTests(unittest.TestCase):
                      "xiaoyi.club"):
             self.assertNotIn(term, metadata_low, f"{term!r} leaked into dataset-metadata.json")
 
+    def test_mirror_checksums(self):
+        for folder in (KAGGLE, ROOT / "datasets/huggingface"):
+            rows = (folder / "SHA256SUMS.txt").read_text().splitlines()
+            expected = [f"{hashlib.sha256(p.read_bytes()).hexdigest()}  {p.name}"
+                        for p in folder.glob("*-2026.*") if p.suffix in (".csv", ".json")]
+            self.assertEqual(len(expected), 10)
+            self.assertCountEqual(rows, expected)
+
     def test_kaggle_metadata(self):
         metadata = load_json(KAGGLE / "dataset-metadata.json")
         self.assertEqual(metadata["licenses"], [{"name": "MIT"}])
@@ -682,7 +692,7 @@ class PublicDatasetTests(unittest.TestCase):
             "binance": ("XIAOYI50", "https://www.bsmkweb.net/join?ref=XIAOYI50", "20%"),
             "okx": ("XIAOYI20", "https://www.okx.com/join/XIAOYI20", "20%"),
             "bitget": ("XIAOYI60", "https://www.bitget.com/expressly?channelCode=bea6&vipCode=XIAOYI60&languageType=1&cfdMode=1&groupId=1138903", "50%/60%"),
-            "gate": ("XIAOYIYI", "https://www.gatesites.net/zh/share/xiaoyi", "50%/70%"),
+            "gate": ("XIAOYIYI", "https://www.gatesites.net/share/xiaoyi", "50%/70%"),
             "mexc": ("mexc-xiaoyi", "https://www.mexc.com/zh-MY/acquisition/custom-sign-up?shareCode=mexc-xiaoyi", "20%"),
             "htx": ("XIAOYI", "https://www.htx.org.pl/invite/zh-cn/1h?invite_code=xiaoyi", "50%/60%"),
             "aster": ("431284", "https://www.asterdex.com/zh-CN/trade/pro/futures/BTCUSDT?ref=431284", "10%"),
@@ -709,7 +719,7 @@ class PublicDatasetTests(unittest.TestCase):
         # Check Chinese docs keep China mirrors and English docs expose global official links
         zh_checks = [
             ("docs/zh-CN/binance.md", "https://www.bsmkweb.net/join?ref=XIAOYI50", "https://www.binance.com/join?ref=XIAOYI)"),
-            ("docs/zh-CN/gate.md", "https://www.gatesites.net/zh/share/xiaoyi", "gate.tv/share/xiaoyi"),
+            ("docs/zh-CN/gate.md", "https://www.gatesites.net/share/xiaoyi", "gate.tv/share/xiaoyi"),
             ("docs/zh-CN/htx.md", "https://www.htx.org.pl/invite/zh-cn/1h?invite_code=xiaoyi", "htx.com.ve"),
             ("docs/zh-CN/aster.md", "https://www.asterdex.com/zh-CN/trade/pro/futures/BTCUSDT?ref=431284", "/referral/431284"),
             ("docs/zh-CN/backpack.md", "https://backpack.exchange/join/xiaoyi", "xiaoyi.app/rebate/"),
