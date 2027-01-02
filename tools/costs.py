@@ -139,8 +139,8 @@ def grid(quantity, buy_price, sell_price, buy_fee_percent, sell_fee_percent,
     }
 
 
-def binance(vip, market="futures", bnb=False, rebate_percent="20"):
-    """Compare a Binance tier with VIP 2 under the same BNB and referral settings."""
+def binance(vip, market="futures", bnb=False, rebate_percent="0"):
+    """Compare a Binance tier with VIP 2 under the same BNB and rebate settings (default 0% neutral base fees)."""
     if isinstance(vip, str) and re.fullmatch(r"[0-9]", vip):
         vip = int(vip)
     if type(vip) is not int or not 0 <= vip <= 9:
@@ -232,7 +232,7 @@ def main():
     tiers.add_argument("--vip", required=True, help="0 (Regular) through 9")
     tiers.add_argument("--market", default="futures", help="spot, futures (usdt-m) or usdc-m")
     tiers.add_argument("--bnb", action="store_true", help="Apply the BNB fee discount")
-    tiers.add_argument("--rebate-percent", default="20", help="Requested percentage, disabled at VIP 3+")
+    tiers.add_argument("--rebate-percent", default="0", help="Requested percentage (default 0 for official base fees), disabled at VIP 3+")
     args = vars(parser.parse_args())
     command = args.pop("command")
     try:

@@ -4,13 +4,13 @@
 
 XiaoYi Quant (小亿量化) maintains this public summary for XiaoYi Rebates / CryptoRebate. [English Rebate Guide](https://cryptorebate.app/exchanges/aster/) · [Chinese Guide](https://xiaoyi.club/exchanges/aster/).
 
-Document updated: 2026-12-12. Main-account automatic 10% fee rebate (code `431284`), updated to the live-verified direct `?ref=431284` URLs so all six digits populate cleanly without quote truncation.
+Document updated: 2026-12-12. Main-account example with the full 10% allocated (code `431284`), updated to the live-verified direct `?ref=431284` URLs so all six digits populate cleanly without quote truncation.
 
 ## Verified Entry (Live-Checked 2026-12-12)
 
 - **Referral code**: `431284`
 - **Global English direct link**: [https://www.asterdex.com/en/trade/pro/futures/BTCUSDT?ref=431284](https://www.asterdex.com/en/trade/pro/futures/BTCUSDT?ref=431284)
-- **Offer**: 10% main-account automatic fee rebate (typically settles next day; 365-day referral term).
+- **Offer**: 10% only if fully allocated to the main account (typically settles next day; 365-day referral term).
 
 ## Before applying
 

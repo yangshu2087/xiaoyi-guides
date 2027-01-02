@@ -1,5 +1,24 @@
 # Changelog
 
+## 2027-01-02 — Eligibility corrections and [policy checks](docs/verification-2027-01-02.md)
+
+- MEXC: 20% on eligible manual Spot and Futures trades. Neither Spot nor Futures API orders qualify. The 70% figure is for approved affiliates referring other traders only.
+- Gate: VIP 11+ generates no affiliate commission. Dashboard updates are not payouts. Bitget: separate the initial and approved tiers. Neither exchange has a verified fixed payout hour here.
+- Keep unknown API eligibility and settlement times null. The underlying fee snapshot date is unchanged. Listings and URL parameters do not establish code binding, account-specific rates or payment.
+
+## 2027-01-01 (V4.4 Commercial Truth Alignment & Explicit Whitelist Sanitization)
+
+- **V4.4 Eligibility & Settlement Research Datasets**: Added neutral English-only `rebate-eligibility-2026.{json,csv}` (VIP cutoffs & Spot/Futures API vs. manual eligibility) and `rebate-settlement-2026.{json,csv}` (UTC+8 settlement schedules) across `data/`, `datasets/kaggle/` (with updated `dataset-metadata.json` schema), and `datasets/huggingface/`, enforced by explicit field whitelists, RFC 4180 empty CSV cells, real JSON `null`, and zero-CJK / zero-commercial-leak guards.
+- **Explicit Field Whitelisting (`tools/sync_datasets.py`)**: Upgraded R1/R2 sanitization from blacklist-only filtering to explicit top-level and row-field whitelists (`ALLOWED_R1_*`, `ALLOWED_R2_*`), guaranteeing `partnerPrograms` or unknown commercial metadata can never leak into Kaggle/Hugging Face mirrors, while keeping defense-in-depth forbidden-pattern guards.
+- **Unified Codes & Retired Code Purge**: Unified all Binance entries (Exchange, existing account, Web3 Wallet 30%) to `XIAOYI50` and aligned the Binance handbook scope with V4.4 official referral & Web3 rules; unified all OKX Exchange entries to `XIAOYI20` and purged the retired legacy OKX old-account code from all non-guard files.
+- **Historical channel snapshot (superseded on 2027-01-02):** Split personal and affiliate rates for MEXC, added partner setup for HTX and recorded VIP and settlement conditions. For current eligibility and timing use the corrections above and the dated datasets.
+
+## 2027-01-01 (V4.2 R1/R2 Research Clean-Data Release)
+
+- **Default 0% Neutral Fee Math (B5)**: Changed `tools/costs.py binance` (Python API & CLI) default `rebate_percent` from `"20"` to `"0"` so official base-fee research calculations default to neutral 0% net fees unless an explicit conditional rebate is passed.
+- **Explicit R1 vs. R2 Layering (B8)**: Updated `tools/generate_binance_fees.py` to compute R1 (`0%` official base/BNB fees) and R2 (`20%` explicit conditional simulation through VIP 2, `0%` at VIP 3+) separately with top-level `dataLayers` metadata (renaming `xiaoyi20RebatePct` → `tierRebatePct` in sanitized Kaggle/HF mirrors).
+- **Clean CSV/JSON Data Types & Strict Sanitization**: Replaced literal `"null"` CSV strings in `exchanges-fees-2026.csv` with RFC 4180 empty cells and normalized `nativeTokenSymbol: ""` to real JSON `null` in `research-fee-schedules-2026.json`; enforced ASCII-boundary sanitization guards in `tools/sync_datasets.py` and `tests/test_public_data.py` blocking all referral codes, commercial links, mainland mirrors, `xiaoyi.club` links in ML mirrors, and compliance-firewall leaks across all 3 public datasets.
+
 ## 2026-12-28
 
 - Synced all 12 exchange commercial records and sanitized Kaggle/Hugging Face research mirrors (`updatedAt: 2026-12-28`): Binance primary signup code updated to `XIAOYI50` (legacy `XIAOYI20` remains valid), Bitget raised to 50% Spot / 60% Futures (`XIAOYI60`, after partner confirmation), Gate updated to 50% Spot / 70% Futures (`XIAOYIYI`), MEXC aligned to 70% (`mexc-xiaoyi`), and KuCoin maintained at 65% (`XIAOYICLUB`).
@@ -31,7 +50,7 @@
 
 - Updated HTX (`XIAOYI`, 50% Spot / 60% Futures main-account automatic rebate, live-verified `https://www.htx.org.pl/invite/zh-cn/1h?invite_code=xiaoyi`), updated Aster (`431284`, 10% main-account automatic rebate, live-verified direct `https://www.asterdex.com/zh-CN/trade/pro/futures/BTCUSDT?ref=431284`), and added 12th exchange Lighter (`XIAOYI`, `https://app.lighter.xyz/?referral=XIAOYI&source=none`, 10% rebate on paid Plus/Premium/advanced fees up to USD 100M cumulative volume; Standard retail orders 0% fee).
 - Added `CITATION.cff` dataset citation metadata (Zenodo DOI ready), entity disambiguation notes, and links to `/ai-info/` fact sheets plus Japanese (`/ja/`) and Korean (`/ko/`) fee hubs on `cryptorebate.app`.
-- Updated primary new-account offers for Binance (`XIAOYI20`, 20% automatic discount), OKX (`XIAOYI20`, 20% automatic rebate; dedicated existing-account route `1899951` kept separate), Bitget (`XIAOYI60`, initial 20%, then 49% spot / 59% futures upon manual confirmation, clarified Dec 18), and Gate (`XIAOYIYI`, updated registration URL `https://www.gatesites.net/zh/share/xiaoyi`).
+- Updated primary new-account offers for Binance (`XIAOYI20`, 20% automatic discount), OKX (`XIAOYI20`, 20% automatic rebate; existing-account routes later unified under `XIAOYI20` in V4.4), Bitget (`XIAOYI60`, initial 20%, then 49% spot / 59% futures upon manual confirmation, clarified Dec 18), and Gate (`XIAOYIYI`, updated registration URL `https://www.gatesites.net/zh/share/xiaoyi`).
 - Added open 11-exchange VIP0 fee & net-cost comparison datasets (`data/exchanges-fees-2026.csv` and `data/exchanges-fees-2026.json`), including `requiresPartnerSetup` and `maxEligibleVolumeUsd` boundary flags.
 - Linked the Chinese rebate hub (`https://xiaoyi.club/`) and English fee & rebate hub (`https://cryptorebate.app/`).
 

@@ -1,0 +1,13 @@
+id,vipCutoff,apiSpotEligible,apiFuturesEligible,manualEligible,evidenceTier,notes
+binance,3,,,true,channel_observed,"Spot and Futures rebates stop at VIP 3+; Web3 Wallet is separate, claim manually in Rewards Hub within 180 days"
+okx,7,,,true,channel_observed,"VIP 5-6: monthly commission cap of 100K, verify the settlement currency. No rebates from VIP 7. OKX DEX is separate."
+bybit,,true,true,true,channel_observed,Channel reference: no personal VIP cutoff. Bybit Pro institutions excluded.
+bitget,,,,true,channel_observed,Check VIP and special rates. Channel example: 20% initially; verify activation.
+gate,11,,,true,channel_observed,No commission from VIP 11; verify Spot and Futures API eligibility separately.
+mexc,,false,false,true,channel_observed,Initially 20%. Eligible manual trades only. Spot and Futures API excluded from rebates. No MX discount on Futures API.
+kucoin,5,,,true,channel_observed,No rebates from VIP 5 (VIP lock available). Standard invitations exclude API; verify other plans.
+htx,,true,true,true,channel_observed,No personal VIP cutoff. Setup required; check high Prime compatibility individually.
+hyperliquid,,,,true,official,"14-day fee tiers. 4% for the first $25M, main wallet only. Excludes sub-accounts and vaults."
+backpack,,true,true,true,official,No rebate for VIP 4/5 weeks with API share >= 25%. Link before KYC.
+aster,,,true,true,official,"Main account, valid for 365 days."
+lighter,,,true,true,official,"Eligible paid orders only, $1 weekly minimum."

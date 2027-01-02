@@ -7,7 +7,7 @@
     }
   ],
   "subtitle": "12 spot and futures fee benchmarks, neutral rebate tier parameters and a Binance VIP 0–9 simulation",
-  "description": "## What changes at Binance VIP 3?\n\nWith BNB fee deduction and a 20% tier rebate through VIP 2, the lower VIP 3 futures taker schedule exactly offsets the VIP 3 rebate cutoff. VIP 2 and VIP 3 both cost **0.0288%** on USDT-M and **0.02304%** on USDC-M (**0.00% taker zero-savings plateau** despite 5x volume and 4x BNB requirements). On $1 million of USDT-M taker volume, that is $288 at either tier; VIP 4 costs $270 (-6.25%).\n\nReproduce these exact decimal figures locally with the dependency-free Python CLI (`python3 tools/costs.py binance --vip 2 --market futures --bnb --rebate-percent 20` vs. `--vip 3`) or run `binance-vip3-fee-cliff-simulation.py` / the companion notebook.\n\n## Two layers, one join key (sanitized ML release)\n\nThis distribution contains **no referral codes or signup URLs**—only official fee schedules, public source URLs, and neutral mathematical rebate-tier parameters.\n\n* **Layer 1 — research_fee_schedules** (12 rows). Use `research-fee-schedules-2026.csv` for reference maker and taker rates, native token discounts and official fee pages. Lighter uses paid Advanced rates; standard retail regular orders cost 0%.\n* **Layer 2 — neutral rebate parameters** (12 rows). Join `exchanges-fees-2026.csv` on `exchangeId` to compare base fees against modeled personal rebate tiers, partner-setup flags, and volume caps. The figures model eligibility mathematically and do not verify individual accounts.\n* **Binance detail** (30 rows). `binance-fee-tiers-2026.csv` covers VIP 0–9 for spot, USDT-M and USDC-M with the neutral `tierRebatePct` parameter (20% through VIP 2, 0% at VIP 3+). Each CSV has a JSON companion.\n\nBitget starts at 20% (`initialRebatePct`). The 50% spot and 60% futures modeled parameters require confirmed partner manual setup and replace the initial rate (initial net taker rates are 0.08% spot and 0.048% futures). Lighter Standard regular orders cost 0% (`standardRegularOrderFeePct`), while the 0.0252% futures taker example uses paid Advanced. Null means no separate value is specified.\n\n## Method, online calculators and sources\n\nRates use percent units (`0.05` means `0.05%` of traded notional). Net taker rate = base rate x (1 - personal rebate / 100). The Binance model applies the BNB reduction first (25% spot / 10% futures), then `tierRebatePct`. Fee in USD = monthly taker volume x net rate / 100. Scenarios hold volume fixed and exclude funding and slippage.\n\nFollow `officialFeeScheduleUrl` and `officialFuturesFeeUrl` in Layer 1 for venue sources. The Binance JSON lists `officialSources` including the [spot](https://www.binance.com/en/fee/trading) and [futures](https://www.binance.com/en/fee/futureFee) schedules.\n\n* **Global English Fee Benchmark & Online Calculators**: [https://cryptorebate.app/](https://cryptorebate.app/) ([Net Fee Calculator](https://cryptorebate.app/tools/fee-calculator/), [Binance VIP 0–9 Breakdown](https://cryptorebate.app/exchanges/binance/))\n* **Open-Source Repository & Dependency-Free Python Decimal CLI**: [https://github.com/yangshu2087/xiaoyi-guides](https://github.com/yangshu2087/xiaoyi-guides)\n\n## Maintenance and license\n\nUpdated when official venue schedules or modeled tier parameters are reviewed. See `reviewedAt` and `checkedAt` for snapshot dates. Released under the MIT License by [CryptoRebate / XiaoYi Quant](https://cryptorebate.app/).",
+  "description": "## What changes at Binance VIP 3?\n\nWith BNB fee deduction and an explicit 20% modeled tier rebate through VIP 2, the lower VIP 3 futures taker schedule exactly offsets the VIP 3 rebate cutoff. VIP 2 and VIP 3 both cost **0.0288%** on USDT-M and **0.02304%** on USDC-M (**0.00% taker zero-savings plateau** despite 5x volume and 4x BNB requirements). On $1 million of USDT-M taker volume, that is $288 at either tier; VIP 4 costs $270 (-6.25%).\n\nReproduce both neutral 0% official base fees (`python3 tools/costs.py binance --vip 2 --market futures --bnb`, default `0%` rebate) and the explicit 20% conditional simulation (`python3 tools/costs.py binance --vip 2 --market futures --bnb --rebate-percent 20` vs. `--vip 3`) locally with the dependency-free Python CLI, or run `binance-vip3-fee-cliff-simulation.py` / the companion notebook.\n\n## Strict R1 / R2 research layers, one join key (sanitized ML release)\n\nThis distribution contains **no referral codes, no commercial signup URLs, no partner-program terms, and no mainland mirror domains**—only official fee schedules, public source URLs, and neutral mathematical simulation parameters. Missing or not-applicable values use RFC 4180 empty cells in CSV and real `null` in JSON.\n\n* **Layer R1 — `research_fee_schedules` (12 rows, 0% rebate official base fees)**. Use `research-fee-schedules-2026.csv` for reference maker and taker rates, native token discounts and official fee pages. Lighter uses paid Advanced rates; standard retail regular orders cost 0%.\n* **Layer R2 — conditional rebate simulation (12 rows)**. Join `exchanges-fees-2026.csv` on `exchangeId` to compare R1 base fees against modeled personal rebate tiers, partner-setup flags, and volume caps. The figures model eligibility mathematically and do not verify individual accounts.\n* **Binance detail — R1 base + R2 20% conditional simulation (30 rows)**. `binance-fee-tiers-2026.csv` covers VIP 0–9 for spot, USDT-M and USDC-M, separating R1 official base/BNB columns (`0%` rebate) from R2 modeled columns using the neutral `tierRebatePct` parameter (explicit 20% through VIP 2, 0% at VIP 3+).\n* **VIP & API eligibility rules (12 rows)**. `rebate-eligibility-2026.csv` documents venue VIP rebate cutoffs (`null` where no personal cutoff applies) and Spot API vs. Futures API vs. manual execution eligibility (`evidenceTier` marks `official` vs. `channel_observed`).\n* **UTC+8 settlement schedules (12 rows)**. `rebate-settlement-2026.csv` documents observed or official rebate settlement cadence in UTC+8 (`null` where timing follows account backend records). Each CSV has a JSON companion.\n\nBitget starts at 20% (`initialRebatePct`). The 50% spot and 60% futures modeled parameters require confirmed partner manual setup and replace the initial rate (initial net taker rates are 0.08% spot and 0.048% futures). Lighter Standard regular orders cost 0% (`standardRegularOrderFeePct`), while the 0.0252% futures taker example uses paid Advanced. Empty cells in CSV (null in JSON) mean no separate value is specified.\n\n## Method, online calculators and sources\n\nRates use percent units (`0.05` means `0.05%` of traded notional). Net taker rate = base rate x (1 - personal rebate / 100). The Binance model applies the BNB reduction first (25% spot / 10% futures), then `tierRebatePct`. Fee in USD = monthly taker volume x net rate / 100. Scenarios hold volume fixed and exclude funding and slippage.\n\nFollow `officialFeeScheduleUrl` and `officialFuturesFeeUrl` in Layer R1 for venue sources. The Binance JSON lists `officialSources` including the [spot](https://www.binance.com/en/fee/trading) and [futures](https://www.binance.com/en/fee/futureFee) schedules.\n\n* **Global English Fee Benchmark & Online Calculators**: [https://cryptorebate.app/](https://cryptorebate.app/) ([Net Fee Calculator](https://cryptorebate.app/tools/fee-calculator/), [Binance VIP 0–9 Breakdown](https://cryptorebate.app/exchanges/binance/), [Methodology](https://cryptorebate.app/methodology/))\n* **Open-Source Repository & Dependency-Free Python Decimal CLI**: [https://github.com/yangshu2087/xiaoyi-guides](https://github.com/yangshu2087/xiaoyi-guides)\n\n## Maintenance and license\n\nUpdated when official venue schedules or modeled tier parameters are reviewed. See `reviewedAt` and `checkedAt` for snapshot dates. Released under the MIT License by [CryptoRebate / XiaoYi Quant](https://cryptorebate.app/).",
   "keywords": [
     "finance",
     "cryptocurrency",
@@ -160,7 +160,7 @@
           },
           {
             "name": "maxEligibleVolumeUsd",
-            "description": "Cumulative eligible volume limit in USD. Null means no cap recorded.",
+            "description": "Cumulative eligible volume limit in USD. Blank in CSV (null in JSON) means no cap recorded.",
             "type": "integer"
           },
           {
@@ -320,6 +320,77 @@
             "name": "rebateCliffWarning",
             "description": "True when VIP 3 or above has a net taker rate at least as high as VIP 2 with BNB.",
             "type": "boolean"
+          }
+        ]
+      }
+    },
+    {
+      "path": "rebate-eligibility-2026.csv",
+      "description": "Venue-level VIP rebate cutoffs and Spot API, Futures API, and manual trade eligibility across 12 exchanges (no referral codes or partner-program terms).",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "description": "Unique venue key shared with exchangeId across all benchmark tables.",
+            "type": "string"
+          },
+          {
+            "name": "vipCutoff",
+            "description": "Lowest VIP tier at which standard fee rebates stop; blank in CSV (null in JSON) when no personal VIP cutoff is recorded.",
+            "type": "integer"
+          },
+          {
+            "name": "apiSpotEligible",
+            "description": "Whether Spot API fills qualify for rebates; blank in CSV (null in JSON) when unverified or plan-dependent.",
+            "type": "boolean"
+          },
+          {
+            "name": "apiFuturesEligible",
+            "description": "Whether Futures API fills qualify for rebates; blank in CSV (null in JSON) when unverified or plan-dependent.",
+            "type": "boolean"
+          },
+          {
+            "name": "manualEligible",
+            "description": "Whether standard manual UI orders qualify for rebates.",
+            "type": "boolean"
+          },
+          {
+            "name": "evidenceTier",
+            "description": "Source verification tier: official or channel_observed.",
+            "type": "string"
+          },
+          {
+            "name": "notes",
+            "description": "Concise English scope notes on VIP caps, locks, or API exclusions; blank when none.",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "path": "rebate-settlement-2026.csv",
+      "description": "Observed or official UTC+8 rebate settlement schedules across 12 exchanges (no referral codes or commercial links).",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "description": "Unique venue key shared with exchangeId across all benchmark tables.",
+            "type": "string"
+          },
+          {
+            "name": "settlementScheduleUtc8",
+            "description": "Typical settlement cadence in UTC+8; blank in CSV (null in JSON) when unfixed or backend-record dependent.",
+            "type": "string"
+          },
+          {
+            "name": "evidenceTier",
+            "description": "Source verification tier: official or channel_observed.",
+            "type": "string"
+          },
+          {
+            "name": "notes",
+            "description": "Concise English settlement window notes; blank in CSV (null in JSON) when none.",
+            "type": "string"
           }
         ]
       }

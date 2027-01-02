@@ -2,6 +2,34 @@
   "updatedAt": "2026-12-28",
   "exchange": "Binance",
   "feeScheduleEffectiveDate": "2026-03-19",
+  "dataLayers": {
+    "r1": {
+      "layer": "R1_official_base_fees",
+      "assumedRebatePct": "0",
+      "description": "Official Binance base maker/taker fees and BNB-discounted fees at 0% rebate.",
+      "columns": [
+        "baseMakerPct",
+        "baseTakerPct",
+        "bnbMakerPct",
+        "bnbTakerPct"
+      ]
+    },
+    "r2": {
+      "layer": "R2_conditional_simulation",
+      "assumedRebatePct": "20",
+      "referralVipCutoff": 3,
+      "description": "Explicit conditional simulation assuming a 20% fee rebate on eligible tiers (Regular through VIP 2; 0% at VIP 3+).",
+      "columns": [
+        "tierRebatePct",
+        "netNoBnbMakerPct",
+        "netNoBnbTakerPct",
+        "netBnbRebateMakerPct",
+        "netBnbRebateTakerPct",
+        "vsVip2NetTakerDeltaPct",
+        "rebateCliffWarning"
+      ]
+    }
+  },
   "referralVipCutoff": 3,
   "cliffSummary": {
     "spot": {

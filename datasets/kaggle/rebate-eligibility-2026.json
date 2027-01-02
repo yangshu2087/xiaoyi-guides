@@ -1,0 +1,118 @@
+{
+  "updatedAt": "2027-01-02",
+  "layer": "rebate_eligibility_rules",
+  "dataLayer": "R2_conditional_simulation",
+  "containsReferralData": false,
+  "researchLayerFile": "research-fee-schedules-2026.json",
+  "methodology": "Venue-level VIP rebate cutoffs and Spot/Futures API vs. manual execution eligibility joined on id. JSON null values (empty cells in CSV) indicate no recorded cutoff or unverified scope—never zero. Contains no referral codes, signup links, or partner-program terms.",
+  "exchanges": [
+    {
+      "id": "binance",
+      "vipCutoff": 3,
+      "apiSpotEligible": null,
+      "apiFuturesEligible": null,
+      "manualEligible": true,
+      "evidenceTier": "channel_observed",
+      "notes": "Spot and Futures rebates stop at VIP 3+; Web3 Wallet is separate, claim manually in Rewards Hub within 180 days"
+    },
+    {
+      "id": "okx",
+      "vipCutoff": 7,
+      "apiSpotEligible": null,
+      "apiFuturesEligible": null,
+      "manualEligible": true,
+      "evidenceTier": "channel_observed",
+      "notes": "VIP 5-6: monthly commission cap of 100K, verify the settlement currency. No rebates from VIP 7. OKX DEX is separate."
+    },
+    {
+      "id": "bybit",
+      "vipCutoff": null,
+      "apiSpotEligible": true,
+      "apiFuturesEligible": true,
+      "manualEligible": true,
+      "evidenceTier": "channel_observed",
+      "notes": "Channel reference: no personal VIP cutoff. Bybit Pro institutions excluded."
+    },
+    {
+      "id": "bitget",
+      "vipCutoff": null,
+      "apiSpotEligible": null,
+      "apiFuturesEligible": null,
+      "manualEligible": true,
+      "evidenceTier": "channel_observed",
+      "notes": "Check VIP and special rates. Channel example: 20% initially; verify activation."
+    },
+    {
+      "id": "gate",
+      "vipCutoff": 11,
+      "apiSpotEligible": null,
+      "apiFuturesEligible": null,
+      "manualEligible": true,
+      "evidenceTier": "channel_observed",
+      "notes": "No commission from VIP 11; verify Spot and Futures API eligibility separately."
+    },
+    {
+      "id": "mexc",
+      "vipCutoff": null,
+      "apiSpotEligible": false,
+      "apiFuturesEligible": false,
+      "manualEligible": true,
+      "evidenceTier": "channel_observed",
+      "notes": "Initially 20%. Eligible manual trades only. Spot and Futures API excluded from rebates. No MX discount on Futures API."
+    },
+    {
+      "id": "kucoin",
+      "vipCutoff": 5,
+      "apiSpotEligible": null,
+      "apiFuturesEligible": null,
+      "manualEligible": true,
+      "evidenceTier": "channel_observed",
+      "notes": "No rebates from VIP 5 (VIP lock available). Standard invitations exclude API; verify other plans."
+    },
+    {
+      "id": "htx",
+      "vipCutoff": null,
+      "apiSpotEligible": true,
+      "apiFuturesEligible": true,
+      "manualEligible": true,
+      "evidenceTier": "channel_observed",
+      "notes": "No personal VIP cutoff. Setup required; check high Prime compatibility individually."
+    },
+    {
+      "id": "hyperliquid",
+      "vipCutoff": null,
+      "apiSpotEligible": null,
+      "apiFuturesEligible": null,
+      "manualEligible": true,
+      "evidenceTier": "official",
+      "notes": "14-day fee tiers. 4% for the first $25M, main wallet only. Excludes sub-accounts and vaults."
+    },
+    {
+      "id": "backpack",
+      "vipCutoff": null,
+      "apiSpotEligible": true,
+      "apiFuturesEligible": true,
+      "manualEligible": true,
+      "evidenceTier": "official",
+      "notes": "No rebate for VIP 4/5 weeks with API share >= 25%. Link before KYC."
+    },
+    {
+      "id": "aster",
+      "vipCutoff": null,
+      "apiSpotEligible": null,
+      "apiFuturesEligible": true,
+      "manualEligible": true,
+      "evidenceTier": "official",
+      "notes": "Main account, valid for 365 days."
+    },
+    {
+      "id": "lighter",
+      "vipCutoff": null,
+      "apiSpotEligible": null,
+      "apiFuturesEligible": true,
+      "manualEligible": true,
+      "evidenceTier": "official",
+      "notes": "Eligible paid orders only, $1 weekly minimum."
+    }
+  ]
+}

@@ -2,22 +2,29 @@
 
 [简体中文](../zh-CN/okx.md) · [English CryptoRebate Guide](https://cryptorebate.app/exchanges/okx/)
 
-Offer updated: 2026-12-28 (official rules reviewed: 2026-12-02). The new-account code is **XIAOYI20** (**20%** automatic fee rebate). [Open new-account registration](https://www.okx.com/join/XIAOYI20). The dedicated existing-account route (**1899951**) lists a **40%** manual rebate requiring account setup confirmation; monthly manual amounts below 10 USDT are not paid, and eligible manual payments are made in the first 1–2 working days of the following month.
+Reviewed 2027-01-02. New and approved returning accounts use **XIAOYI20**. The **20%** personal rate is a channel example. Check the [registration page](https://www.okx.com/join/XIAOYI20) and actual allocation.
 
-**OKX DEX / Boost (independent on-chain program):** use code **XIAOYIYI** via [web3.okx.com/join/XIAOYIYI](https://web3.okx.com/join/XIAOYIYI) for a **10%** OKX DEX service fee discount (separate from OKX Exchange code **XIAOYI20** and existing-account code **1899951**).
+**OKX DEX / Boost (independent on-chain program):** use code **XIAOYIYI** via [web3.okx.com/join/XIAOYIYI](https://web3.okx.com/join/XIAOYIYI) for a **10%** OKX DEX service fee discount (separate from unified OKX Exchange code **XIAOYI20**).
+
+## VIP limits & settlement
+
+- **VIP:** VIP 5–6 monthly commission cap: 100,000 (check settlement units). VIP 7+, managed sub-accounts, brokers, market makers, special fees and voucher offsets are excluded. Check Spot and Futures API separately.
+- **Timing:** [The FAQ](https://www.okx.com/help/affiliate-faq) describes typical 1–2 hour commission distribution, not guaranteed hourly personal credit.
+- **Promotion:** default 30%; a 40% helper tier is a separate channel example. [Each link is assessed monthly](https://www.okx.com/help/sub-affiliate-link-rules) from calendar month four for links created from 2026, month three for older ones. On the first day, fewer than five active traders over the previous two months means zero. The preset rate returns within the next hour after requalification.
+
+**Closure and re-registration**　After successful closure, prior identity submission, even if rejected, triggers a 7-day wait for the same phone, email or ID. Without submission, phone and email can usually be reused immediately. [OKX](https://www.okx.com/help/how-do-i-close-my-account)
 
 ## Steps
 
 1. For a new account, verify **XIAOYI20** during registration, complete the exchange requirements and check attribution and the 20% automatic rebate.
-2. For an existing account, check the current referrer and select the applicable [existing-account route](https://cryptorebate.app/exchanges/okx/#existing-account).
-3. The dedicated existing-account route shown on the website uses **1899951**, a different code. Review its eligibility after signing in.
-4. Verify attribution, offer setup and actual payment records separately.
+2. For an existing account, check the current referrer and select the applicable [existing-account route](https://cryptorebate.app/exchanges/okx/#existing-account) (dormant return or regional low-activity application, unified under **XIAOYI20**).
+3. Verify attribution, offer setup and actual payment records separately.
 
 ## Questions
 
 **Does the new-user link change an old account's referrer?** Opening it does not confirm a change. Use the eligible application or reactivation flow.
 
-**Does every route require 180 days of inactivity?** The standard reactivation description concerns 180 days without deposits, trading or withdrawals/transfers. Dedicated applications have their own conditions.
+**Does every route require 180 days of inactivity?** The standard reactivation description concerns over 180 days without activity, including logged-in browsing, deposits, trading, withdrawals or transfers. A regional low-activity application requires a verified main account and approval. VIP status is not a rebind.
 
 **Can an account with an inviter use a no-referrer route?** Do not assume eligibility. Check the account relationship and the actual route's eligibility result.
 

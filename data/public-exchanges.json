@@ -14,8 +14,8 @@
       "registrationURL": "https://www.bsmkweb.net/join?ref=XIAOYI50",
       "displayedBenefit": "自动减免",
       "displayedRate": "20%",
-      "rateMeaning": "新用户主入口自动减免 20%；老账户补绑、召回或手返方案按适用入口分别确认。",
-      "catalogNote": "新用户通过专属入口注册享自动减免 20%；老账户补绑、召回或申请助力人手返方案请按对应入口办理（单月手返低于 10 USDT 不支付）。",
+      "rateMeaning": "XIAOYI50：主站个人渠道 20% 须核对实际分配；VIP 3 起停返。Web3 钱包最高 30%，单独领取。",
+      "catalogNote": "主站佣金生成后 6 小时内存入现货账户。每 1–3 小时仅为渠道观察。Web3 钱包奖励在 Rewards Hub 另领；对外推广佣金不叠加。",
       "offerSnapshotDate": "2026-12-12",
       "accountEligibilityVerified": false,
       "offerActivationVerified": false,
@@ -42,6 +42,24 @@
           "scope": "Binance Referral Pro 与 Affiliate 召回；流程分别适用，不保证个别账户获准。",
           "reviewStatus": "rechecked_official_primary",
           "reviewedAt": "2026-12-02"
+        },
+        {
+          "text": {
+            "zh": "常规合约 VIP 1 / 2 / 3：近 30 天成交 500 万 / 1,000 万 / 5,000 万美元，另需 5 / 25 / 100 BNB。VIP 3 起主站停返。",
+            "en": "Regular Futures VIP 1/2/3 require $5M/$10M/$50M in 30 days plus 5/25/100 BNB. Exchange commissions stop at VIP 3+."
+          },
+          "scope": "Public conditions, not individual eligibility or payout confirmation.",
+          "reviewStatus": "current_official_read",
+          "reviewedAt": "2027-01-02T12:15:52.164203+08:00"
+        },
+        {
+          "text": {
+            "zh": "未绑定实名主账户近 90 天成交低于 5,000 美元才可查低活跃申请。含申请日 30 天内 150,000 美元合格量，不含子账户、零费对及 bStocks 加成。",
+            "en": "Verified unlinked main accounts need under $5,000 in 90 days to check the application route. $150,000 qualified volume within 30 days including submission; no sub-accounts, zero fees or bStocks multipliers."
+          },
+          "scope": "Public conditions, not individual eligibility or payout confirmation.",
+          "reviewStatus": "current_official_read",
+          "reviewedAt": "2027-01-02T12:15:52.164203+08:00"
         }
       ],
       "officialSources": [
@@ -50,7 +68,7 @@
           "titleEn": "Binance Referral Pro FAQ",
           "url": "https://www.binance.com/en/support/faq/detail/6233094e540b4ea4ac50387d1518911b",
           "reviewStatus": "rechecked_official_primary",
-          "reviewedAt": "2026-12-02",
+          "reviewedAt": "2027-01-02T12:15:52.164203+08:00",
           "scope": "仅支持所列官方通用规则及相应适用条件，不证明小亿专属比例、某账户资格或实际到账。"
         },
         {
@@ -58,8 +76,32 @@
           "titleEn": "Binance user reactivation FAQ",
           "url": "https://www.binance.com/en/support/faq/detail/a502d59af1f74566a983a6a011aec371",
           "reviewStatus": "rechecked_official_primary",
-          "reviewedAt": "2026-12-02",
+          "reviewedAt": "2027-01-02T12:15:52.164203+08:00",
           "scope": "仅支持所列官方通用规则及相应适用条件，不证明小亿专属比例、某账户资格或实际到账。"
+        },
+        {
+          "title": "常规 VIP 门槛与费率",
+          "titleEn": "VIP program eligibility",
+          "url": "https://www.binance.com/en/support/announcement/detail/4f379b9ab6314eff8fe02babfe255825",
+          "scope": "Read with the associated summary and review notice.",
+          "reviewStatus": "rechecked_official_primary",
+          "reviewedAt": "2027-01-02T12:15:52.164203+08:00"
+        },
+        {
+          "title": "重新绑定申请",
+          "titleEn": "Referral rules",
+          "url": "https://www.binance.com/en/support/faq/detail/185520b0cb3d43d2a1ab0d12ba223d35",
+          "scope": "Read with the associated summary and review notice.",
+          "reviewStatus": "rechecked_official_primary",
+          "reviewedAt": "2027-01-02T12:15:52.164203+08:00"
+        },
+        {
+          "title": "地区限制",
+          "titleEn": "Referral Lite rules",
+          "url": "https://www.binance.com/en/support/faq/detail/d06a66559cdd4185aea360752405633e",
+          "scope": "Read with the associated summary and review notice.",
+          "reviewStatus": "rechecked_official_primary",
+          "reviewedAt": "2027-01-02T12:15:52.164203+08:00"
         }
       ],
       "requiresConfirmation": [
@@ -78,8 +120,8 @@
       "registrationURL": "https://www.okx.com/join/XIAOYI20",
       "displayedBenefit": "自动减免",
       "displayedRate": "20%",
-      "rateMeaning": "新用户主入口自动减免 20%；无邀请关系老账户专属入口（1899951）与手动减免 40% 方案分别确认。",
-      "catalogNote": "新用户通过专属入口注册享自动减免 20%；无邀请关系老账户换绑及手动减免 40% 方案请查看对应入口（单月手返低于 10 USDT 不支付）。",
+      "rateMeaning": "主站 XIAOYI20 个人渠道示例 20%，VIP 5–6 推广佣金月上限 100K，VIP 7 起停返。助力人 40% 为另行获批的渠道示例。",
+      "catalogNote": "每 1 小时仅作查账参考。公开推广默认 30%，与个人返佣和助力人分开。OKX DEX 独立。",
       "offerSnapshotDate": "2026-12-12",
       "accountEligibilityVerified": false,
       "offerActivationVerified": false,
@@ -100,12 +142,21 @@
         },
         {
           "text": {
-            "zh": "官方现有用户申请和召回流程有地区及活跃度要求；普通召回规则所指沉睡账户为过去 180 天无充值、交易或提转。",
-            "en": "Existing-user applications and reactivation depend on region and activity. The standard reactivation rule describes inactive users with no deposits, trading or withdrawals/transfers in the previous 180 days."
+            "zh": "休眠超过 180 天，登录后浏览、充提、划转或交易均算活动。使用认可链接回到原账户，另查申请与实际结算。",
+            "en": "Return through a supported link after over 180 inactive days. Logged-in browsing, transfers, trading, deposits and withdrawals count as activity."
           },
-          "scope": "OKX Affiliate 普通召回与部分地区低活跃现有用户申请；具体资格分入口。",
-          "reviewStatus": "rechecked_official_primary",
-          "reviewedAt": "2026-12-02"
+          "scope": "Public conditions, not individual eligibility or payout confirmation.",
+          "reviewStatus": "current_official_read",
+          "reviewedAt": "2027-01-02T12:15:52.164203+08:00"
+        },
+        {
+          "text": {
+            "zh": "VIP 5–6 推广佣金月上限 100,000，VIP 7 起不计佣；托管子账户、做市商、经纪商和特殊费率排除。",
+            "en": "VIP 5–6 monthly commission cap: 100,000. VIP 7+, managed sub-accounts, market makers, brokers and special rates are excluded."
+          },
+          "scope": "Public conditions, not individual eligibility or payout confirmation.",
+          "reviewStatus": "current_official_read",
+          "reviewedAt": "2027-01-02T12:15:52.164203+08:00"
         }
       ],
       "officialSources": [
@@ -114,7 +165,7 @@
           "titleEn": "OKX Affiliate Program rules",
           "url": "https://www.okx.com/help/okx-affiliate-program-rules",
           "reviewStatus": "rechecked_official_primary",
-          "reviewedAt": "2026-12-02",
+          "reviewedAt": "2027-01-02T12:15:52.164203+08:00",
           "scope": "仅支持所列官方通用规则及相应适用条件，不证明小亿专属比例、某账户资格或实际到账。"
         },
         {
@@ -124,6 +175,30 @@
           "reviewStatus": "rechecked_official_primary",
           "reviewedAt": "2026-12-02",
           "scope": "仅支持所列官方通用规则及相应适用条件，不证明小亿专属比例、某账户资格或实际到账。"
+        },
+        {
+          "title": "助力人逐链接考核",
+          "titleEn": "Sub-affiliate link rules",
+          "url": "https://www.okx.com/help/sub-affiliate-link-rules",
+          "scope": "Read with the associated summary and review notice.",
+          "reviewStatus": "rechecked_official_primary",
+          "reviewedAt": "2027-01-02T12:15:52.164203+08:00"
+        },
+        {
+          "title": "推广佣金到账与查账",
+          "titleEn": "Affiliate FAQ",
+          "url": "https://www.okx.com/help/affiliate-faq",
+          "scope": "Read with the associated summary and review notice.",
+          "reviewStatus": "rechecked_official_primary",
+          "reviewedAt": "2027-01-02T12:15:52.164203+08:00"
+        },
+        {
+          "url": "https://www.okx.com/help/how-do-i-close-my-account",
+          "title": "关闭账户与资料复用",
+          "titleEn": "OKX closure FAQ",
+          "reviewStatus": "rechecked_official_primary",
+          "reviewedAt": "2027-01-02T12:22:38.680420+08:00",
+          "scope": "Account closure and identity reuse."
         }
       ],
       "requiresConfirmation": [
@@ -143,10 +218,10 @@
       "websiteGuide": "https://xiaoyi.club/exchanges/bybit/",
       "referralCode": "XIAOYI33",
       "registrationURL": "https://partner.bybit.com/b/XIAOYI33",
-      "displayedBenefit": "自动减免",
+      "displayedBenefit": "返佣 33%",
       "displayedRate": "33%",
       "rateMeaning": "按原 benefit、partner.label 与说明限定；不扩展为所有产品和账户统一比例。",
-      "catalogNote": "小亿专属方案；注册后核对账户实际费率和邀请关系。",
+      "catalogNote": "小亿渠道参考：个人合格交易 33%，每周一下午（UTC+8）核账，Bybit Pro 机构档除外。代理佣金的日结时间不适用于个人。",
       "offerSnapshotDate": "2026-12-12",
       "accountEligibilityVerified": false,
       "offerActivationVerified": false,
@@ -158,47 +233,56 @@
       "publicRuleSummaries": [
         {
           "text": {
-            "zh": "普通补填渠道邀请码仅适用于注册 14 天内、从未绑定邀请人的合资格主账户；地区及账户类型仍有限制。",
-            "en": "The standard affiliate-code addition route is limited to eligible main accounts registered within 14 days with no prior referrer. Regional and account-type restrictions apply."
+            "zh": "注册 14 天内、无邀请关系的合资格主账户可补填渠道码。好友码、机构和做市商不适用，另有地区限制。",
+            "en": "Only eligible unreferred main accounts within 14 days of registration can add an affiliate code. No friend codes, market makers or institutions. Regional limits apply."
           },
-          "scope": "Bybit Affiliate 新账户补码与条款第 7.7 条不活跃用户再激活；非普通 Referral 通用换绑。",
           "reviewStatus": "rechecked_official_primary",
-          "reviewedAt": "2026-12-02"
+          "reviewedAt": "2027-01-02",
+          "scope": "仅核对该项公开规则，不证明专属比例、个人资格或实际到账。"
         },
         {
           "text": {
-            "zh": "官方条款另有不活跃用户再激活机制，与新账户补码条件不同；不要用一个入口推断所有老账户都能办理。",
-            "en": "The affiliate terms also describe a separate inactive-user reactivation mechanism. It must not be treated as the same process as adding a code to a new account."
+            "zh": "连续 180 天无交易，原渠道关系可能终止，并非自动换绑。请先向 Bybit 确认当前归属。",
+            "en": "180 consecutive days without trades may end the relationship, not automatically replace it."
           },
-          "scope": "Bybit Affiliate 新账户补码与条款第 7.7 条不活跃用户再激活；非普通 Referral 通用换绑。",
           "reviewStatus": "rechecked_official_primary",
-          "reviewedAt": "2026-12-02"
+          "reviewedAt": "2027-01-02",
+          "scope": "仅核对该项公开规则，不证明专属比例、个人资格或实际到账。"
+        },
+        {
+          "text": {
+            "zh": "个人认证满 24 小时、目标账户未认证；近 5 天内有已关闭的 P2P 订单不能转移。转移后两账户提现和法币服务受限 24 小时。资产、邀请码、邮箱和手机号不迁移，不保证换绑，不能重复领取新户礼。",
+            "en": "Personal KYC must be at least 24 hours old and the destination unverified. A P2P order closed within the past 5 days blocks transfer. Withdrawals and fiat services are restricted on both accounts for 24 hours. Assets and codes do not transfer."
+          },
+          "reviewStatus": "rechecked_official_primary",
+          "reviewedAt": "2027-01-02",
+          "scope": "仅核对该项公开规则，不证明专属比例、个人资格或实际到账。"
         }
       ],
       "officialSources": [
         {
-          "title": "Bybit 补填及查询渠道邀请码",
-          "titleEn": "Add and check a Bybit affiliate code",
+          "title": "补填及查询渠道码",
+          "titleEn": "Add and check an affiliate code",
           "url": "https://www.bybit.com/en/help-center/article/How-to-Add-and-Check-Registered-Affiliate-Code",
           "reviewStatus": "rechecked_official_primary",
-          "reviewedAt": "2026-12-02",
-          "scope": "仅支持所列官方通用规则及相应适用条件，不证明小亿专属比例、某账户资格或实际到账。"
+          "reviewedAt": "2027-01-02",
+          "scope": "仅核对该项公开规则，不证明专属比例、个人资格或实际到账。"
         },
         {
-          "title": "Bybit 合伙人计划常见问题",
-          "titleEn": "Bybit Affiliate Program FAQ",
+          "title": "联盟计划常见问题",
+          "titleEn": "Affiliate Program FAQ",
           "url": "https://www.bybit.com/en/help-center/article/Bybit-Affiliate-Program-General-FAQ",
           "reviewStatus": "rechecked_official_primary",
-          "reviewedAt": "2026-12-02",
-          "scope": "仅支持所列官方通用规则及相应适用条件，不证明小亿专属比例、某账户资格或实际到账。"
+          "reviewedAt": "2027-01-02",
+          "scope": "仅核对该项公开规则，不证明专属比例、个人资格或实际到账。"
         },
         {
-          "title": "Bybit 合伙人条款（第 7.7 条）",
-          "titleEn": "Bybit affiliate terms (section 7.7)",
-          "url": "https://www.bybit.com/common-static/compliance/legal/BYBIT/3fcb7b9fe428a6b942aa3a92653be4d1.pdf",
+          "title": "身份转移条件",
+          "titleEn": "Identity Transfer",
+          "url": "https://www.bybit.com/en/help-center/article/How-to-Transfer-Your-Identity-to-Another-Account",
           "reviewStatus": "rechecked_official_primary",
-          "reviewedAt": "2026-12-02",
-          "scope": "仅支持所列官方通用规则及相应适用条件，不证明小亿专属比例、某账户资格或实际到账。"
+          "reviewedAt": "2027-01-02",
+          "scope": "仅核对该项公开规则，不证明专属比例、个人资格或实际到账。"
         }
       ],
       "requiresConfirmation": [
@@ -213,17 +297,17 @@
       "websiteGuide": "https://xiaoyi.club/exchanges/bitget/",
       "referralCode": "XIAOYI60",
       "registrationURL": "https://www.bitget.com/expressly?channelCode=bea6&vipCode=XIAOYI60&languageType=1&cfdMode=1&groupId=1138903",
-      "displayedBenefit": "初始 20%，联系小亿手动调整后适用以下比例",
+      "displayedBenefit": "个人渠道示例，须确认获批比例及生效时间",
       "displayedRate": "50%/60%",
-      "rateMeaning": "手动调整生效后，符合条件的现货交易返佣 50%，合约交易返佣 60%。",
-      "catalogNote": "注册初始返佣为 20%。联系小亿手动调整并确认后，现货按 50%、合约按 60% 计算。两档不叠加，以账户实际结算为准。",
+      "rateMeaning": "初始 20%、确认后现货 50% / 合约 60% 为渠道示例，不叠加。",
+      "catalogNote": "商务回复确认一例个人返佣 60%，未列市场，非普遍承诺或到账证明。VIP、特殊费率和 API 分开核实，以后台结算记录为准。",
       "offerSnapshotDate": "2026-12-18",
       "accountEligibilityVerified": false,
       "offerActivationVerified": false,
       "paymentVerified": false,
       "accountGuidance": {
-        "zh": "目前未取得适用于所有老账户的公开补绑或换绑条件。保留已有账户咨询入口，不写任意老账户可办理，也不把注销重注册作为通用步骤。",
-        "en": "No general transfer rule for all existing accounts has been verified. Confirm attribution, eligibility and the applicable offer before following the official process."
+        "zh": "网页和 App 注册时可选填推荐码；未查到适用于所有老户的改绑规则。在原账户向官方核对，勿为调档注销。 小亿渠道确认：注销成功后次日可用原手机号、邮箱和实名证件重新注册。旧版官方网页（2024）和 App 指南（2025）仍写 30 天。",
+        "en": "No general transfer rule for all existing accounts has been verified. Confirm attribution, eligibility and the applicable offer before following the official process. XiaoYi channel confirmation: the same phone, email and ID can be reused the day after successful closure. Older public web (2024) and app (2025) guides still say 30 days."
       },
       "publicRuleSummaries": [
         {
@@ -243,6 +327,15 @@
           "scope": "Source-specific public terms; personal account eligibility and offer activation are not verified.",
           "reviewStatus": "current_official_read",
           "reviewedAt": "2026-12-02T22:55:51.265583+08:00"
+        },
+        {
+          "text": {
+            "zh": "公开推广佣金最高 50%，不是个人调档。特殊费率在计划条款与问答中处理不同，应先核适用协议。",
+            "en": "The public 50% maximum concerns promotion. Special fee treatment differs between the program terms and FAQ; check the applicable agreement."
+          },
+          "scope": "Public conditions, not individual eligibility or payout confirmation.",
+          "reviewStatus": "current_official_read",
+          "reviewedAt": "2027-01-02T12:15:52.164203+08:00"
         }
       ],
       "officialSources": [
@@ -251,7 +344,7 @@
           "titleEn": "Bitget Affiliate Program Policy",
           "url": "https://www.bitget.com/support/articles/12560603824255",
           "reviewStatus": "rechecked_official_primary",
-          "reviewedAt": "2026-12-02T22:55:51.265583+08:00",
+          "reviewedAt": "2027-01-02T12:15:52.164203+08:00",
           "scope": "Read with the associated summary and review notice."
         },
         {
@@ -259,8 +352,56 @@
           "titleEn": "Bitget affiliates FAQ",
           "url": "https://www.bitget.com/support/articles/12560603882771-bitget-affiliates-faq",
           "reviewStatus": "rechecked_official_primary",
-          "reviewedAt": "2026-12-02T22:55:51.265583+08:00",
+          "reviewedAt": "2027-01-02T12:15:52.164203+08:00",
           "scope": "Read with the associated summary and review notice."
+        },
+        {
+          "title": "网页注册流程",
+          "titleEn": "Website registration",
+          "url": "https://www.bitget.com/support/articles/12560603808241",
+          "scope": "Read with the associated summary and review notice.",
+          "reviewStatus": "rechecked_official_primary",
+          "reviewedAt": "2027-01-02T12:15:52.164203+08:00"
+        },
+        {
+          "title": "手机注册流程",
+          "titleEn": "App registration",
+          "url": "https://www.bitget.com/support/articles/12560603808267",
+          "scope": "Read with the associated summary and review notice.",
+          "reviewStatus": "rechecked_official_primary",
+          "reviewedAt": "2027-01-02T12:15:52.164203+08:00"
+        },
+        {
+          "title": "VIP 等级与体验卡",
+          "titleEn": "VIP FAQ",
+          "url": "https://www.bitget.com/support/articles/12560603901810",
+          "scope": "Read with the associated summary and review notice.",
+          "reviewStatus": "rechecked_official_primary",
+          "reviewedAt": "2027-01-02T12:15:52.164203+08:00"
+        },
+        {
+          "title": "交易手续费",
+          "titleEn": "Trading fees",
+          "url": "https://www.bitget.com/support/articles/12560603892734",
+          "scope": "Read with the associated summary and review notice.",
+          "reviewStatus": "rechecked_official_primary",
+          "reviewedAt": "2027-01-02T12:15:52.164203+08:00"
+        },
+        {
+          "url": "https://www.bitget.com/support/articles/12560603807406",
+          "title": "旧版网页指南（2024）",
+          "titleEn": "Bitget web guide (2024)",
+          "reviewStatus": "rechecked_official_primary",
+          "reviewedAt": "2027-01-02T12:22:38.680420+08:00",
+          "scope": "Earlier public guidance; not evidence of an individual exception."
+        },
+        {
+          "url": "https://www.bitget.com/support/articles/12560603821825",
+          "title": "旧版 App 指南（2025）",
+          "titleEn": "Bitget app guide (2025)",
+          "reviewStatus": "rechecked_official_primary",
+          "reviewedAt": "2027-01-02T12:22:38.680420+08:00",
+          "scope": "Earlier public guidance; not evidence of an individual exception."
         }
       ],
       "requiresConfirmation": [
@@ -279,10 +420,10 @@
       "websiteGuide": "https://xiaoyi.club/exchanges/gate/",
       "referralCode": "XIAOYIYI",
       "registrationURL": "https://www.gatesites.net/zh/share/xiaoyi",
-      "displayedBenefit": "合伙人自动减免",
+      "displayedBenefit": "获批后示例",
       "displayedRate": "50%/70%",
-      "rateMeaning": "按原 benefit、partner.label 与说明限定；不扩展为所有产品和账户统一比例。",
-      "catalogNote": "小亿合伙人方案，需完成设置；比例与到账记录以账户后台为准。",
+      "rateMeaning": "现货 50%、合约 70% 仅为获批后示例，不是注册即享。按后台确认的产品、比例和生效时间核算。",
+      "catalogNote": "VIP 11 起不计代理佣金；现货与合约 API 分别核对。代理后台每小时更新，不代表个人到账。以后台结算记录为准。",
       "offerSnapshotDate": "2026-12-12",
       "accountEligibilityVerified": false,
       "offerActivationVerified": false,
@@ -309,6 +450,60 @@
           "scope": "Source-specific public terms; personal account eligibility and offer activation are not verified.",
           "reviewStatus": "current_official_read",
           "reviewedAt": "2026-12-02T22:55:51.265583+08:00"
+        },
+        {
+          "text": {
+            "zh": "VIP 11（含）以上和观察期内的交易不产生代理佣金。",
+            "en": "No affiliate commission on trades at VIP 11 or above or during the observation period."
+          },
+          "reviewStatus": "rechecked_official_primary",
+          "reviewedAt": "2027-01-02",
+          "scope": "仅核对该项公开规则，不证明专属比例、个人资格或实际到账。"
+        },
+        {
+          "text": {
+            "zh": "API 和经纪商交易可能造成成交量与手续费不对应，须按产品核对计佣记录。",
+            "en": "API and broker volume can differ from the commission basis. Check each market."
+          },
+          "reviewStatus": "rechecked_official_primary",
+          "reviewedAt": "2027-01-02",
+          "scope": "仅核对该项公开规则，不证明专属比例、个人资格或实际到账。"
+        },
+        {
+          "text": {
+            "zh": "添加下级超级代理商须本人同意；现货及创新区或合约的设置比例大于 65% 时，须提交资料并通过审核。",
+            "en": "Adding a sub-affiliate requires consent; setting a Spot/Innovation or Futures rate above 65% requires documentation and approval."
+          },
+          "reviewStatus": "rechecked_official_primary",
+          "reviewedAt": "2027-01-02",
+          "scope": "仅核对该项公开规则，不证明专属比例、个人资格或实际到账。"
+        },
+        {
+          "text": {
+            "zh": "普通「超级返佣」从 2027-01-01 08:00（UTC+8）起，现货和合约各为双方合计 20%，不是每人 20%，也不是超级代理档位。",
+            "en": "From 2027-01-01 08:00 UTC+8, ordinary Super Rebates for spot and futures total 20% shared between both parties."
+          },
+          "reviewStatus": "rechecked_official_primary",
+          "reviewedAt": "2027-01-02",
+          "scope": "仅核对该项公开规则，不证明专属比例、个人资格或实际到账。"
+        },
+        {
+          "text": {
+            "zh": "代理后台每小时更新，不代表个人到账。以后台结算记录为准。",
+            "en": "Hourly dashboard updates do not establish a time for personal credits."
+          },
+          "reviewStatus": "rechecked_official_primary",
+          "reviewedAt": "2027-01-02",
+          "scope": "仅核对该项公开规则，不证明专属比例、个人资格或实际到账。"
+        },
+        {
+          "text": {
+            "zh": "已有其他上级、地区或风控限制可能阻止添加下级。",
+            "en": "Existing attribution, regional restrictions or risk controls may prevent onboarding."
+          },
+          "reviewStatus": "rechecked_official_primary",
+          "reviewedAt": "2027-01-02",
+          "scope": "仅核对该项公开规则，不证明专属比例、个人资格或实际到账。"
         }
       ],
       "officialSources": [
@@ -319,6 +514,54 @@
           "reviewStatus": "rechecked_official_primary",
           "reviewedAt": "2026-12-02T22:55:51.265583+08:00",
           "scope": "Read with the associated summary and review notice."
+        },
+        {
+          "title": "没有佣金的原因",
+          "titleEn": "Gate commission exclusions",
+          "url": "https://www.gate.com/zh/help/referral/referral_faq/45202",
+          "reviewStatus": "rechecked_official_primary",
+          "reviewedAt": "2027-01-02",
+          "scope": "仅核对该项公开规则，不证明专属比例、个人资格或实际到账。"
+        },
+        {
+          "title": "成交量与手续费差异",
+          "titleEn": "Gate volume and fees",
+          "url": "https://www.gate.com/zh/help/referral/referral_faq/45195",
+          "reviewStatus": "rechecked_official_primary",
+          "reviewedAt": "2027-01-02",
+          "scope": "仅核对该项公开规则，不证明专属比例、个人资格或实际到账。"
+        },
+        {
+          "title": "添加下级超级代理商",
+          "titleEn": "Sub-affiliate approval",
+          "url": "https://www.gate.com/zh/help/referral/referral_faq/45193",
+          "reviewStatus": "rechecked_official_primary",
+          "reviewedAt": "2027-01-02",
+          "scope": "仅核对该项公开规则，不证明专属比例、个人资格或实际到账。"
+        },
+        {
+          "title": "超级返佣调整公告",
+          "titleEn": "Super Rebates adjustment",
+          "url": "https://www.gate.com/zh/announcements/article/103290",
+          "reviewStatus": "rechecked_official_primary",
+          "reviewedAt": "2027-01-02",
+          "scope": "仅核对该项公开规则，不证明专属比例、个人资格或实际到账。"
+        },
+        {
+          "title": "后台更新频率",
+          "titleEn": "Dashboard updates",
+          "url": "https://www.gate.com/zh/help/referral/referral_faq/45215",
+          "reviewStatus": "rechecked_official_primary",
+          "reviewedAt": "2027-01-02",
+          "scope": "仅核对该项公开规则，不证明专属比例、个人资格或实际到账。"
+        },
+        {
+          "title": "添加代理失败",
+          "titleEn": "Sub-affiliate onboarding limits",
+          "url": "https://www.gate.com/zh/help/referral/referral_faq/45208",
+          "reviewStatus": "rechecked_official_primary",
+          "reviewedAt": "2027-01-02",
+          "scope": "仅核对该项公开规则，不证明专属比例、个人资格或实际到账。"
         }
       ],
       "requiresConfirmation": [
@@ -338,7 +581,7 @@
       "displayedBenefit": "合伙人自动减免",
       "displayedRate": "65%",
       "rateMeaning": "按原 benefit、partner.label 与说明限定；不扩展为所有产品和账户统一比例。",
-      "catalogNote": "小亿专属方案，需完成设置；产品及API交易适用范围先联系确认。",
+      "catalogNote": "小亿专属方案，需完成合伙人确认后享最高 65%；VIP 5（含）以上不返（可申请锁 VIP），结算时间以后台结算记录为准。",
       "offerSnapshotDate": "2026-12-12",
       "accountEligibilityVerified": false,
       "offerActivationVerified": false,
@@ -439,10 +682,10 @@
       "websiteGuide": "https://xiaoyi.club/exchanges/mexc/",
       "referralCode": "mexc-xiaoyi",
       "registrationURL": "https://www.mexc.com/zh-MY/acquisition/custom-sign-up?shareCode=mexc-xiaoyi",
-      "displayedBenefit": "合伙人邀请返佣",
-      "displayedRate": "70%",
-      "rateMeaning": "通过小亿合伙人通道注册并完成 UID 确认激活后，符合条件的现货与合约交易最高按 70% 返佣口径估算。",
-      "catalogNote": "合伙人返佣最高 70%（现货/合约）；注册实名后须提交 UID 经小亿确认激活，零费活动币对不产佣，以账户实际结算为准。",
+      "displayedBenefit": "个人自返 20%",
+      "displayedRate": "20%",
+      "rateMeaning": "个人交易者通过 mexc-xiaoyi 注册享现货与合约 20% 返佣（现货 API 无返佣｜合约 API 无返佣｜手动交易有返佣）；70% 属于对外推广合伙人计划，严禁自刷自返。",
+      "catalogNote": "个人初始返佣 20%（现货 API 无返佣、合约 API 无返佣、手动交易有返佣）；零费活动币对与体验金不产佣，结算时间以后台结算记录为准。",
       "offerSnapshotDate": "2026-12-28",
       "accountEligibilityVerified": false,
       "offerActivationVerified": false,
@@ -520,10 +763,10 @@
       "websiteGuide": "https://xiaoyi.club/exchanges/htx/",
       "referralCode": "XIAOYI",
       "registrationURL": "https://www.htx.org.pl/invite/zh-cn/1h?invite_code=xiaoyi",
-      "displayedBenefit": "主账户自动减免",
+      "displayedBenefit": "合伙人确认后 50%/60%",
       "displayedRate": "50%/60%",
-      "rateMeaning": "主账户自动减免：现货 50% / 合约 60%（通过实测可用的 htx.org.pl 官方邀请入口注册并带入 xiaoyi 即生效）；不扩展为所有特殊产品和账户统一比例。",
-      "catalogNote": "主账户自动减免 50%/60%（现货 50% / 合约 60%），注册页确认邀请码 xiaoyi 即可生效。",
+      "rateMeaning": "需完成合伙人设置确认后按现货 50% / 合约 60% 返佣（通过实测可用的 htx.org.pl 官方邀请入口注册并带入 xiaoyi）；普通个人 VIP 无停返限制（高 Prime 等级逐单确认），结算时间以后台结算记录为准。",
+      "catalogNote": "需完成合伙人设置确认后享现货 50% / 合约 60%（requiresPartnerSetup: true）；普通个人 VIP 无停返限制，结算时间以后台结算记录为准。",
       "offerSnapshotDate": "2026-12-12",
       "accountEligibilityVerified": false,
       "offerActivationVerified": false,
@@ -594,8 +837,8 @@
       "registrationURL": "https://app.hyperliquid.xyz/join/XIAOYI",
       "displayedBenefit": "自动减免",
       "displayedRate": "4%",
-      "rateMeaning": "按原 benefit、partner.label 与说明限定；不扩展为所有产品和账户统一比例。",
-      "catalogNote": "4%减免适用于前2,500万美元交易量；金库与子账户不适用。",
+      "rateMeaning": "主钱包累计前 $25M 手续费直减 4%，金库和子账户不适用。",
+      "catalogNote": "费率按滚动 14 天定级，与累计推荐额度分开。查看 referredBy 和 activeReferralDiscount。",
       "offerSnapshotDate": "2026-12-12",
       "accountEligibilityVerified": false,
       "offerActivationVerified": false,
@@ -613,6 +856,15 @@
           "scope": "Source-specific public terms; personal account eligibility and offer activation are not verified.",
           "reviewStatus": "current_official_read",
           "reviewedAt": "2026-12-02T22:57:00.813900+08:00"
+        },
+        {
+          "text": {
+            "zh": "创建推荐码需 $10,000 成交量。邀请奖励按受邀人前 $1B 内扣除折扣后的手续费计 10%，累计超过 $1 后可领到现货余额。",
+            "en": "Creating a code requires $10,000 volume. Referrers earn 10% of fees net of discounts on the first $1B; claim over $1 to spot."
+          },
+          "scope": "Public conditions, not individual eligibility or payout confirmation.",
+          "reviewStatus": "current_official_read",
+          "reviewedAt": "2027-01-02T12:15:52.164203+08:00"
         }
       ],
       "officialSources": [
@@ -620,9 +872,25 @@
           "title": "Hyperliquid 官方 Referrals 文档",
           "titleEn": "Hyperliquid 官方 Referrals 文档",
           "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/referrals",
-          "reviewStatus": "current_official_read",
-          "reviewedAt": "2026-12-02T22:57:00.813900+08:00",
+          "reviewStatus": "rechecked_official_primary",
+          "reviewedAt": "2027-01-02T12:15:52.164203+08:00",
           "scope": "Read with the associated summary and review notice."
+        },
+        {
+          "title": "费用与阶梯",
+          "titleEn": "Trading fees",
+          "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees",
+          "scope": "Read with the associated summary and review notice.",
+          "reviewStatus": "rechecked_official_primary",
+          "reviewedAt": "2027-01-02T12:15:52.164203+08:00"
+        },
+        {
+          "title": "账户费率、推荐关系与成交接口",
+          "titleEn": "Info endpoint",
+          "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint",
+          "scope": "Read with the associated summary and review notice.",
+          "reviewStatus": "rechecked_official_primary",
+          "reviewedAt": "2027-01-02T12:15:52.164203+08:00"
         }
       ],
       "requiresConfirmation": [

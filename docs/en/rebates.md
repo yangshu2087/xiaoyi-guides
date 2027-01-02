@@ -16,7 +16,7 @@ Reference date: 2026-12-02. Check account eligibility before applying. Opening a
 Check the current referral relationship before selecting a code-addition, existing-user application or reactivation route. Each route has its own conditions.
 
 - [Binance](binance.md): new-account code addition, low-activity applications and inactive-user reactivation are separate routes.
-- [OKX](okx.md): the new-account code and dedicated existing-account entry differ.
+- [OKX](okx.md): new and eligible existing-account routes are unified under `XIAOYI20` (OKX DEX separately uses `XIAOYIYI`).
 - [Bybit](bybit.md): adding an affiliate code within 14 days is limited to eligible accounts.
 
 ## When a payment is missing
@@ -25,4 +25,4 @@ Compare eligible fee records, the confirmed rate, payment timing and actual sett
 
 Example: paid fees of 100 USDT, eligible fees of 80 USDT and a confirmed 20% rebate give an estimated rebate of 16 USDT and net fees of 84 USDT. This is a calculation, not payment confirmation. Funding and slippage are separate costs. [Run the local tool](../../tools/README.en.md).
 
-The [12-exchange JSON snapshot](../../data/public-exchanges.json) retains source links and review limits. Current Aster, HTX, and Lighter signup routes have been live-verified; remaining account-specific checks are explicitly labelled. Official references are also listed in [the verification hub](https://cryptorebate.app/ai-info/).
+The [12-exchange JSON snapshot](../../data/public-exchanges.json) retains source links and review limits. See the [entry and policy checks](../verification-2027-01-02.md). A past prefill does not establish current attribution, rates or payment. Official references are also listed in [the verification hub](https://cryptorebate.app/ai-info/).

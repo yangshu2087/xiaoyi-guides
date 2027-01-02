@@ -82,18 +82,51 @@ class GridTests(unittest.TestCase):
 
 
 class BinanceTests(unittest.TestCase):
+    def test_default_zero_rebate_neutral_base_fees(self):
+        regular = binance("0")
+        self.assertEqual(regular["requestedRebatePercent"], "0")
+        self.assertEqual(regular["effectiveRebatePercent"], "0")
+        self.assertEqual((regular["netMakerPercent"], regular["netTakerPercent"]), ("0.02", "0.05"))
+        self.assertEqual(regular["netMakerPercent"], regular["baseMakerPercent"])
+        self.assertEqual(regular["netTakerPercent"], regular["baseTakerPercent"])
+        self.assertFalse(regular["vip3CliffTriggered"])
+        self.assertIsNone(regular["cliffWarning"])
+
+        for market, vip, expected_maker, expected_taker in [
+            ("spot", 2, "0.06", "0.075"),
+            ("futures", 2, "0.0144", "0.036"),
+            ("futures", 3, "0.0108", "0.0288"),
+            ("usdc-m", 3, "0", "0.02304"),
+        ]:
+            with self.subTest(market=market, vip=vip):
+                result = binance(vip, market, bnb=True)
+                self.assertEqual(result["requestedRebatePercent"], "0")
+                self.assertEqual(result["effectiveRebatePercent"], "0")
+                self.assertEqual(result["netMakerPercent"], result["afterBnbMakerPercent"])
+                self.assertEqual(result["netTakerPercent"], result["afterBnbTakerPercent"])
+                self.assertEqual((result["netMakerPercent"], result["netTakerPercent"]), (expected_maker, expected_taker))
+                self.assertFalse(result["vip3CliffTriggered"])
+                self.assertIsNone(result["cliffWarning"])
+
     def test_default_and_market_aliases(self):
         regular = binance("0")
         self.assertEqual((regular["vipLevel"], regular["tierLabel"]), (0, "Regular"))
         self.assertEqual(regular["market"], "usdt_m_futures")
         self.assertFalse(regular["bnbDiscountApplied"])
         self.assertEqual(regular["bnbDiscountPercent"], "0")
-        self.assertEqual((regular["netMakerPercent"], regular["netTakerPercent"]), ("0.016", "0.04"))
+        self.assertEqual(regular["requestedRebatePercent"], "0")
+        self.assertEqual(regular["effectiveRebatePercent"], "0")
+        self.assertEqual((regular["netMakerPercent"], regular["netTakerPercent"]), ("0.02", "0.05"))
         self.assertFalse(regular["vip3CliffTriggered"])
+
+        simulated = binance("0", rebate_percent="20")
+        self.assertEqual((simulated["netMakerPercent"], simulated["netTakerPercent"]), ("0.016", "0.04"))
+
         for alias, market in [(" Spot ", "spot"), ("FUTURES", "usdt_m_futures"),
                               (" UsDt-M ", "usdt_m_futures"), ("USDC-M", "usdc_m_futures")]:
             with self.subTest(alias=alias):
                 self.assertEqual(binance("1", alias), binance(1, market))
+                self.assertEqual(binance("1", alias, rebate_percent="20"), binance(1, market, rebate_percent="20"))
 
     def test_bnb_net_rates_by_market_and_tier(self):
         cases = [
@@ -108,7 +141,7 @@ class BinanceTests(unittest.TestCase):
         ]
         for market, vip, maker, taker in cases:
             with self.subTest(market=market, vip=vip):
-                result = binance(vip, market, bnb=True)
+                result = binance(vip, market, bnb=True, rebate_percent="20")
                 self.assertTrue(result["bnbDiscountApplied"])
                 self.assertEqual(result["bnbDiscountPercent"], "25" if market == "spot" else "10")
                 self.assertEqual((result["netMakerPercent"], result["netTakerPercent"]), (maker, taker))
@@ -139,14 +172,14 @@ class BinanceTests(unittest.TestCase):
             self.assertIn(fragment, after["cliffWarning"])
 
     def test_usdt_vip4_cheaper_and_high_rebate_inversion(self):
-        result = binance(4, "usdt-m", bnb=True)
+        result = binance(4, "usdt-m", bnb=True, rebate_percent="20")
         self.assertEqual(result["netTakerPercent"], "0.027")
         self.assertEqual(result["vip2ReferenceNetTakerPercent"], "0.0288")
         self.assertEqual(result["vsVip2TakerDiffPercentPoints"], "-0.0018")
         self.assertEqual(result["vsVip2TakerRelativeChangePercent"], "-6.25")
         self.assertFalse(result["vip3CliffTriggered"])
         self.assertIsNone(result["cliffWarning"])
-        result = binance(5, bnb=True)
+        result = binance(5, bnb=True, rebate_percent="20")
         self.assertEqual(result["netTakerPercent"], "0.0243")
         self.assertEqual(result["vsVip2TakerRelativeChangePercent"], "-15.63")
         self.assertFalse(result["vip3CliffTriggered"])
@@ -161,7 +194,7 @@ class BinanceTests(unittest.TestCase):
         self.assertIn("exceeds VIP 2", inverted["cliffWarning"])
 
     def test_spot_vip3_is_cheaper(self):
-        result = binance(3, "spot", bnb=True)
+        result = binance(3, "spot", bnb=True, rebate_percent="20")
         self.assertEqual(result["netTakerPercent"], "0.045")
         self.assertEqual(result["vip2ReferenceNetTakerPercent"], "0.06")
         self.assertEqual(result["vsVip2TakerDiffPercentPoints"], "-0.015")
@@ -172,11 +205,11 @@ class BinanceTests(unittest.TestCase):
     def test_usdc_vip3_plateau_and_zero_maker(self):
         for vip in range(10):
             with self.subTest(vip=vip):
-                result = binance(vip, "usdc-m", bnb=True)
+                result = binance(vip, "usdc-m", bnb=True, rebate_percent="20")
                 for key in ("baseMakerPercent", "afterBnbMakerPercent", "netMakerPercent"):
                     self.assertEqual(result[key], "0")
                 self.assertEqual(result["vip3CliffTriggered"], vip == 3)
-        result = binance(3, "usdc_m_futures", bnb=True)
+        result = binance(3, "usdc_m_futures", bnb=True, rebate_percent="20")
         self.assertEqual(result["netTakerPercent"], "0.02304")
         self.assertEqual(result["vip2ReferenceNetTakerPercent"], "0.02304")
         self.assertEqual(result["vsVip2TakerDiffPercentPoints"], "0")
@@ -245,11 +278,21 @@ class CommandLineTests(unittest.TestCase):
                                           "--market", market, "--bnb", "--rebate-percent", "20"],
                                          capture_output=True, text=True)
                 self.assertEqual(process.returncode, 0, process.stderr)
-                self.assertEqual(json.loads(process.stdout), binance(vip, market, bnb=True))
-        process = subprocess.run([sys.executable, str(self.tool), "binance", "--vip", "0"],
-                                 capture_output=True, text=True)
-        self.assertEqual(process.returncode, 0, process.stderr)
-        self.assertEqual(json.loads(process.stdout), binance(0))
+                self.assertEqual(json.loads(process.stdout), binance(vip, market, bnb=True, rebate_percent="20"))
+        # Default CLI omits --rebate-percent and must default to 0% neutral base fees.
+        for args, expected in [
+            (["binance", "--vip", "0"], binance(0)),
+            (["binance", "--vip", "2", "--market", "futures", "--bnb"], binance(2, "futures", bnb=True)),
+            (["binance", "--vip", "3", "--market", "futures", "--bnb"], binance(3, "futures", bnb=True)),
+        ]:
+            with self.subTest(args=args):
+                process = subprocess.run([sys.executable, str(self.tool), *args],
+                                         capture_output=True, text=True)
+                self.assertEqual(process.returncode, 0, process.stderr)
+                payload = json.loads(process.stdout)
+                self.assertEqual(payload["requestedRebatePercent"], "0")
+                self.assertEqual(payload["effectiveRebatePercent"], "0")
+                self.assertEqual(payload, expected)
 
     def test_binance_cli_rejects_invalid_inputs(self):
         cases = [[], ["--vip", "3", "--market", "coin-m"], ["--vip", "2", "--bnb", "false"]]

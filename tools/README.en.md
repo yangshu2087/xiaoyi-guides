@@ -57,7 +57,7 @@ python3 tools/costs.py binance --vip 3 --market futures --bnb --rebate-percent 2
 - `--vip` requires a single integer from 0 (Regular) through 9.
 - `--market` defaults to `futures`, equivalent to `usdt-m` or `usdt_m_futures`. Other options are `spot`, `usdc-m` and `usdc_m_futures`. Case and surrounding whitespace are ignored.
 - `--bnb` multiplies Spot fees by 0.75 or Futures fees by 0.90. Omit it to skip BNB.
-- `--rebate-percent` takes a decimal string from 0 to 100 and defaults to `20`. At VIP ≥ 3, the tool retains the request and sets `effectiveRebatePercent` to `0`.
+- `--rebate-percent` takes a decimal string from 0 to 100 and defaults to `0` (neutral official base fees). Pass `--rebate-percent 20` explicitly for conditional rebate simulations. At VIP ≥ 3, the tool retains the request and sets `effectiveRebatePercent` to `0`.
 
 Net rate = base rate × BNB payment factor × (1 − effective rebate ÷ 100). The tool returns a `cliffWarning` at VIP ≥ 3 whenever the net taker rate ties (zero-savings plateau) or exceeds the VIP 2 reference.
 `vsVip2TakerDiffPercentPoints` gives the exact difference in percentage points, here `0`. The relative change in `vsVip2TakerRelativeChangePercent` uses half-up rounding to two places.
@@ -68,8 +68,12 @@ A 100% rebate makes the VIP 2 reference zero, so the relative change is undefine
 ```python
 from tools.costs import binance, grid, rebate
 
-assert binance(2, bnb=True)["netTakerPercent"] == "0.0288"
-assert binance("3", "usdt-m", bnb=True)["vip3CliffTriggered"] is True
+# Default 0% rebate (R1 official base / BNB-discounted rates)
+assert binance(2, bnb=True)["effectiveRebatePercent"] == "0"
+assert binance(2, bnb=True)["netTakerPercent"] == "0.036"
+# Explicit 20% conditional rebate simulation (R2 VIP 3 plateau check)
+assert binance(2, bnb=True, rebate_percent="20")["netTakerPercent"] == "0.0288"
+assert binance("3", "usdt-m", bnb=True, rebate_percent="20")["vip3CliffTriggered"] is True
 assert rebate("100", "80", "20", "USDT")["estimatedRebate"] == "16"
 assert grid("1", "100", "102", "0.1", "0.1", "USDT", extra_costs="2")["resultAfterSpecifiedCosts"] == "-0.202"
 ```

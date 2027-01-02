@@ -4,7 +4,11 @@
 
 XiaoYi Quant (小亿量化) maintains this public summary for XiaoYi Rebates / CryptoRebate. [English Hyperliquid Guide](https://cryptorebate.app/exchanges/hyperliquid/) · [Chinese Guide](https://xiaoyi.club/exchanges/hyperliquid/).
 
-Document updated: 2026-12-28. Direct registration: [Open Hyperliquid with code XIAOYI](https://app.hyperliquid.xyz/join/XIAOYI) (**4%** protocol fee discount on the first $25M main-wallet volume). Source-specific review dates appear below; unchanged December 2 references have not been relabeled.
+Document updated: 2027-01-02. Direct registration: [Open Hyperliquid with code XIAOYI](https://app.hyperliquid.xyz/join/XIAOYI) (**4%** protocol fee discount on the first $25M main-wallet volume). Source-specific review dates appear below; unchanged December 2 references have not been relabeled.
+
+[Fee tiers](https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees) use rolling 14-day volume at UTC day end. Spot counts double and sub-account volume counts for tiering, not for sharing the discount. Creating a code requires $10,000 of volume. Referrers earn 10% of discounted fees on the first $1B and can claim over $1 to spot.
+
+[API checks](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint): verify referredBy, activeReferralDiscount and the actual fill fee, which already includes builderFee.
 
 ## Before applying
 

@@ -1,10 +1,12 @@
 {
   "schemaVersion": "2.0",
   "layer": "research_fee_schedules",
+  "dataLayer": "R1_official_base_fees",
+  "assumedRebatePct": "0",
   "containsReferralData": false,
   "updatedAt": "2026-12-16",
   "license": "MIT",
-  "methodology": "One reference tier per venue. Rates are percentages of traded notional before discounts. Token discounts are percentages of fees and are recorded separately. Rates may vary by pair or region. A null effectiveDate means no effective date is specified.",
+  "methodology": "One reference tier per venue. Rates are percentages of traded notional before discounts (0% rebate). Token discounts are percentages of fees and are recorded separately. Rates may vary by pair or region. JSON null values (empty cells in CSV) indicate no separate value is specified.",
   "exchanges": [
     {
       "exchangeId": "binance",
@@ -54,7 +56,7 @@
       "spotTakerPct": 0.1,
       "futuresMakerPct": 0.02,
       "futuresTakerPct": 0.055,
-      "nativeTokenSymbol": "",
+      "nativeTokenSymbol": null,
       "nativeTokenSpotDiscountPct": 0,
       "nativeTokenFuturesDiscountPct": 0,
       "officialFeeScheduleUrl": "https://www.bybit.com/en/help-center/article/Bybit-Trading-Fee-Structure",
@@ -110,7 +112,7 @@
       "spotMakerPct": 0.05,
       "spotTakerPct": 0.05,
       "futuresMakerPct": 0.01,
-      "futuresTakerPct": 0.04,
+      "futuresTakerPct": 0.02,
       "nativeTokenSymbol": "MX",
       "nativeTokenSpotDiscountPct": 20,
       "nativeTokenFuturesDiscountPct": 20,
@@ -118,7 +120,7 @@
       "officialFuturesFeeUrl": "https://www.mexc.com/fee",
       "effectiveDate": null,
       "reviewedAt": "2026-12-16",
-      "changelogNote": "Rates vary by pair. The 20% MX futures discount excludes API orders."
+      "changelogNote": "Rates vary by pair. Base futures taker fee updated to 0.02%; the 20% MX futures discount excludes API orders."
     },
     {
       "exchangeId": "kucoin",
@@ -168,7 +170,7 @@
       "spotTakerPct": 0.07,
       "futuresMakerPct": 0.015,
       "futuresTakerPct": 0.045,
-      "nativeTokenSymbol": "",
+      "nativeTokenSymbol": null,
       "nativeTokenSpotDiscountPct": 0,
       "nativeTokenFuturesDiscountPct": 0,
       "officialFeeScheduleUrl": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees",
@@ -187,7 +189,7 @@
       "spotTakerPct": 0.1,
       "futuresMakerPct": 0.02,
       "futuresTakerPct": 0.05,
-      "nativeTokenSymbol": "",
+      "nativeTokenSymbol": null,
       "nativeTokenSpotDiscountPct": 0,
       "nativeTokenFuturesDiscountPct": 0,
       "officialFeeScheduleUrl": "https://support.backpack.exchange/exchange/trading/trading-fees",
@@ -206,7 +208,7 @@
       "spotTakerPct": 0.1,
       "futuresMakerPct": 0.0,
       "futuresTakerPct": 0.04,
-      "nativeTokenSymbol": "",
+      "nativeTokenSymbol": null,
       "nativeTokenSpotDiscountPct": 0,
       "nativeTokenFuturesDiscountPct": 0,
       "officialFeeScheduleUrl": "https://docs.asterdex.com/",

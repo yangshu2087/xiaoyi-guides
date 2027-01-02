@@ -10,12 +10,12 @@
 
 每层每家交易所一行，按 `exchangeId` 一一关联。`tier` 沿用目录分组，实际费率档位见 `feeTierLabel`。所有 `Pct` 值均为百分数，`0.05` 表示 0.05%。
 
-1. **纯研究费率** [CSV](research-fee-schedules-2026.csv) · [JSON](research-fee-schedules-2026.json) 记录现货和合约的基础挂单、吃单费率，单列平台币抵扣比例，不含邀请码或注册链接。`officialFeeScheduleUrl` 与 `officialFuturesFeeUrl` 指向全球官方来源，共用费率页时两列相同。`effectiveDate` 未知时 CSV 留空、JSON 写 `null`。`reviewedAt` 为快照核对日期。
-2. **渠道权益** [CSV](exchanges-fees-2026.csv) · [JSON](exchanges-fees-2026.json) 保留原有 20 列，末尾追加 `exchangeId`（等于 `id`）和 `officialFeeScheduleUrl`。净吃单费率 = 基础吃单费率 ×（1 − 对应个人返还比例 ÷ 100），未叠加平台币抵扣。Bitget、Gate、MEXC、KuCoin 的 `requiresPartnerSetup` 为真，其余 8 家为假。`checkedAt` 保留渠道快照日期。
+1. **纯研究费率（R1 官方基础费率，0% 返佣）** [CSV](research-fee-schedules-2026.csv) · [JSON](research-fee-schedules-2026.json) 记录现货和合约的基础挂单、吃单费率，单列平台币抵扣比例，不含邀请码或注册链接。`officialFeeScheduleUrl` 与 `officialFuturesFeeUrl` 指向全球官方来源，共用费率页时两列相同。缺失/不适用字段（如 `effectiveDate`、`nativeTokenSymbol`）在 CSV 中留空单元格、在 JSON 中写 `null`。`reviewedAt` 为快照核对日期。
+2. **渠道权益** [CSV](exchanges-fees-2026.csv) · [JSON](exchanges-fees-2026.json) 保留原有 20 列，末尾追加 `exchangeId`（等于 `id`）和 `officialFeeScheduleUrl`。净吃单费率 = 基础吃单费率 ×（1 − 对应个人返还比例 ÷ 100），未叠加平台币抵扣。Bitget、Gate、KuCoin、HTX 的 `requiresPartnerSetup` 为真（MEXC 个人初始自返 20%），缺失/不适用数值字段在 CSV 中留空单元格、在 JSON 中写 `null`。`checkedAt` 保留渠道快照日期。
 
 [Lighter 标准账户普通订单](https://docs.lighter.xyz/trading/trading-fees)费率为 0%，表中使用付费 Advanced 档的 0.004% 挂单和 0.028% 吃单。[MEXC 的 MX 合约抵扣](https://www.mexc.com/learn/article/how-to-use-mx-for-trading-fee-discounts/1)不适用于 API 订单。交易对和地区可能影响实际费率。
 
-从仓库根目录运行 `python3 tools/sync_datasets.py` 可重建 Kaggle 和 Hugging Face 的六份脱敏 ML 镜像文件：自动剥离 `referralCode`、`signupUrl`、`signupUrlGlobal`、`signupPaused` 及币安顶层推广字段，并将镜像中 `binance-fee-tiers-2026` 的 `xiaoyi20RebatePct` 重命名为中性列名 `tierRebatePct`。运行 `python3 datasets/kaggle/binance-vip3-fee-cliff-simulation.py` 可比较两层费率并复算合约费用。
+从仓库根目录运行 `python3 tools/sync_datasets.py` 可重建 Kaggle 和 Hugging Face 的十份脱敏 ML 镜像文件（含新增的 [VIP/API 资格表](rebate-eligibility-2026.csv) 与 [UTC+8 结算时间表](rebate-settlement-2026.csv)）：通过显式字段白名单自动剥离 `referralCode`、`signupUrl`、`signupUrlGlobal`、`signupPaused`、`partnerPrograms` 及币安顶层推广字段，将镜像中 `binance-fee-tiers-2026` 的 `xiaoyi20RebatePct` 重命名为中性列名 `tierRebatePct`，并对纯英文研究表强制零 CJK 字符、RFC 4180 空单元格与真实 JSON `null` 校验。运行 `python3 datasets/kaggle/binance-vip3-fee-cliff-simulation.py` 可比较两层费率并复算合约费用。
 
 ## 公开规则快照
 
@@ -34,7 +34,7 @@
 
 ## Binance VIP 0–9 费率表 / Binance fee tiers
 
-[binance-fee-tiers-2026.csv](binance-fee-tiers-2026.csv) 和 [binance-fee-tiers-2026.json](binance-fee-tiers-2026.json) 是 2026-12-12 的模型快照。
+[binance-fee-tiers-2026.csv](binance-fee-tiers-2026.csv) 和 [binance-fee-tiers-2026.json](binance-fee-tiers-2026.json) 是 2026-12-12 的模型快照，并在顶层 `dataLayers` 明确区分 **R1（官方基础费率，0% 返佣）** 与 **R2（显式 20% 条件模拟，VIP 0–2 适用、VIP 3+ 归零）**。
 两份文件按现货、USDT-M 合约、USDC-M 永续合约排列，每个市场按 VIP 0–9 升序列出，共 30 行。用 `(market, vipLevel)` 唯一定位一行。
 CSV 使用 UTF-8、逗号分隔、首行字段名。JSON 的 `rows` 同序同字段，等级为整数，标志为布尔值，CSV 中写作 `true` 或 `false`。
 所有比例都是十进制字符串，单位为百分数，`0.0288` 表示 0.0288%，`20` 表示 20%。读取时保留文本或使用 `Decimal`。
@@ -79,4 +79,4 @@ JSON 顶层 `updatedAt` 和 `exchange` 标明快照日期与平台。`officialRe
 
 2026-12-06：补齐 11 家交易所独立官网指南地址与统一品牌身份；只为本次实际复核来源更新日期。KuCoin 补 Broker 协议及普通 Referral 范围，Backpack 补领取时间说明；HTX 与股票永续未确认事项继续保留。`snapshotDate` / `offerSnapshotDate` 保留原方案日期，`updatedAt` 是数据文件编辑日期。
 
-2026-12-10：同步 Binance（`XIAOYI50`，早期官方码 `XIAOYI20` 仍有效，自动减免 20%）、OKX（`XIAOYI20` 自动减免 20%，老账户 `1899951` 路径单独保留）、Bitget（`XIAOYI60` 原文为自动减免，已于 12 月 18 日更正为初始 20%，手动调整生效后 50%/60%）三组新用户主入口方案，并新增 `exchanges-fees-2026.csv` / `exchanges-fees-2026.json` 公开费率对比数据集（记录 `requiresPartnerSetup` 与 Hyperliquid 前 2,500 万美元累计交易量封顶 `maxEligibleVolumeUsd`）。
+2026-12-10（2027-01-01 V4.4 对齐）：同步 Binance（全入口统一 `XIAOYI50`，早期官方码 `XIAOYI20` 仍有效，VIP 0–2 自动减免 20%，VIP 3+ 现货与合约均停返）、OKX（全入口统一 `XIAOYI20` 自动减免 20%，VIP 5–6 推广佣金月上限 100K（单位以账户结算页为准）、VIP 7+ 停返）、Bitget（`XIAOYI60` 初始 20%，手动调整生效后 50%/60%）、MEXC（个人自返 20%，现货 API 无返 / 合约 API 无返 / 手动有返）、HTX（`requiresPartnerSetup: true`，确认后 50%/60%）、KuCoin（VIP 5+ 停返，可锁 VIP）、Gate（2027-01-02 更正：VIP 11 起不计代理佣金；API 另核，个人到账查后台记录）等公开费率对比数据集（记录 `requiresPartnerSetup` 与 Hyperliquid 前 2,500 万美元累计交易量封顶 `maxEligibleVolumeUsd`）。

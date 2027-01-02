@@ -2,9 +2,17 @@
 
 [English](../en/binance.md) · [小亿中文站](https://xiaoyi.club/exchanges/binance/) · [CryptoRebate 国际站](https://cryptorebate.app/exchanges/binance/) · [小亿办理说明](https://xiaoyi.club/exchanges/binance/)
 
+**2027-01-02 · 核对范围**　补填、低活跃申请、休眠召回是三条不同路径。申请门槛不等于绑定成功，钱包奖励也不并入主站返佣。
+
+[主站推荐规则](https://www.binance.com/en/support/faq/detail/6233094e540b4ea4ac50387d1518911b) · [重新绑定申请](https://www.binance.com/en/support/faq/detail/185520b0cb3d43d2a1ab0d12ba223d35) · [老用户召回](https://www.binance.com/en/support/faq/detail/a502d59af1f74566a983a6a011aec371) · [钱包推荐问答](https://www.binance.com/en/support/faq/detail/8cc42c50aed14c9b93027c1c5e8fdb4c) · [钱包条款](https://www.binance.com/en/support/faq/detail/68e304ad69744396a4cd0cfe64b2ba53) · [逐题核对](https://xiaoyi.club/exchanges/binance/#faq)
+
 2026-12-28 费率快照 · [下载 CSV](../../data/binance-fee-tiers-2026.csv) · [下载 JSON](../../data/binance-fee-tiers-2026.json) · [字段说明](../../data/README.md)
 
-**升到 VIP 3 后，合约吃单陷入“零省费平台期”。** 按 2026-03-19 起生效的币安合约费率，同样用 BNB 抵扣，享受 20% 返佣的 USDT-M VIP 2 净吃单已是 **0.0288%**，升到 VIP 3 失去返佣后仍是 **0.0288%**（0.00% 吃单降幅），却要多出 5 倍成交量（5,000 万 vs 1,000 万美元）和 4 倍 BNB 持仓（100 vs 25 BNB）；USDC-M 同样停在 **0.02304%**。只有现货从 0.0600% 降到 0.0450%（-25.00%）。
+**升到 VIP 3 后，合约吃单陷入“零省费平台期”。** 按 2026-03-19 起生效的币安合约费率，同样用 BNB 抵扣，享受 20% 返佣的 USDT-M VIP 2 净吃单已是 **0.0288%**，升到 VIP 3 失去返佣后仍是 **0.0288%**（0.00% 吃单降幅），但成交量门槛是原来的 5 倍（5,000 万 vs 1,000 万美元）和 4 倍 BNB 持仓（100 vs 25 BNB）；USDC-M 同样停在 **0.02304%**。只有现货从 0.0600% 降到 0.0450%（-25.00%）。
+
+**常规升级和体验分开。** [币安常规合约 VIP 1 / 2 / 3](https://www.binance.com/en/support/announcement/detail/4f379b9ab6314eff8fe02babfe255825) 对应近 30 天成交 500 万、1,000 万、5,000 万美元，另需分别持有 5、25、100 BNB。跨所体验以当期邀请函为准。
+
+**推广不是个人返佣。** [Referral Pro 考核](https://www.binance.com/en/support/faq/detail/6233094e540b4ea4ac50387d1518911b)把现货及杠杆分为 20% / 30% / 41% / 50%，合约为 10% / 30% / 40% / 50%。推荐人须先于受邀人开通合约。默认每小时折为 USDC，佣金生成后 6 小时内入现货账户。
 
 ## **品牌与邀请码消歧声明（Brand Entity Disambiguation）**
 
@@ -12,15 +20,15 @@
 
 | 办理事项 | 小亿官方代码 | 适用范围 |
 | --- | --- | --- |
-| [交易所新账户注册](https://www.bsmkweb.net/join?ref=XIAOYI50) | **`XIAOYI50`** | 小亿在币安交易所的主官方新账户邀请码（早期官方码 `XIAOYI20` 仍有效），走 Binance Affiliate 官方渠道，**现货 20% + 合约 20% 自动返佣**（VIP 0–2 适用，按合格净手续费结算；默认按小时折算 USDC 自动入账，不受小亿手返 10 USDT 门槛限制）。 |
-| [币安 Web3 钱包 / Alpha](https://web3.binance.com/referral?ref=XIAOYI) | **`XIAOYI`** | 符合条件且尚未绑定钱包邀请码的新老用户，**减免 30%**（含基础 10% + 邀请人分享 20%，须在 Binance Wallet Rewards Hub 于 **180 天内手动领取**，逾期可能被撤销）。 |
-| 交易所老账户补绑、召回或合作方手返 | **`XIAOYI`** | 先确认适用路径。合作方手返单月 < 10 USDT 不支付，该门槛仅适用于手返，不影响新账户自动返现。 |
+| [交易所新账户注册](https://www.bsmkweb.net/join?ref=XIAOYI50) | **`XIAOYI50`** | 小亿当前主推码（早期官方码 `XIAOYI20` 仍有效），小亿渠道测算按 **现货 20% + 合约 20% 自动返佣**，实际以账户确认的分配比例为准（VIP 0–2 适用，**VIP 3（含）以上现货与合约均停返**；按合格净手续费结算，渠道观察为**每 1–3 小时**（北京时间 UTC+8），非最晚到账承诺，不受小亿手返 10 USDT 门槛限制）。 |
+| [币安 Web3 钱包 / Alpha](https://web3.binance.com/referral?ref=XIAOYI50) | **`XIAOYI50`** | 符合条件且尚未绑定钱包邀请码的新老用户，**最高减免 30%**（含基础 10% + 邀请人分享 0–20%，独立于主站 VIP 3 限制，须在 Binance Wallet Rewards Hub 于 **180 天内手动领取**，逾期可能被撤销）。 |
+| 交易所老账户补绑、召回或助力人方案（40%+） | **`XIAOYI50`** | 币安所有入口已统一为 **`XIAOYI50`**。老账户请先确认适用路径；合作方手返单月 < 10 USDT 不支付，该门槛仅适用于手返，不影响新账户自动返现。 |
 
 **2026-12-28 核对。请勿沿用旧帖中的 `555BN`。**
 
 关于期限与结算口径：普通邀请人 Tier 0 的合约佣金自受邀人开通合约起限 12 个月。
-依据 [Referral Pro 官方规则](https://www.binance.com/en/support/faq/detail/6233094e540b4ea4ac50387d1518911b)，免除 12 个月合约返佣期限并非无条件永久，而是要求邀请人在每季度考核中持续维持 **≥ 30% 的合约佣金等级**；同时自 2026 年起币安按扣除适用做市商返佣后的**合格净手续费**计算返佣，常规自动返现按小时折算为 USDC 发放。
-邀请人的季度考核级别与交易者的 VIP 等级是两件事。VIP 3 起，本表将交易所邀请返佣计为 0%。
+依据 [Referral Pro 官方规则](https://www.binance.com/en/support/faq/detail/6233094e540b4ea4ac50387d1518911b)，免除 12 个月合约返佣期限并非无条件永久，而是要求邀请人在每季度考核中持续维持 **≥ 30% 的合约佣金等级**；同时自 2026 年起币安按扣除适用做市商返佣后的**合格净手续费**计算返佣，默认按小时折算为 USDC，在佣金生成后 **6 小时内**入现货账户，不能从成交时刻起算。
+邀请人的季度考核级别与交易者的 VIP 等级是两件事。**VIP 3（含）以上现货与合约均停返**（Web3 钱包独立），本表将交易所邀请返佣计为 0%。
 
 ## 2025–2026 币安官方政策时间表
 
@@ -29,7 +37,7 @@
 | 2025-08-01 | [Referral Pro 与 Affiliate 合约考核调整](https://www.binance.com/en/support/announcement/detail/cd17b963330c47e189e374cf8d845102) | 达标邀请人可免去合约佣金的 12 个月限制。 |
 | 2025-10-25 | 合约 Referral Pro 可分享比例提高至最高 20% | 获豁免的 Affiliate 继续适用无固定期限规则。核对实际分享比例。 |
 | 2025-12-10 | [USDC-M 永续合约活动费率](https://www.binance.com/en/support/announcement/detail/03180947641b414ebcb9a6c407fe80e2) | VIP 0–9 挂单 0.0000%，普通用户吃单 0.0400%，活动以最新公告为准。 |
-| 2026-03-19 | [VIP 1–3 BNB 门槛与合约 VIP 1/2 费率校准](https://www.binance.com/en/support/announcement/detail/4f379b9ab6314eff8fe02babfe255825) | 合约返佣扩展至 VIP 2，同时 VIP 1/2 门槛降为 5/25/100 BNB，USDT-M VIP 1/2 基础费率校准为 `0.018%/0.050%` 与 `0.016%/0.040%`（USDC-M 吃单 `0.040%/0.032%`），使 VIP 2 叠 20% 后与 VIP 3 持平。 |
+| 2026-03-19 | [VIP 1–3 BNB 门槛与合约 VIP 1/2 费率校准](https://www.binance.com/en/support/announcement/detail/4f379b9ab6314eff8fe02babfe255825) | 合约返佣扩展至 VIP 2，同时 VIP 1–3 门槛降为 5/25/100 BNB，USDT-M VIP 1/2 基础费率校准为 `0.018%/0.050%` 与 `0.016%/0.040%`（USDC-M 吃单 `0.040%/0.032%`），使 VIP 2 叠 20% 后与 VIP 3 持平。 |
 | 2026-03-24 | [不活跃账户召回](https://www.binance.com/en/support/faq/detail/a502d59af1f74566a983a6a011aec371) | 账户注册时长（> 90 天）和不活跃观察期从 180 天缩短至 90 天。 |
 | 2026-07-01 | [欧洲经济区 EEA 全面退出邀请计划](https://www.binance.com/en/support/faq/detail/d06a66559cdd4185aea360752405633e) | 注册在 EEA 的用户不能作为邀请人或受邀人参与，适用于整个交易所邀请计划。 |
 | 2026-09-28 | [Affiliate 老账户补绑规则发布](https://www.binance.com/en/support/faq/detail/185520b0cb3d43d2a1ab0d12ba223d35) | 先审资格，提交后 30 天内再考核 150,000 美元（$150k）有效成交量。 |
@@ -108,9 +116,9 @@ python3 tools/costs.py binance --vip 3 --market futures --bnb --rebate-percent 2
 
 交易所已有邀请人、无法补绑时，仍可单独检查 Binance Wallet 的资格。钱包绑定不改变交易所的邀请关系。
 
-1. 使用本人币安账户登录钱包，打开 [Web3 钱包邀请页](https://web3.binance.com/referral?ref=XIAOYI)。
+1. 使用本人币安账户登录钱包，打开 [Web3 钱包邀请页](https://web3.binance.com/referral?ref=XIAOYI50)。
 2. 确认钱包从未绑定过邀请码。新老交易所用户均可核对资格，已绑定的钱包不能更换邀请人。
-3. 核对 **`XIAOYI`** 和页面显示的 30% 再确认。钱包基础 10% 与邀请人分享 20% 按同一笔合格费用计算。
+3. 核对 **`XIAOYI50`** 和页面显示的 30% 再确认。钱包基础 10% 与邀请人分享 20% 按同一笔合格费用计算。
 4. 在兑换预览查看客户端、代币类别和实际收费明细（并非所有 Alpha 交易都收 0.01%）。
 5. 奖励**不会在次日自动打入钱包**：依据 [Web3 钱包推荐条款](https://www.binance.com/en/support/faq/detail/68e304ad69744396a4cd0cfe64b2ba53)，须在 **Binance Wallet Rewards Hub** 于 **180 天内手动领取**，逾期未领可能被撤销。
 
@@ -128,24 +136,21 @@ python3 tools/costs.py binance --vip 3 --market futures --bnb --rebate-percent 2
 
 ### 1. 注册 30 天内且尚未使用
 
-- 注册时间 ≤ 30 天，主账户无邀请人，没有充值或交易记录。
+- 注册 30 天内（边界日须核对实际注册时刻），主账户无邀请人，没有充值或交易记录。
 - 身份资料过去 180 天未用于其他账户，且需通过平台的异常交易检查。
 - 从 [Referral Pro 常见问题](https://www.binance.com/en/support/faq/detail/6233094e540b4ea4ac50387d1518911b) 的注册后补填入口核对资格。
 
 ### 2. 已认证、低活跃主账户申请 Affiliate 补绑
 
-- 无邀请人，过去 90 天总交易量 < 5,000 美元。双方须完成身份认证，并满足地区及合规要求。
-- 通过合作方的专属申请链接核对 `XIAOYI`，由本人提交。申请记录与绑定结果分开查看。
+- 无邀请人，过去 90 天总交易量 < 5,000 美元（不含等于）。审核中不能提交；双方须完成身份认证，并满足地区及合规要求。
+- 通过合作方的专属申请链接核对 `XIAOYI50`，由本人提交。申请记录与绑定结果分开查看。
 - 自提交当日起 30 天内，主账户合格成交额须达到 150,000 美元。现货、合约、闪兑、杠杆和跟单按规则汇总。
-- 子账户及零手续费交易对的成交额不计入。请按[补绑规则](https://www.binance.com/en/support/faq/detail/185520b0cb3d43d2a1ab0d12ba223d35)检查进度，避免为了达标额外交易。
+- 子账户及零手续费交易对的成交额不计入，bStocks 的 3 倍加成也不适用。请按[补绑规则](https://www.binance.com/en/support/faq/detail/185520b0cb3d43d2a1ab0d12ba223d35)检查进度，避免为了达标额外交易。
 
 ### 3. 90 天不活跃召回
 
 - 账户注册时间严格**超过 90 天（> 90 天）**，从未绑定邀请人，且过去 90 天既未交易也未使用平台产品。
-- 通过支持召回的 Affiliate 专属链接登录，核对 `XIAOYI` 并本人确认关系。单独输入代码无法完成召回。
-
-**注销边界。** [币安账户注销规则](https://www.binance.com/en/support/faq/detail/f02c2640a1cd44e58de68e4a49d599f6)说明注销不可撤销，再次认证可能受限 30 天或更久。
-注销后另开账户更换邀请关系会失去返佣和活动资格。不要通过注销、重复注册或借用身份绕过风控。
+- 通过支持召回的 Affiliate 专属链接登录，核对 `XIAOYI50` 并本人确认关系。单独输入代码无法完成召回。
 
 ## 地区与监管限制
 
@@ -175,7 +180,7 @@ python3 tools/costs.py binance --vip 3 --market futures --bnb --rebate-percent 2
 
 **5. VIP 1 合约也比 VIP 2 贵，为什么没有警告？** 警告只针对 VIP ≥ 3 后失去返佣导致净吃单持平（零省费平台期）或更贵的情况。
 
-**6. 无法补绑交易所还能用钱包码吗？** 若钱包尚未绑定且符合当地规则，可单独核对 `XIAOYI`。
+**6. 无法补绑交易所还能用钱包码吗？** 若钱包尚未绑定且符合当地规则，可单独核对 `XIAOYI50`。
 
 **7. 钱包奖励次日会自动发到钱包里吗？** 不会自动到账。须在 Binance Wallet **Rewards Hub** 于 **180 天内手动领取**，逾期可能被撤销。
 

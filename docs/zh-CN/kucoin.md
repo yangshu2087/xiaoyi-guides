@@ -4,11 +4,11 @@
 
 本摘要由小亿量化维护，用于小亿返佣办理前核对。[小亿返佣 KuCoin 净费率与生命周期详情](https://xiaoyi.club/exchanges/kucoin/)。
 
-摘要更新：2026-12-28。小亿专属直达入口：[打开 KuCoin 注册](https://www.kucoin.com/r/af/xiaoyiclub)（邀请码 **XIAOYICLUB**，发 UID 核对确认后最高 **65%** 返佣）。各来源实际核对日期见下方；沿用的 12 月 2 日 / 12 月 6 日资料保留原日期。
+摘要更新：2027-01-01。小亿专属直达入口：[打开 KuCoin 注册](https://www.kucoin.com/r/af/xiaoyiclub)（邀请码 **XIAOYICLUB**，**65%** 仅作专属设置获批后的测算示例；[公开代理计划](https://www.kucoin.com/affiliate)列出的推广佣金最高 60%，不能作为个人 65% 的依据）。**高 VIP 红线：VIP 5（含）以上不返（可申请锁 VIP）**；结算时间以后台结算记录为准。各来源实际核对日期见下方；沿用的 12 月 2 日 / 12 月 6 日资料保留原日期。
 
 ## 办理前核对
 
-- 官方Affiliate资料列出零手续费交易与VIP等级等适用条件；VIP阈值应在当前适用方案中确认。
+- 官方Affiliate资料列出零手续费交易与VIP等级等适用条件；小亿合伙人通道统一口径为 **VIP 5（含）以上不返（可锁 VIP）**，具体账户请以实际方案确认为准。
 - 普通Referral页面的API排除条款不能直接作为小亿Affiliate方案的API结论。
 - 2026年10月26日更新的 Broker 协议单独涵盖 API 与邀请场景，费用基数、VIP范围和结算按该协议与账户资格执行；不能由普通 Referral 规则推断小亿专属方案适用性。
 

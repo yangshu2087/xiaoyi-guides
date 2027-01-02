@@ -6,21 +6,25 @@ Fee snapshot dated 2026-12-28 · [Download CSV](../../data/binance-fee-tiers-202
 
 **Moving from VIP 2 to VIP 3 hits a Futures taker zero-savings plateau.** Under Binance’s fee schedule effective 2026-03-19, a USDT-M VIP 2 trader with BNB and a 20% rebate already pays **0.0288%** net taker—identical to VIP 3’s **0.0288%** after referral cutoff (`0.00%` taker savings despite 5× volume `$50M vs $10M` and 4× BNB `100 vs 25`). USDC-M likewise plateaus at **0.02304%**, while Spot falls from 0.0600% to 0.0450% (-25.00%).
 
+**Regular tiers, not a status match.** [Futures VIP 1/2/3](https://www.binance.com/en/support/announcement/detail/4f379b9ab6314eff8fe02babfe255825) require $5M/$10M/$50M in 30 days plus 5/25/100 BNB, respectively. Trials require separate confirmation.
+
+**Promotion is separate.** [Referral Pro](https://www.binance.com/en/support/faq/detail/6233094e540b4ea4ac50387d1518911b) uses 20/30/41/50% for Spot and Margin and 10/30/40/50% for Futures. The inviter must open Futures first. Commissions normally convert hourly to USDC and reach Spot within six hours of generation.
+
 ## **Brand Entity Disambiguation**
 
 These are XiaoYi’s published offers. Binance sets program eligibility. Confirm the code, rate and activation status in your own account.
 
 | Where to apply | Official XiaoYi code | Offer and eligibility |
 | --- | --- | --- |
-| [New Binance Exchange account](https://www.binance.com/en/join?ref=XIAOYI50) | **`XIAOYI50`** | XiaoYi’s primary official Binance Exchange new-account code (legacy official code `XIAOYI20` remains valid), through the official Binance Affiliate channel. **Spot 20% + Futures 20% automatic rebate** (VIP 0–2 eligible net fees; settled automatically, typically hourly in USDC, separate from XiaoYi’s 10 USDT manual-payout floor). |
-| [Binance Web3 Wallet / Alpha](https://web3.binance.com/referral?ref=XIAOYI) | **`XIAOYI`** | **30% fee discount** (10% base + 20% inviter share) for eligible new and existing Binance users without a bound Wallet code. Rewards must be **claimed manually in Rewards Hub within 180 days** (unclaimed rewards may be revoked). |
-| Existing Exchange account rebind, reactivation or manual partner rebate | **`XIAOYI`** | Check the applicable route first. Manual partner payouts below 10 USDT per month are unpaid. This threshold applies only to the manual arrangement. |
+| [New Binance Exchange account](https://www.binance.com/en/join?ref=XIAOYI50) | **`XIAOYI50`** | XiaoYi’s current Exchange code (legacy official code `XIAOYI20` remains valid), channel example subject to confirmed allocation: **Spot 20% + Futures 20% automatic rebate** (VIP 0–2 eligible net fees; **both Spot and Futures stop receiving rebates at VIP 3+**; channel observation **every 1–3 hours UTC+8**, not a deadline, separate from XiaoYi’s 10 USDT manual-payout floor). |
+| [Binance Web3 Wallet / Alpha](https://web3.binance.com/referral?ref=XIAOYI50) | **`XIAOYI50`** | **Up to 30% fee discount** (10% base + 0–20% inviter share) for eligible new and existing Binance users without a bound Wallet code (independent of the Exchange VIP 3 cutoff). Rewards must be **claimed manually in Rewards Hub within 180 days** (unclaimed rewards may be revoked). |
+| Existing Exchange account rebind, reactivation or Helper program (40%+) | **`XIAOYI50`** | All Binance entries are unified under **`XIAOYI50`**. Check the applicable route first. Manual partner payouts below 10 USDT per month are unpaid; this threshold applies only to the manual arrangement. |
 
 **Reviewed 2026-12-28. Do not reuse `555BN` from earlier posts.**
 
 Duration and settlement basis: standard retail Tier 0 referrers earn Futures commissions for 12 months from the day the invitee opens a Futures account.
-Under the [Referral Pro FAQ](https://www.binance.com/en/support/faq/detail/6233094e540b4ea4ac50387d1518911b), waiving the 12-month Futures cap is **conditional** on the inviter maintaining a **≥ 30% Futures commission tier across Binance’s quarterly evaluations** (not an unconditional lifetime guarantee). Eligible referral kickbacks are calculated on net fees after deducting applicable market-maker rebates and distributed automatically (typically hourly in USDC).
-The inviter’s quarterly commission tier and the trader’s VIP level are separate. This model sets Exchange referral rebates to 0% at VIP 3 and above.
+Under the [Referral Pro FAQ](https://www.binance.com/en/support/faq/detail/6233094e540b4ea4ac50387d1518911b), waiving the 12-month Futures cap is **conditional** on the inviter maintaining a **≥ 30% Futures commission tier across Binance’s quarterly evaluations** (not an unconditional lifetime guarantee). Eligible referral kickbacks are calculated on net fees after deducting applicable market-maker rebates and converted to USDC hourly by default and credited to Spot within **6 hours of commission generation**, not execution.
+The inviter’s quarterly commission tier and the trader’s VIP level are separate. **Both Spot and Futures Exchange referral rebates stop at VIP 3 and above** (Web3 Wallet is independent); this model sets Exchange referral rebates to 0% at VIP 3+.
 
 ## 2025–2026 official policy timeline
 
@@ -108,9 +112,9 @@ Other VIP programs may also determine your tier. Enter the level shown in your a
 
 If your Exchange account already has a referrer and cannot be rebound, check Binance Wallet separately. A Wallet code leaves the Exchange referral relationship unchanged.
 
-1. Sign in with your own Binance account and open the [Web3 Wallet referral page](https://web3.binance.com/referral?ref=XIAOYI).
+1. Sign in with your own Binance account and open the [Web3 Wallet referral page](https://web3.binance.com/referral?ref=XIAOYI50).
 2. Check that you have never bound a Wallet referral code. New and existing Binance users can qualify. A confirmed Wallet code cannot be replaced.
-3. Verify **`XIAOYI`** and the displayed 30% before confirming. The default 10% and inviter’s 20% share apply to the same eligible Wallet fee.
+3. Verify **`XIAOYI50`** and the displayed 30% before confirming. The default 10% and inviter’s 20% share apply to the same eligible Wallet fee.
 4. Check the client, token category and fee breakdown in the swap preview (not every Alpha trade charges 0.01%).
 5. Rewards are **not auto-deposited** to your wallet at T+1: per the [Web3 Wallet referral terms](https://www.binance.com/en/support/faq/detail/68e304ad69744396a4cd0cfe64b2ba53), you must **claim rewards manually in Binance Wallet Rewards Hub within 180 days**, or unclaimed rewards may be revoked.
 
@@ -128,24 +132,21 @@ Check your main account for a current referrer first. An established referral ge
 
 ### 1. Unused account within 30 days of registration
 
-- Account age ≤ 30 days, main account only, no referrer, deposits or trades.
+- Within 30 days of signup (check the exact cutoff on day 30), main account only, no referrer, deposits or trades.
 - Your identity details must not have been used on another account in the preceding 180 days. Binance also checks for abnormal activity.
 - Use the post-registration binding option in the [Referral Pro FAQ](https://www.binance.com/en/support/faq/detail/6233094e540b4ea4ac50387d1518911b) to check your eligibility.
 
 ### 2. Affiliate rebind for a verified, low-activity main account
 
 - You need no existing referrer and total volume below $5,000 over the previous 90 days. Both parties must pass identity verification. Regional and compliance checks apply.
-- Open the Affiliate’s application link, review `XIAOYI` and submit it yourself. Track approval separately from submission.
+- Open the Affiliate’s application link, review `XIAOYI50` and submit it yourself. Track approval separately from submission.
 - The 30-day assessment starts on submission day. Binance requires $150,000 of qualifying main-account volume across Spot, Futures, Convert, Margin and copy trading.
-- Sub-account and zero-fee pair volume are excluded. Check progress against the [rebind rules](https://www.binance.com/en/support/faq/detail/185520b0cb3d43d2a1ab0d12ba223d35). Avoid taking extra risk to reach the threshold.
+- Sub-account and zero-fee pair volume are excluded. The bStocks 3x multiplier does not apply. Check progress against the [rebind rules](https://www.binance.com/en/support/faq/detail/185520b0cb3d43d2a1ab0d12ba223d35). Avoid taking extra risk to reach the threshold.
 
 ### 3. Reactivation after 90 days of inactivity
 
 - The account must be strictly **older than 90 days (> 90 days)**, have no previous referrer and have no trading or product use in the past 90 days.
-- Sign in through the Affiliate’s eligible recall link, verify `XIAOYI` and confirm the relationship yourself. Typing the code alone cannot complete recall.
-
-**Account deletion is irreversible.** The [account closure rules](https://www.binance.com/en/support/faq/detail/f02c2640a1cd44e58de68e4a49d599f6) warn that new identity verification may be blocked for 30 days or longer.
-Closing an account and opening another with a different referrer forfeits referral rebates and campaign eligibility. Never use deletion, duplicate registrations or another person’s identity to evade controls.
+- Sign in through the Affiliate’s eligible recall link, verify `XIAOYI50` and confirm the relationship yourself. Typing the code alone cannot complete recall.
 
 ## Regional eligibility and regulatory boundaries
 
@@ -175,7 +176,7 @@ Closing an account and opening another with a different referrer forfeits referr
 
 **5. Why is VIP 1 more expensive than VIP 2 without a warning?** The warning only covers VIP ≥ 3 accounts whose referral cutoff leaves net taker fees flat (zero-savings plateau) or higher than VIP 2.
 
-**6. Can I use a Wallet code if Exchange rebind is unavailable?** Check `XIAOYI` separately if you have never bound a Wallet code and local rules permit it.
+**6. Can I use a Wallet code if Exchange rebind is unavailable?** Check `XIAOYI50` separately if you have never bound a Wallet code and local rules permit it.
 
 **7. Are Wallet rewards auto-deposited at T+1?** No. You must **claim them manually in Binance Wallet Rewards Hub within 180 days**, or unclaimed rewards may be revoked.
 
@@ -191,7 +192,7 @@ Closing an account and opening another with a different referrer forfeits referr
 - [VIP fee schedule and rebate cliff calculations](https://cryptorebate.app/guides/binance-vip-fee-schedule-rebate-cliff-math/)
 - [Existing-account rebind and reactivation](https://cryptorebate.app/guides/binance-existing-account-referral-rebind-guide/)
 - [Web3 Wallet referral and Alpha fees](https://cryptorebate.app/guides/binance-web3-wallet-referral-alpha-fee-guide/)
-- [Sub-accounts, API and zero-fee pair rebate rules](https://cryptorebate.app/guides/binance-china-mirror-subaccount-api-guide/)
+- [Quant API fees and attribution rules](https://cryptorebate.app/research/quant-api-fees/)
 
 [Existing-account checker](https://cryptorebate.app/tools/old-account-checker/) · [Rebate truth checker](https://cryptorebate.app/tools/rebate-truth-checker/) · [Fee calculator](https://cryptorebate.app/tools/fee-calculator/)
 

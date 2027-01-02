@@ -68,7 +68,7 @@ python3 tools/costs.py binance --vip 3 --market futures --bnb --rebate-percent 2
 - `--vip` 必填，输入 0–9 的一位整数，0 表示普通用户。
 - `--market` 默认 `futures`，等同于 `usdt-m`、`usdt_m_futures`。另可选 `spot`、`usdc-m` 或 `usdc_m_futures`。忽略大小写和首尾空格。
 - `--bnb` 为可选开关，开启后现货乘 0.75，合约乘 0.90。省略时不抵扣。
-- `--rebate-percent` 默认 `20`，接受 0–100 的十进制字符串。VIP ≥ 3 时保留输入比例，`effectiveRebatePercent` 强制为 `0`。
+- `--rebate-percent` 默认 `0`（中性官方基础费率，不含返佣），接受 0–100 的十进制字符串；做 20% 条件模拟时显式传入 `--rebate-percent 20`。VIP ≥ 3 时保留输入比例，`effectiveRebatePercent` 强制为 `0`。
 
 净费率 = 基础费率 × BNB 抵扣后比例 × (1 − 有效返佣 ÷ 100)。当 VIP ≥ 3 且净吃单高于或等于参考值（零省费平台期或倒挂）时才会出现 `cliffWarning`。
 `vsVip2TakerDiffPercentPoints` 为准确的百分点差，上述示例为 `0`。`vsVip2TakerRelativeChangePercent` 是相对变化，四舍五入至两位小数。
@@ -79,8 +79,12 @@ python3 tools/costs.py binance --vip 3 --market futures --bnb --rebate-percent 2
 ```python
 from tools.costs import binance, grid, rebate
 
-assert binance(2, bnb=True)["netTakerPercent"] == "0.0288"
-assert binance("3", "usdt-m", bnb=True)["vip3CliffTriggered"] is True
+# 默认 0% 返佣（R1 官方基础费率 / BNB 抵扣后费率）
+assert binance(2, bnb=True)["effectiveRebatePercent"] == "0"
+assert binance(2, bnb=True)["netTakerPercent"] == "0.036"
+# 显式传入 20% 返佣（R2 条件模拟与 VIP 3 零省费平台期）
+assert binance(2, bnb=True, rebate_percent="20")["netTakerPercent"] == "0.0288"
+assert binance("3", "usdt-m", bnb=True, rebate_percent="20")["vip3CliffTriggered"] is True
 result = rebate("100", "80", "20", "USDT")
 assert result["estimatedRebate"] == "16"
 result = grid("1", "100", "102", "0.1", "0.1", "USDT", extra_costs="2")

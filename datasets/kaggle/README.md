@@ -13,18 +13,25 @@ Under Binance's `2026-03-19` recalibrated futures fee schedule with BNB fee dedu
 Reproduce locally with the zero-dependency Python decimal CLI from the repository root or run the companion script directly in this folder:
 
 ```sh
+# R1 neutral official base fees (default 0% rebate)
+python3 tools/costs.py binance --vip 2 --market futures --bnb
+# R2 explicit 20% conditional rebate simulation (VIP 3 zero-savings plateau)
 python3 tools/costs.py binance --vip 2 --market futures --bnb --rebate-percent 20
 python3 tools/costs.py binance --vip 3 --market futures --bnb --rebate-percent 20
 python3 datasets/kaggle/binance-vip3-fee-cliff-simulation.py
 ```
 
-## Included Files (Sanitized ML Schema)
+## Included Files (Sanitized R1 / R2 Research Schema)
 
-1. **`research-fee-schedules-2026.csv` & `.json`** — Layer 1 pure official base maker/taker schedules, native token discounts, and official venue schedule URLs for 12 exchanges.
-2. **`exchanges-fees-2026.csv` & `.json`** — Layer 2 neutral mathematical rebate tier parameters (`personalSpotRebatePct`, `personalFuturesRebatePct`, `requiresPartnerSetup`, `maxEligibleVolumeUsd`, `netSpotTakerPct`, `netFuturesTakerPct`, `initial*`, `standardRegularOrderFeePct`), joined to Layer 1 via `exchangeId`. All commercial referral codes and registration links are stripped.
-3. **`binance-fee-tiers-2026.csv` & `.json`** — 30-row Binance VIP 0–9 matrix across `spot`, `usdt_m_futures`, and `usdc_m_futures`, using the neutral `tierRebatePct` column (`20` for VIP 0–2, `0` for VIP 3–9) and exact decimal strings.
-4. **`binance-vip3-fee-cliff-simulation.py` & `.ipynb`** — Self-contained Python simulation joining Layer 1/2 and recomputing the Binance VIP 2 vs. VIP 3 vs. VIP 4 taker cost comparison.
-5. **`dataset-metadata.json`** — Complete Kaggle 10/10 schema metadata aligned column-for-column with all three CSV files.
+Missing or not-applicable values use RFC 4180 empty cells in CSV and real `null` in JSON.
+
+1. **`research-fee-schedules-2026.csv` & `.json`** — **R1** pure official base maker/taker schedules (`0%` rebate), native token discounts, and official venue schedule URLs for 12 exchanges.
+2. **`exchanges-fees-2026.csv` & `.json`** — **R2** neutral mathematical conditional-rebate simulation parameters (`personalSpotRebatePct`, `personalFuturesRebatePct`, `requiresPartnerSetup`, `maxEligibleVolumeUsd`, `netSpotTakerPct`, `netFuturesTakerPct`, `initial*`, `standardRegularOrderFeePct`), joined to R1 via `exchangeId`. All commercial referral codes and registration links are stripped.
+3. **`binance-fee-tiers-2026.csv` & `.json`** — 30-row Binance VIP 0–9 matrix across `spot`, `usdt_m_futures`, and `usdc_m_futures`, explicitly labeling **R1** official base/BNB rates (`0%` rebate) vs. **R2** conditional simulation using the neutral `tierRebatePct` column (`20` for VIP 0–2, `0` for VIP 3–9) and exact decimal strings.
+4. **`rebate-eligibility-2026.csv` & `.json`** — 12-exchange VIP rebate cutoffs (`vipCutoff`) and Spot API vs. Futures API vs. manual execution eligibility (`apiSpotEligible`, `apiFuturesEligible`, `manualEligible`, `evidenceTier`), strictly English-only and free of referral codes or partner-program terms.
+5. **`rebate-settlement-2026.csv` & `.json`** — 12-exchange observed/official UTC+8 settlement schedules (`settlementScheduleUtc8`, `evidenceTier`), using empty CSV cells / JSON `null` where timing follows account backend records.
+6. **`binance-vip3-fee-cliff-simulation.py` & `.ipynb`** — Self-contained Python simulation joining Layer 1/2 and recomputing the Binance VIP 2 vs. VIP 3 vs. VIP 4 taker cost comparison.
+7. **`dataset-metadata.json`** — Complete Kaggle 10/10 schema metadata aligned column-for-column with all five CSV files.
 
 ## Global English Benchmark & Interactive Calculators
 
