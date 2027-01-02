@@ -6,7 +6,7 @@
 
 [联盟计划规则](https://www.okx.com/help/okx-affiliate-program-rules) · [逐题核对](https://xiaoyi.club/exchanges/okx/#faq)
 
-2027-01-02 核对。新户和符合条件的老户使用 **XIAOYI20**，个人返佣 **20%** 是渠道示例。核对[注册入口](https://www.okx.com/join/XIAOYI20)和账户实际分配。
+2027-01-02 核对。新户和符合条件的老户使用 **XIAOYI20**，邀请后台截图显示该码的受邀人返佣比例为 **20%**。这不是老户获批或个人到账凭证。核对[注册入口](https://www.okx.com/join/XIAOYI20)和账户实际分配。
 
 **OKX DEX / Boost 链上入口（独立于主站体系）**：填写邀请码 **XIAOYIYI**（[前往 OKX DEX 绑码](https://web3.okx.com/join/XIAOYIYI)）可享 **10%** 服务费减免，与 OKX 交易所主站统一码 **XIAOYI20** 相互独立，请勿混填。
 

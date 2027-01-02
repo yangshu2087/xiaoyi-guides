@@ -4,7 +4,7 @@
 
 XiaoYi Quant (小亿量化) maintains this public summary for XiaoYi Rebates / CryptoRebate. [English KuCoin Net-Fee & Lifecycle Guide](https://cryptorebate.app/exchanges/kucoin/) · [Chinese Guide](https://xiaoyi.club/exchanges/kucoin/).
 
-Document updated: 2027-01-01. Direct registration: [Register on KuCoin](https://www.kucoin.com/r/af/xiaoyiclub) with code **XIAOYICLUB** (**65%** is a separate channel scenario requiring specific approval; the [public affiliate cap](https://www.kucoin.com/affiliate) of 60% is not proof of a personal 65% rate). **VIP cutoff: VIP 5 and above are excluded from rebates (VIP level lock may be requested)**; refer to account backend records for settlement timing. Source-specific review dates appear below; unchanged December 2 and December 6 references have not been relabeled.
+Document updated: 2027-01-02. Direct registration: [Register on KuCoin](https://www.kucoin.com/r/af/xiaoyiclub) with code **XIAOYICLUB** (the partner dashboard supports XiaoYi’s offer of up to **65%** on Spot and Futures, subject to individual activation; the [public affiliate cap](https://www.kucoin.com/affiliate) of 60% is not proof of a personal 65% rate). **VIP cutoff: VIP 5 and above are excluded from rebates (VIP level lock may be requested)**; refer to account backend records for settlement timing. Source-specific review dates appear below; unchanged December 2 and December 6 references have not been relabeled.
 
 ## Before applying
 

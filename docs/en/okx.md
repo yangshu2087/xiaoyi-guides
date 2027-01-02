@@ -2,7 +2,7 @@
 
 [简体中文](../zh-CN/okx.md) · [English CryptoRebate Guide](https://cryptorebate.app/exchanges/okx/)
 
-Reviewed 2027-01-02. New and approved returning accounts use **XIAOYI20**. The **20%** personal rate is a channel example. Check the [registration page](https://www.okx.com/join/XIAOYI20) and actual allocation.
+Reviewed 2027-01-02. New and approved returning accounts use **XIAOYI20**. The invitation dashboard screenshot shows a **20%** invitee allocation for this code, not individual approval or payment. Check the [registration page](https://www.okx.com/join/XIAOYI20) and actual allocation.
 
 **OKX DEX / Boost (independent on-chain program):** use code **XIAOYIYI** via [web3.okx.com/join/XIAOYIYI](https://web3.okx.com/join/XIAOYIYI) for a **10%** OKX DEX service fee discount (separate from unified OKX Exchange code **XIAOYI20**).
 
