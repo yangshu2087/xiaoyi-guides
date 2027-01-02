@@ -27,14 +27,14 @@ Binance content came directly from its public CMS. Direct access to the four Byb
 
 | 入口 / Entry | 边界 / What was established |
 |---|---|
-| Binance · XIAOYI50 | 主站 20% 为渠道示例。另按[钱包条款](https://www.binance.com/en/support/faq/detail/8cc42c50aed14c9b93027c1c5e8fdb4c)，基础 10% 加分享 0–20%，不能与主站叠加。 / Exchange 20% is a channel example. Wallet 10–30% is separate, not guaranteed at 30%. |
+| Binance · XIAOYI50 | 主站邀请后台显示受邀人现货和合约均为 20%。另按[钱包条款](https://www.binance.com/en/support/faq/detail/8cc42c50aed14c9b93027c1c5e8fdb4c)，基础 10% 加分享 0–20%，不能与主站叠加。 / The dashboard shows 20% for Exchange invitees on both Spot and Futures. Wallet 10–30% is separate, not guaranteed at 30%. |
 | OKX · XIAOYI20 | 主站页面标题含小写码，另核对邀请后台截图：XIAOYI20 受邀人比例 20%。[推广上限](https://www.okx.com/help/okx-affiliate-program-rules)不等于个人额度。 / The dashboard screenshot shows 20% for the invitee, not proof of approval or payout. [OKX DEX](https://web3.okx.com/join/XIAOYIYI) separately displayed XIAOYIYI and 10% off service fees. |
-| Bybit · XIAOYI33 | 跳转带码，注册页未完整打开。33% 为渠道参考，不含 Pro 机构。 / Redirect carried the code. Final form not verified. Channel example excludes Pro institutions. |
-| Bitget · XIAOYI60 | 初始 20%；确认调档后才按现货 50% / 合约 60% 示例。不能用[推广条款](https://www.bitget.com/support/articles/12560603824255)证明个人档。 / Initial and approved rates are alternatives, not cumulative. No fixed payout hour. |
-| Gate · XIAOYIYI | 短链路径不是邀请码。未能核对跳转映射；50% / 70% 仅作获批后示例。 / Vanity link mapping unverified; approved-tier examples only. |
+| Bybit · XIAOYI33 | 后台同屏显示[邀请链接](https://partner.bybit.com/b/XIAOYI33)、邀请码与客户返现 33%。最终注册页仍未完整打开。 / Dashboard confirms the link, code and 33% client cashback, not form prefill or payment. Pro institutions excluded. |
+| Bitget · XIAOYI60 | 后台可见该码，但未标明分配双方。初始 20% 是渠道示例；获批后才按现货 50% / 合约 60% 试算。不能用[推广条款](https://www.bitget.com/support/articles/12560603824255)证明个人档。 / The code is visible. The split lacks party labels: do not add the columns or assume activation. No fixed payout hour. |
+| Gate · XIAOYIYI | 超级代理商设置页可选现货 50%、合约 70%，非直客获批凭证；短链映射仍待核对。 / The sub-affiliate form shows configurable rates, not direct-client approval or link mapping. |
 | [MEXC](https://www.mexc.com/support/article/mexc-affiliate-faq-331512531120991232) · mexc-xiaoyi | 小亿口径：手动合格现货和合约 20%，两类 API 均不返，70% 仅获批代理对外推广。官方代理问答 §1.5 解释代理统计。 / Eligible manual trades only; neither API qualifies. The 70% affiliate tier is not a personal rebate. |
 | [KuCoin](https://www.kucoin.com/affiliate) · XIAOYICLUB | 公开 60% 是推广佣金上限。已核对该码现货和合约的可分配能力。小亿对外最高 65%，须确认设置。 / Public affiliate cap 60%. Partner settings support the separate XiaoYi offer of up to 65% on Spot and Futures. Confirm activation individually. |
-| [HTX](https://square.htx.com/htx-custom-referral-code-1btc-campaign/) · XIAOYI | 可设置分享比例，不等于该码已开通 50% / 60%。 / Configurable sharing does not establish this code’s rates. |
+| [HTX](https://square.htx.com/htx-custom-referral-code-1btc-campaign/) · XIAOYI | 有效合伙人奖励为现货 50%、合约 60%。该记录未列邀请码，不能推定个人比例。 / An active partner’s 50% Spot and 60% Futures rewards do not establish this code’s invitee rate. |
 | [Hyperliquid](https://hyperliquid.gitbook.io/hyperliquid-docs/referrals) · XIAOYI | 主钱包前 2,500 万美元成交额享 4% 折扣；子账户和金库除外。 / First $25M volume only, excluding subaccounts and vaults. |
 | [Backpack](https://support.backpack.exchange/exchange/programs/affiliate-program/flexible-commission-sharing) · XIAOYI | 35% 须查分享配置。[KYC 前绑定，VIP 4/5 看每周 API 占比](https://support.backpack.exchange/exchange/programs/referrals)。 / Confirm sharing before KYC; VIP 4/5 weeks with API volume ≥25% are excluded. |
 | [Aster](https://docs.asterdex.com/program-and-rewards/referral-program) · 431284 | 默认 10% 可拆分，不等于受邀人必得 10%；默认 365 天。 / The default 10% is shared, not necessarily all passed through. Default term: 365 days. |

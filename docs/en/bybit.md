@@ -2,7 +2,7 @@
 
 [简体中文](../zh-CN/bybit.md) · [English CryptoRebate Guide](https://cryptorebate.app/exchanges/bybit/)
 
-Reviewed 2027-01-02. XiaoYi code **XIAOYI33** · [Open registration](https://partner.bybit.com/b/XIAOYI33). **33%** and Monday afternoon (UTC+8) are channel references for eligible users, excluding Bybit Pro institutions. Daily affiliate disbursement is separate.
+Reviewed 2027-01-02. XiaoYi code **XIAOYI33** · [Open registration](https://partner.bybit.com/b/XIAOYI33). The dashboard pairs this link and code with **33%** client cashback. This does not establish signup prefill or payment. Monday afternoon (UTC+8) is a reference for checking credits only. Bybit Pro institutions are excluded. Daily affiliate disbursement is separate.
 
 ## Registration and code addition
 

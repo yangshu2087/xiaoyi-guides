@@ -4,7 +4,7 @@
 
 XiaoYi Quant (小亿量化) maintains this public summary for XiaoYi Rebates / CryptoRebate. [English Bitget Guide](https://cryptorebate.app/exchanges/bitget/) · [Chinese Guide](https://xiaoyi.club/exchanges/bitget/).
 
-Updated 2027-01-02. [Register on Bitget](https://www.bitget.com/expressly?channelCode=bea6&vipCode=XIAOYI60&cfdMode=1&groupId=1138903) with **XIAOYI60**. Channel example: **20%** initially, **50%/60%** for Spot/Futures only after confirmation, not cumulative. A private reply confirmed 60% in one case without identifying a market or proving a payout.
+Updated 2027-01-02. [Register on Bitget](https://www.bitget.com/expressly?channelCode=bea6&vipCode=XIAOYI60&cfdMode=1&groupId=1138903) with **XIAOYI60**. The dashboard shows this code but does not label the parties in the split. Do not add the columns or infer individual approval. Channel example: **20%** initially, **50%/60%** for Spot/Futures only after confirmation, not cumulative. A private reply confirmed 60% in one case without identifying a market or proving a payout.
 
 [The promotion policy](https://www.bitget.com/support/articles/12560603824255) caps commissions at 50% of eligible net fees and describes weekly or monthly settlement. [Affiliate FAQ](https://www.bitget.com/support/articles/12560603882771-bitget-affiliates-faq) Q12 mentions next-day credits from 10:00 UTC+8; Q15 also treats special rates differently. Verify the agreement and actual personal credits. No fixed hour is established.
 

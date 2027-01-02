@@ -6,7 +6,7 @@
 
 [邀请记录](https://bybit-exchange.github.io/docs/v5/affiliate/affiliate-user-list) · [逐笔成交](https://bybit-exchange.github.io/docs/v5/order/execution) · [资金流水](https://bybit-exchange.github.io/docs/v5/account/transaction-log) · [逐题核对](https://xiaoyi.club/exchanges/bybit/#faq)
 
-小亿邀请码 **XIAOYI33** · [打开注册入口](https://partner.bybit.com/b/XIAOYI33)。小亿渠道参考：个人合格交易 33%，每周一下午（UTC+8）核账，Bybit Pro 机构档除外。代理佣金的日结时间不适用于个人。
+小亿邀请码 **XIAOYI33** · [打开注册入口](https://partner.bybit.com/b/XIAOYI33)。后台同屏显示上述链接、邀请码和客户返现 **33%**。这不代表注册页已锁码或个人已到账。每周一下午（UTC+8）仅供核账参考，Bybit Pro 机构档除外。代理佣金的日结时间不适用于个人。
 
 ## 注册与补码
 

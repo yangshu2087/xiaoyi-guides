@@ -8,7 +8,7 @@
 
 本摘要由小亿量化维护，用于小亿返佣办理前核对。[官网完整指南](https://xiaoyi.club/exchanges/bitget/)。
 
-2027-01-02 更新。通过 [Bitget 官网注册](https://www.bitget.com/expressly?channelCode=bea6&vipCode=XIAOYI60&languageType=1&cfdMode=1&groupId=1138903)，核对邀请码 **XIAOYI60**。渠道示例：初始 **20%**，确认后现货 50%、合约 60%（**50%/60%**），不叠加。商务回复确认过个人 60% 案例，未注明市场，不代表人人获批或已到账。
+2027-01-02 更新。通过 [Bitget 官网注册](https://www.bitget.com/expressly?channelCode=bea6&vipCode=XIAOYI60&languageType=1&cfdMode=1&groupId=1138903)，后台可见邀请码 **XIAOYI60**，但未标明两列比例分别属于谁。不能相加或当作个人调档回执。渠道示例：初始 **20%**，确认后现货 50%、合约 60%（**50%/60%**），不叠加。商务回复确认过个人 60% 案例，未注明市场，不代表人人获批或已到账。
 
 **个人与推广分开核对。** [推广计划](https://www.bitget.com/support/articles/12560603824255)最高 50%，面向受邀人的合格净手续费，通常按周或月结算。[代理问答](https://www.bitget.com/support/articles/12560603882771-bitget-affiliates-faq)第 12 问写次日 10 点（UTC+8）起，第 15 问与计划条款对特殊费率的处理也不同。以具体协议和本人明细为准，不能预报个人到账时间。
 

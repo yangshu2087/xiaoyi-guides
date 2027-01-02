@@ -4,13 +4,13 @@
 
 XiaoYi Quant (小亿量化) maintains this public summary for XiaoYi Rebates / CryptoRebate. [English Rebate Guide](https://cryptorebate.app/exchanges/htx/) · [Chinese Guide](https://xiaoyi.club/exchanges/htx/).
 
-Document updated: 2027-01-01. Published global registration URL (code `XIAOYI`, 50% Spot / 60% Futures after partner setup confirmation).
+Reviewed 2027-01-02. The dashboard shows 50% Spot / 60% Futures rewards for an active partner. No invitation code appears there. This does not establish an invitee rate for XIAOYI.
 
 ## Signup Entry
 
 - **Referral code**: `XIAOYI` (link parameter: `xiaoyi`; check the field before submitting)
 - **Global English link**: [https://www.htx.com/invite/en-us/1h?invite_code=xiaoyi](https://www.htx.com/invite/en-us/1h?invite_code=xiaoyi)
-- **Offer**: 50% Spot / 60% Futures fee rebate after partner setup confirmation (`requiresPartnerSetup: true`); personal VIP tiers have no rebate cutoff (confirm high Prime tier compatibility per account), and settlement timing follows backend records.
+- **Offer**: Model 50% Spot / 60% Futures only after individual confirmation (`requiresPartnerSetup: true`); personal VIP tiers have no rebate cutoff (confirm high Prime tier compatibility per account), and settlement timing follows backend records.
 
 ## Before applying
 

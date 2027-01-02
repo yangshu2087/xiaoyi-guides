@@ -4,7 +4,7 @@
 
 XiaoYi Quant (小亿量化) maintains this public summary for XiaoYi Rebates / CryptoRebate. [English Rebate Guide](https://cryptorebate.app/exchanges/gate/) · [Chinese Guide](https://xiaoyi.club/exchanges/gate/).
 
-Reviewed 2027-01-02. XiaoYi code **XIAOYIYI** · [Open Global Gate registration](https://www.gate.com/en/share/xiaoyi). **50%/70%** are conditional Spot/Futures examples after approval, not automatic personal rebates. No affiliate commissions from VIP 11. The hourly dashboard refresh is not a personal payout schedule.
+Reviewed 2027-01-02. XiaoYi code **XIAOYIYI** · [Open Global Gate registration](https://www.gate.com/en/share/xiaoyi). **50%/70%** appeared on the Spot/Futures setup form for a sub-affiliate, not a direct client. The form does not confirm approval, the short-link mapping or a personal payout. No affiliate commissions from VIP 11. The hourly dashboard refresh is not a personal payout schedule.
 
 ## Before applying
 
