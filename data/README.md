@@ -11,7 +11,7 @@
 每层每家交易所一行，按 `exchangeId` 一一关联。`tier` 沿用目录分组，实际费率档位见 `feeTierLabel`。所有 `Pct` 值均为百分数，`0.05` 表示 0.05%。
 
 1. **纯研究费率（R1 官方基础费率，0% 返佣）** [CSV](research-fee-schedules-2026.csv) · [JSON](research-fee-schedules-2026.json) 记录现货和合约的基础挂单、吃单费率，单列平台币抵扣比例，不含邀请码或注册链接。`officialFeeScheduleUrl` 与 `officialFuturesFeeUrl` 指向全球官方来源，共用费率页时两列相同。缺失/不适用字段（如 `effectiveDate`、`nativeTokenSymbol`）在 CSV 中留空单元格、在 JSON 中写 `null`。`reviewedAt` 为快照核对日期。
-2. **渠道权益** [CSV](exchanges-fees-2026.csv) · [JSON](exchanges-fees-2026.json) 保留原有 20 列，末尾追加 `exchangeId`（等于 `id`）和 `officialFeeScheduleUrl`。净吃单费率 = 基础吃单费率 ×（1 − 对应个人返还比例 ÷ 100），未叠加平台币抵扣。Bitget、Gate、KuCoin、HTX 的 `requiresPartnerSetup` 为真（MEXC 个人初始自返 20%），缺失/不适用数值字段在 CSV 中留空单元格、在 JSON 中写 `null`。`checkedAt` 保留渠道快照日期。
+2. **渠道权益** [CSV](exchanges-fees-2026.csv) · [JSON](exchanges-fees-2026.json) 保留原有 20 列，末尾追加 `exchangeId`（等于 `id`）和 `officialFeeScheduleUrl`。净吃单费率 = 基础吃单费率 ×（1 − 对应个人返还比例 ÷ 100），未叠加平台币抵扣。Bitget、Gate、KuCoin、HTX 的 `requiresPartnerSetup` 为真（MEXC 自动返佣 20%，调档生效后 70%），缺失/不适用数值字段在 CSV 中留空单元格、在 JSON 中写 `null`。`checkedAt` 保留渠道快照日期。
 
 [Lighter 标准账户普通订单](https://docs.lighter.xyz/trading/trading-fees)费率为 0%，表中使用付费 Advanced 档的 0.004% 挂单和 0.028% 吃单。[MEXC 的 MX 合约抵扣](https://www.mexc.com/learn/article/how-to-use-mx-for-trading-fee-discounts/1)不适用于 API 订单。交易对和地区可能影响实际费率。
 
@@ -24,7 +24,7 @@
 | 字段 | 含义 / Meaning |
 | --- | --- |
 | `referralCode`, `registrationURL` | 官网现有公开邀请码与注册入口；不保证每个地区均可用。 |
-| `displayedBenefit`, `displayedRate`, `rateMeaning` | 保留现有方案原文和含义。空比例是未知，MEXC 等“邀请返佣”不能解释成注册用户自动优惠。 |
+| `displayedBenefit`, `displayedRate`, `rateMeaning` | 保留现有方案原文和含义。空比例是未知，MEXC 的 70% 必须确认调档已生效，不是注册自动档。 |
 | `catalogNote` | 官网原有方案补充说明；当前账户是否适用须单独确认。 |
 | `offerSnapshotDate` | 方案快照日期，不是账户生效日期。 |
 | `publicRuleSummaries`, `officialSources` | 双语短摘要、官方来源、适用范围与核实状态。 |
@@ -79,4 +79,4 @@ JSON 顶层 `updatedAt` 和 `exchange` 标明快照日期与平台。`officialRe
 
 2026-12-06：补齐 11 家交易所独立官网指南地址与统一品牌身份；只为本次实际复核来源更新日期。KuCoin 补 Broker 协议及普通 Referral 范围，Backpack 补领取时间说明；HTX 与股票永续未确认事项继续保留。`snapshotDate` / `offerSnapshotDate` 保留原方案日期，`updatedAt` 是数据文件编辑日期。
 
-2026-12-10（2027-01-01 V4.4 对齐）：同步 Binance（全入口统一 `XIAOYI50`，早期官方码 `XIAOYI20` 仍有效，VIP 0–2 自动减免 20%，VIP 3+ 现货与合约均停返）、OKX（全入口统一 `XIAOYI20` 自动减免 20%，VIP 5–6 推广佣金月上限 100K（单位以账户结算页为准）、VIP 7+ 停返）、Bitget（`XIAOYI60` 初始 20%，手动调整生效后 50%/60%）、MEXC（个人自返 20%，现货 API 无返 / 合约 API 无返 / 手动有返）、HTX（`requiresPartnerSetup: true`，确认后 50%/60%）、KuCoin（VIP 5+ 停返，可锁 VIP）、Gate（2027-01-02 更正：VIP 11 起不计代理佣金；API 另核，个人到账查后台记录）等公开费率对比数据集（记录 `requiresPartnerSetup` 与 Hyperliquid 前 2,500 万美元累计交易量封顶 `maxEligibleVolumeUsd`）。
+2026-12-10（2027-01-01 V4.4 对齐）：同步 Binance（全入口统一 `XIAOYI50`，早期官方码 `XIAOYI20` 仍有效，VIP 0–2 自动减免 20%，VIP 3+ 现货与合约均停返）、OKX（全入口统一 `XIAOYI20` 自动减免 20%，VIP 5–6 推广佣金月上限 100K（单位以账户结算页为准）、VIP 7+ 停返）、Bitget（`XIAOYI60` 初始 20%，手动调整生效后 50%/60%）、MEXC（自动返佣 20%，调档后 70%，现货 API 无返 / 合约 API 无返 / 手动有返）、HTX（`requiresPartnerSetup: true`，确认后 50%/60%）、KuCoin（VIP 5+ 停返，可锁 VIP）、Gate（2027-01-02 更正：VIP 11 起不计代理佣金；API 另核，个人到账查后台记录）等公开费率对比数据集（记录 `requiresPartnerSetup` 与 Hyperliquid 前 2,500 万美元累计交易量封顶 `maxEligibleVolumeUsd`）。

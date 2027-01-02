@@ -16,7 +16,7 @@ Rates are percentages of notional: `0.05` means 0.05%, or 5 basis points. Cost =
 
 ## Which orders qualify?
 
-- **MEXC correction:** 70% was not a personal rate. The model uses 20% on eligible manual spot and futures orders, **0% on API orders**. At a futures taker rate of 0.02%, a $100,000 fill costs $16 manually with approval versus $20 via API. Futures API orders have no MX discount.
+- **MEXC:** Eligible manual spot and futures fees receive **20% automatically** after registration. The **70% rate replaces 20%** only once the adjustment is confirmed and effective. Both API markets receive **0%**. On a $100,000 futures taker fill at 0.02%, costs are $16 initially, $6 after adjustment or $20 via API, before token discounts. No MX discount applies to futures API orders.
 - **Bitget:** 20% initial example; the 50% spot / 60% futures case replaces it only after activation. **Gate:** 50% / 70% is a conditional scenario, not automatic. **HTX:** partner figures do not verify an individual's allocation.
 - **Lighter:** Standard regular orders have zero fees. The paid Advanced example is separate. **Hyperliquid:** the example applies to the first $25M of eligible volume on the main wallet.
 - Blank CSV cells and JSON `null` mean unspecified or not applicable. Unknown eligibility is **not** approval. A blank settlement time is not instant payment. Dashboard refresh times are not payment deadlines.

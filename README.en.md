@@ -31,6 +31,16 @@ python3 -m unittest discover -s tests -v
 
 `tools/costs.py binance` defaults to `0%` rebate (R1 neutral official base / BNB-discounted fees) unless `--rebate-percent` is passed explicitly for an R2 conditional simulation. The `rebate` command returns an estimated rebate of `20` and net fees of `80`. The `grid` command returns `1.798` after the two trading fees, explicitly excluding unspecified funding, slippage, and other costs. All arithmetic uses decimal strings; the CLI never accesses accounts, fetches prices, connects to trading APIs, or places orders.
 
+
+### Wallet referral links · separate from exchange registration
+
+- [Binance Web3 Wallet / Alpha](https://web3.binance.com/referral?ref=XIAOYI50) · `XIAOYI50` · 30% on eligible fees. Claim in Rewards Hub within 180 days.
+- [OKX Web3 Wallet / DEX](https://web3.okx.com/join/XIAOYIYI) · `XIAOYIYI` · 10% off eligible aggregator service fees. Do not use the exchange code.
+
+These are referral links; the maintainer may earn commission. Eligibility depends on region, product and account history.
+
+**MEXC:** Eligible manual spot and futures fees receive 20% automatically after registration, replaced by 70% once the adjustment takes effect. Both API markets are excluded. [Conditions](docs/en/mexc.md)
+
 ## MIT Open Fee Benchmark Datasets & Sanitized ML Mirrors (Strict R1 / R2 / C1 Layers)
 
 All tabular and JSON datasets enforce clean data types: **RFC 4180 empty cells in CSV (never `"null"` or `"N/A"` strings) and real `null` in JSON**.
@@ -39,7 +49,7 @@ All tabular and JSON datasets enforce clean data types: **RFC 4180 empty cells i
 - **Layer R1 + R2 · Binance VIP 0–9 Fee Matrix (30 Rows)**: [CSV](data/binance-fee-tiers-2026.csv) · [JSON](data/binance-fee-tiers-2026.json) — Covers Spot, USDT-M, and USDC-M Futures with top-level `dataLayers` labeling R1 (`0%` official base/BNB fees) vs. R2 (explicit `20%` conditional simulation), paired with a reproducible [Python simulation script](datasets/kaggle/binance-vip3-fee-cliff-simulation.py) and [Jupyter notebook](datasets/kaggle/binance-vip3-fee-cliff-simulation.ipynb).
 - **Layer R2 · VIP/API Eligibility & UTC+8 Settlement Schedules (12 Venues, Pure English Neutral Research)**: [Eligibility CSV](data/rebate-eligibility-2026.csv) · [JSON](data/rebate-eligibility-2026.json) | [Settlement CSV](data/rebate-settlement-2026.csv) · [JSON](data/rebate-settlement-2026.json) — Venue VIP cutoffs, Spot/Futures API vs. manual eligibility (e.g. MEXC Spot API excluded / Futures API excluded), and UTC+8 settlement cadence with `null`/empty cells for unfixed rules and zero referral codes or partner-program terms.
 - **Layer C1 (`data/`) & Layer R2 Sanitized (`datasets/`)**: [CSV](data/exchanges-fees-2026.csv) · [JSON](data/exchanges-fees-2026.json) — Join on `exchangeId` to compare R1 base fees against conditional net taker rates.
-- **Sanitized ML Mirrors (Kaggle & Hugging Face)**: Built via `python3 tools/sync_datasets.py`, the [Kaggle mirror](datasets/kaggle/README.md) ([Kaggle v8](https://www.kaggle.com/datasets/xiaoyclub/crypto-exchange-and-binance-vip-fees-and-rebates-2026/versions/8)) and [Hugging Face mirror](datasets/huggingface/README.md) ([HF Dataset](https://huggingface.co/datasets/xiaoyiclub/crypto-exchange-net-fees-2026)) strip all referral codes, commercial signup URLs, mainland mirrors, and commercial portal links, keeping only R1 official schedules and R2 neutral mathematical parameters (`tierRebatePct`). Citation metadata is provided in [CITATION.cff](CITATION.cff).
+- **Sanitized ML Mirrors (Kaggle & Hugging Face)**: Built via `python3 tools/sync_datasets.py`, the [Kaggle mirror](datasets/kaggle/README.md) ([Kaggle v9](https://www.kaggle.com/datasets/xiaoyclub/crypto-exchange-and-binance-vip-fees-and-rebates-2026/versions/9)) and [Hugging Face mirror](datasets/huggingface/README.md) ([HF Dataset](https://huggingface.co/datasets/xiaoyiclub/crypto-exchange-net-fees-2026)) strip all referral codes, commercial signup URLs, mainland mirrors, and commercial portal links, keeping only R1 official schedules and R2 neutral mathematical parameters (`tierRebatePct`). Citation metadata is provided in [CITATION.cff](CITATION.cff).
 
 ## Global English Benchmark, Calculators & Exchange Guides
 

@@ -60,7 +60,9 @@ rule = rules["mexc"]
 assert rule["apiSpotEligible"] == rule["apiFuturesEligible"] == "false"
 assert rule["manualEligible"] == "true"
 base = Decimal("100000") * Decimal(fee["futuresTakerPct"]) / 100
-manual = base * (1 - Decimal(fee["personalFuturesRebatePct"]) / 100)
-assert (manual, base) == (Decimal("16"), Decimal("20"))
-print(f"Eligible manual: ${manual:.2f} | API: ${base:.2f}")
+assert fee["requiresPartnerSetup"] == "true"
+initial = base * (1 - Decimal(fee["initialRebatePct"]) / 100)
+adjusted = base * (1 - Decimal(fee["personalFuturesRebatePct"]) / 100)
+assert (initial, adjusted, base) == (Decimal("16"), Decimal("6"), Decimal("20"))
+print(f"Automatic: ${initial:.2f} | Adjusted: ${adjusted:.2f} | API: ${base:.2f}")
 print("UTC+8 schedule:", windows["mexc"]["settlementScheduleUtc8"] or "not specified")

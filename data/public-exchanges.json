@@ -110,7 +110,12 @@
         "账户实际方案生效与到账"
       ],
       "registrationURLGlobal": "https://www.binance.com/en/join?ref=XIAOYI50",
-      "legacyOfficialReferralCode": "XIAOYI20"
+      "legacyOfficialReferralCode": "XIAOYI20",
+      "web3Wallet": {
+        "referralCode": "XIAOYI50",
+        "registrationURL": "https://web3.binance.com/referral?ref=XIAOYI50",
+        "displayedRate": "30%"
+      }
     },
     {
       "id": "okx",
@@ -682,11 +687,11 @@
       "websiteGuide": "https://xiaoyi.club/exchanges/mexc/",
       "referralCode": "mexc-xiaoyi",
       "registrationURL": "https://www.mexc.com/zh-MY/acquisition/custom-sign-up?shareCode=mexc-xiaoyi",
-      "displayedBenefit": "个人自返 20%",
-      "displayedRate": "20%",
-      "rateMeaning": "个人交易者通过 mexc-xiaoyi 注册享现货与合约 20% 返佣（现货 API 无返佣｜合约 API 无返佣｜手动交易有返佣）；70% 属于对外推广合伙人计划，严禁自刷自返。",
-      "catalogNote": "个人初始返佣 20%（现货 API 无返佣、合约 API 无返佣、手动交易有返佣）；零费活动币对与体验金不产佣，结算时间以后台结算记录为准。",
-      "offerSnapshotDate": "2026-12-28",
+      "displayedBenefit": "现货与合约自动返佣 20%，调档生效后 70%",
+      "displayedRate": "20% → 70%",
+      "rateMeaning": "合格现货与合约手动交易自动返佣 20%，确认调档生效后返佣 70%，两档不叠加。现货 API 无返佣｜合约 API 无返佣。",
+      "catalogNote": "初始 20%，确认调档后 70%；零费活动币对与体验金不产佣。以账户生效和结算记录为准。",
+      "offerSnapshotDate": "2027-01-02",
       "accountEligibilityVerified": false,
       "offerActivationVerified": false,
       "paymentVerified": false,

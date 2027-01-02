@@ -6,7 +6,7 @@
 
 摘要更新：2027-01-02。各来源实际核对日期见下方；沿用的 12 月 2 日资料保留原日期。
 
-2027-01-01 核对小亿入口。手填码为 **mexc-xiaoyi**，全小写，中间有 1 个半角连字符。合格手动交易个人返佣 **20%**（现货/合约）；仅获批代理对外推广可调档至 70%（严禁自刷自返）。[中文注册页](https://www.mexc.com/zh-MY/acquisition/custom-sign-up?shareCode=mexc-xiaoyi)和[国际注册页](https://www.mexc.com/acquisition/custom-sign-up?shareCode=mexc-xiaoyi)曾记录到与 shareCode 一致的预填值；2027-01-02 未能重现，提交前请再次核对。小亿可能获得佣金。预填显示不能证明邀请关系、折扣资格或到账。
+2027-01-01 核对小亿入口。手填码为 **mexc-xiaoyi**，全小写，中间有 1 个半角连字符。注册后符合条件的现货和合约手动交易自动返佣 **20%**；确认调档生效后按 **70%** 核算。两档不叠加，生效前成交仍按原档核对。[中文注册页](https://www.mexc.com/zh-MY/acquisition/custom-sign-up?shareCode=mexc-xiaoyi)和[国际注册页](https://www.mexc.com/acquisition/custom-sign-up?shareCode=mexc-xiaoyi)曾记录到与 shareCode 一致的预填值；2027-01-02 未能重现，提交前请再次核对。小亿可能获得佣金。预填显示不能证明邀请关系、折扣资格或到账。
 
 ## API 与交易模式规则
 

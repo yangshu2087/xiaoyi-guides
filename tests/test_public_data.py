@@ -161,14 +161,15 @@ class FeeLayerTests(unittest.TestCase):
             self.assertEqual(record, expected)
 
     def test_partner_setup(self):
-        partners = {"bitget", "gate", "kucoin", "htx"}
+        partners = {"bitget", "gate", "mexc", "kucoin", "htx"}
         rows = self.channel["exchanges"]
         self.assertEqual({r["id"] for r in rows if r["requiresPartnerSetup"]}, partners)
         for row in rows:
             self.assertIs(row["requiresPartnerSetup"], row["id"] in partners)
         mexc = next(r for r in rows if r["id"] == "mexc")
-        self.assertEqual((mexc["personalSpotRebatePct"], mexc["personalFuturesRebatePct"]), (20, 20))
-        self.assertEqual((mexc["netSpotTakerPct"], mexc["netFuturesTakerPct"]), (0.04, 0.016))
+        self.assertEqual((mexc["personalSpotRebatePct"], mexc["personalFuturesRebatePct"]), (70, 70))
+        self.assertEqual((mexc["netSpotTakerPct"], mexc["netFuturesTakerPct"]), (0.015, 0.006))
+        self.assertEqual((mexc["initialRebatePct"], mexc["initialNetSpotTakerPct"], mexc["initialNetFuturesTakerPct"]), (20, 0.04, 0.016))
 
         path = ROOT.parent / "rebate-sites/data/exchanges.json"
         if path.exists():
@@ -260,7 +261,7 @@ class FeeLayerTests(unittest.TestCase):
 
     def test_channel_join(self):
         rows = self.channel["exchanges"]
-        self.assertEqual(self.channel["updatedAt"], "2026-12-28")
+        self.assertEqual(self.channel["updatedAt"], "2027-01-02")
         self.assertEqual(self.channel["layer"], "channel_benefits")
         self.assertEqual(self.channel["researchLayerFile"], f"{RESEARCH}.json")
         assert_clean_channel_source(self.channel, f"data/{CHANNEL}.json")
@@ -693,7 +694,7 @@ class PublicDatasetTests(unittest.TestCase):
             "okx": ("XIAOYI20", "https://www.okx.com/join/XIAOYI20", "20%"),
             "bitget": ("XIAOYI60", "https://www.bitget.com/expressly?channelCode=bea6&vipCode=XIAOYI60&languageType=1&cfdMode=1&groupId=1138903", "50%/60%"),
             "gate": ("XIAOYIYI", "https://www.gatesites.net/share/xiaoyi", "50%/70%"),
-            "mexc": ("mexc-xiaoyi", "https://www.mexc.com/zh-MY/acquisition/custom-sign-up?shareCode=mexc-xiaoyi", "20%"),
+            "mexc": ("mexc-xiaoyi", "https://www.mexc.com/zh-MY/acquisition/custom-sign-up?shareCode=mexc-xiaoyi", "20% → 70%"),
             "htx": ("XIAOYI", "https://www.htx.org.pl/invite/zh-cn/1h?invite_code=xiaoyi", "50%/60%"),
             "aster": ("431284", "https://www.asterdex.com/zh-CN/trade/pro/futures/BTCUSDT?ref=431284", "10%"),
             "lighter": ("XIAOYI", "https://app.lighter.xyz/?referral=XIAOYI&source=none", "10%"),
@@ -774,7 +775,12 @@ class PublicDatasetTests(unittest.TestCase):
 
         public_data = json.loads((ROOT / "data" / "public-exchanges.json").read_text(encoding="utf-8"))
         mexc_pub = next(item for item in public_data["exchanges"] if item["id"] == "mexc")
-        self.assertEqual(mexc_pub["displayedRate"], "20%")
+        self.assertEqual(mexc_pub["displayedRate"], "20% → 70%")
+        for venue, field, url in [("binance", "web3Wallet", "https://web3.binance.com/referral?ref=XIAOYI50"),
+                                  ("okx", "okxDex", "https://web3.okx.com/join/XIAOYIYI")]:
+            self.assertEqual(next(r for r in public_data["exchanges"] if r["id"] == venue)[field]["registrationURL"], url)
+            for doc in ("README.md", "README.en.md"):
+                self.assertIn(url, (ROOT / doc).read_text(encoding="utf-8"))
         self.assertIn("20%", mexc_pub["rateMeaning"])
         self.assertIn("20%", mexc_pub["catalogNote"])
         self.assertIn("现货 API", mexc_pub["rateMeaning"])
@@ -790,7 +796,7 @@ class PublicDatasetTests(unittest.TestCase):
         self.assertIn("Futures API excluded", en_mexc)
 
         badges_readme = (ROOT / "badges/README.md").read_text(encoding="utf-8")
-        self.assertIn("MEXC Futures Net · 0.016% (-20%)", badges_readme)
+        self.assertIn("MEXC Futures Net · 0.016% initial · 0.006% after adjustment", badges_readme)
         self.assertNotIn("0.012% (-70%)", badges_readme)
         self.assertIn("HTX Futures Net · ≥0.024% (-60%)", badges_readme)
 
